@@ -135,6 +135,56 @@
    "id": "hsk2-10",
    "file": "hsk2-10-examen.json",
    "title": "HSK 2 · 10 — Examen, raisons et avis"
+  },
+  {
+   "id": "hsk3-01",
+   "file": "hsk3-01-les-gens.json",
+   "title": "HSK 3 · 1 — Les gens autour de toi"
+  },
+  {
+   "id": "hsk3-02",
+   "file": "hsk3-02-corps.json",
+   "title": "HSK 3 · 2 — Prendre soin de ton corps"
+  },
+  {
+   "id": "hsk3-03",
+   "file": "hsk3-03-vetements.json",
+   "title": "HSK 3 · 3 — Vêtements : essayer et changer"
+  },
+  {
+   "id": "hsk3-04",
+   "file": "hsk3-04-ranger.json",
+   "title": "HSK 3 · 4 — Ranger et nettoyer"
+  },
+  {
+   "id": "hsk3-05",
+   "file": "hsk3-05-ville.json",
+   "title": "HSK 3 · 5 — En ville : se repérer"
+  },
+  {
+   "id": "hsk3-06",
+   "file": "hsk3-06-bureau.json",
+   "title": "HSK 3 · 6 — Au bureau : réunions et e-mails"
+  },
+  {
+   "id": "hsk3-07",
+   "file": "hsk3-07-sentiments.json",
+   "title": "HSK 3 · 7 — Ce que tu ressens"
+  },
+  {
+   "id": "hsk3-08",
+   "file": "hsk3-08-argent.json",
+   "title": "HSK 3 · 8 — L’argent : payer, prêter, rendre"
+  },
+  {
+   "id": "hsk3-09",
+   "file": "hsk3-09-saisons.json",
+   "title": "HSK 3 · 9 — Saisons, soleil et nuages"
+  },
+  {
+   "id": "hsk3-10",
+   "file": "hsk3-10-nature.json",
+   "title": "HSK 3 · 10 — Nature, animaux et sortie"
   }
  ]
 }

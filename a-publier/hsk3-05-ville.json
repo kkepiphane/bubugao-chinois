@@ -1,0 +1,584 @@
+{
+ "branch": "hsk",
+ "level": 3,
+ "title": "HSK 3 · 5 — En ville : se repérer",
+ "desc": "Supermarché, banque, parc, toilettes, métro, et les quatre directions pour guider quelqu’un. 16 mots HSK 3 et 12 phrases.",
+ "grammar": {
+  "title": "向 + direction : « vers… »",
+  "explain": "向 indique la direction : 向东走 = marcher vers l’est, 向右拐 = tourner à droite. Tu peux aussi dire 往 (wǎng), c’est pareil. Pour dire « entre A et B » : 在 A 和 B 中间.",
+  "examples": [
+   {
+    "h": "一直向东走。",
+    "p": "Yìzhí xiàng dōng zǒu.",
+    "fr": "Va tout droit vers l’est."
+   },
+   {
+    "h": "到了路口向左拐。",
+    "p": "Dào le lùkǒu xiàng zuǒ guǎi.",
+    "fr": "Au carrefour, tourne à gauche."
+   },
+   {
+    "h": "向前走五分钟就到了。",
+    "p": "Xiàng qián zǒu wǔ fēnzhōng jiù dào le.",
+    "fr": "Avance cinq minutes et tu y es."
+   },
+   {
+    "h": "超市在银行和公园中间。",
+    "p": "Chāoshì zài yínháng hé gōngyuán zhōngjiān.",
+    "fr": "Le supermarché est entre la banque et le parc."
+   }
+  ],
+  "tip": "En chinois, on dit les directions dans l’ordre 东南西北 (est, sud, ouest, nord). « Nord-est » se dit 东北, comme la région du même nom."
+ },
+ "items": [
+  {
+   "id": "h305_chengshi",
+   "h": "城市",
+   "p": "cheng-shi",
+   "t": [
+    2,
+    4
+   ],
+   "fr": "Ville",
+   "st": 0
+  },
+  {
+   "id": "h305_jiedao",
+   "h": "街道",
+   "p": "jie-dao",
+   "t": [
+    1,
+    4
+   ],
+   "fr": "Rue, quartier",
+   "st": 0
+  },
+  {
+   "id": "h305_fujin",
+   "h": "附近",
+   "p": "fu-jin",
+   "t": [
+    4,
+    4
+   ],
+   "fr": "Près d’ici, les environs",
+   "st": 0
+  },
+  {
+   "id": "h305_chaoshi",
+   "h": "超市",
+   "p": "chao-shi",
+   "t": [
+    1,
+    4
+   ],
+   "fr": "Supermarché",
+   "st": 0
+  },
+  {
+   "id": "h305_gongyuan",
+   "h": "公园",
+   "p": "gong-yuan",
+   "t": [
+    1,
+    2
+   ],
+   "fr": "Parc, jardin public",
+   "st": 0
+  },
+  {
+   "id": "h305_tushuguan",
+   "h": "图书馆",
+   "p": "tu-shu-guan",
+   "t": [
+    2,
+    1,
+    3
+   ],
+   "fr": "Bibliothèque",
+   "st": 0
+  },
+  {
+   "id": "h305_xishoujian",
+   "h": "洗手间",
+   "p": "xi-shou-jian",
+   "t": [
+    3,
+    3,
+    1
+   ],
+   "fr": "Toilettes",
+   "st": 0,
+   "s": [
+    2,
+    3,
+    1
+   ]
+  },
+  {
+   "id": "h305_ditie",
+   "h": "地铁",
+   "p": "di-tie",
+   "t": [
+    4,
+    3
+   ],
+   "fr": "Métro",
+   "st": 0
+  },
+  {
+   "id": "h305_ditu",
+   "h": "地图",
+   "p": "di-tu",
+   "t": [
+    4,
+    2
+   ],
+   "fr": "Carte, plan",
+   "st": 0
+  },
+  {
+   "id": "h305_dong",
+   "h": "东",
+   "p": "dong",
+   "t": [
+    1
+   ],
+   "fr": "Est",
+   "st": 0
+  },
+  {
+   "id": "h305_nan",
+   "h": "南",
+   "p": "nan",
+   "t": [
+    2
+   ],
+   "fr": "Sud",
+   "st": 0
+  },
+  {
+   "id": "h305_xi",
+   "h": "西",
+   "p": "xi",
+   "t": [
+    1
+   ],
+   "fr": "Ouest",
+   "st": 0
+  },
+  {
+   "id": "h305_beifang",
+   "h": "北方",
+   "p": "bei-fang",
+   "t": [
+    3,
+    1
+   ],
+   "fr": "Le Nord (région)",
+   "st": 0
+  },
+  {
+   "id": "h305_zhongjian",
+   "h": "中间",
+   "p": "zhong-jian",
+   "t": [
+    1,
+    1
+   ],
+   "fr": "Au milieu, entre",
+   "st": 0
+  },
+  {
+   "id": "h305_xiang",
+   "h": "向",
+   "p": "xiang",
+   "t": [
+    4
+   ],
+   "fr": "Vers, en direction de",
+   "st": 0
+  },
+  {
+   "id": "h305_yizhi",
+   "h": "一直",
+   "p": "yi-zhi",
+   "t": [
+    4,
+    2
+   ],
+   "fr": "Tout droit ; tout le temps",
+   "st": 0
+  },
+  {
+   "id": "h305_s_xishoujian",
+   "h": "洗手间在哪儿",
+   "p": "xi-shou-jian zai na-r",
+   "t": [
+    3,
+    3,
+    1,
+    4,
+    3,
+    0
+   ],
+   "fr": "Où sont les toilettes ?",
+   "st": 0,
+   "s": [
+    2,
+    3,
+    1,
+    4,
+    3,
+    0
+   ],
+   "m": "Dans un restaurant chinois ou un supermarché, demande : 洗手间在哪儿？"
+  },
+  {
+   "id": "h305_s_fujin",
+   "h": "附近有超市吗",
+   "p": "fu-jin you chao-shi ma",
+   "t": [
+    4,
+    4,
+    3,
+    1,
+    4,
+    0
+   ],
+   "fr": "Il y a un supermarché près d’ici ?",
+   "st": 0
+  },
+  {
+   "id": "h305_s_xiangdong",
+   "h": "一直向东走",
+   "p": "yi-zhi xiang dong zou",
+   "t": [
+    4,
+    2,
+    4,
+    1,
+    3
+   ],
+   "fr": "Va tout droit vers l’est",
+   "st": 0
+  },
+  {
+   "id": "h305_s_xiangyou",
+   "h": "向右拐",
+   "p": "xiang you guai",
+   "t": [
+    4,
+    4,
+    3
+   ],
+   "fr": "Tourne à droite",
+   "st": 0
+  },
+  {
+   "id": "h305_s_zhongjian",
+   "h": "商店在公园和学校中间",
+   "p": "shang-dian zai gong-yuan he xue-xiao zhong-jian",
+   "t": [
+    1,
+    4,
+    4,
+    1,
+    2,
+    2,
+    2,
+    4,
+    1,
+    1
+   ],
+   "fr": "Le magasin est entre le parc et l’école",
+   "st": 0
+  },
+  {
+   "id": "h305_s_ditie",
+   "h": "我们坐地铁去吧",
+   "p": "wo-men zuo di-tie qu ba",
+   "t": [
+    3,
+    0,
+    4,
+    4,
+    3,
+    4,
+    0
+   ],
+   "fr": "Prenons le métro",
+   "st": 0
+  },
+  {
+   "id": "h305_s_ditu",
+   "h": "你看一下地图",
+   "p": "ni kan yi-xia di-tu",
+   "t": [
+    3,
+    4,
+    2,
+    4,
+    4,
+    2
+   ],
+   "fr": "Regarde le plan",
+   "st": 0
+  },
+  {
+   "id": "h305_s_chengshi",
+   "h": "洛美是一个大城市",
+   "p": "Luo-mei shi yi ge da cheng-shi",
+   "t": [
+    4,
+    3,
+    4,
+    2,
+    0,
+    4,
+    2,
+    4
+   ],
+   "fr": "Lomé est une grande ville",
+   "st": 0
+  },
+  {
+   "id": "h305_s_beifang",
+   "h": "我老板是北方人",
+   "p": "wo lao-ban shi bei-fang ren",
+   "t": [
+    3,
+    3,
+    3,
+    4,
+    3,
+    1,
+    2
+   ],
+   "fr": "Mon patron vient du nord de la Chine",
+   "st": 0,
+   "s": [
+    2,
+    2,
+    3,
+    4,
+    3,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "h305_s_dongnanxibei",
+   "h": "东南西北",
+   "p": "dong nan xi bei",
+   "t": [
+    1,
+    2,
+    1,
+    3
+   ],
+   "fr": "Est, sud, ouest, nord",
+   "st": 0
+  },
+  {
+   "id": "h305_s_gongyuan",
+   "h": "我们在公园门口见",
+   "p": "wo-men zai gong-yuan men-kou jian",
+   "t": [
+    3,
+    0,
+    4,
+    1,
+    2,
+    2,
+    3,
+    4
+   ],
+   "fr": "Retrouvons-nous à l’entrée du parc",
+   "st": 0
+  },
+  {
+   "id": "h305_s_tushuguan",
+   "h": "图书馆在学校里",
+   "p": "tu-shu-guan zai xue-xiao li",
+   "t": [
+    2,
+    1,
+    3,
+    4,
+    2,
+    4,
+    3
+   ],
+   "fr": "La bibliothèque est dans l’école",
+   "st": 0
+  }
+ ],
+ "pairs": [
+  [
+   {
+    "h": "图",
+    "p": "tu",
+    "t": 2,
+    "fr": "image, plan"
+   },
+   {
+    "h": "土",
+    "p": "tu",
+    "t": 3,
+    "fr": "terre"
+   }
+  ],
+  [
+   {
+    "h": "东",
+    "p": "dong",
+    "t": 1,
+    "fr": "est"
+   },
+   {
+    "h": "动",
+    "p": "dong",
+    "t": 4,
+    "fr": "bouger"
+   }
+  ]
+ ],
+ "chars": [
+  {
+   "c": "城",
+   "p": "chéng",
+   "m": "ville",
+   "r": "土",
+   "rm": "terre"
+  },
+  {
+   "c": "街",
+   "p": "jiē",
+   "m": "rue",
+   "r": "行",
+   "rm": "marcher"
+  },
+  {
+   "c": "超",
+   "p": "chāo",
+   "m": "dépasser",
+   "r": "走",
+   "rm": "marcher"
+  },
+  {
+   "c": "园",
+   "p": "yuán",
+   "m": "jardin",
+   "r": "囗",
+   "rm": "enclos"
+  },
+  {
+   "c": "图",
+   "p": "tú",
+   "m": "image, plan",
+   "r": "囗",
+   "rm": "enclos"
+  },
+  {
+   "c": "铁",
+   "p": "tiě",
+   "m": "fer",
+   "r": "钅",
+   "rm": "métal"
+  },
+  {
+   "c": "东",
+   "p": "dōng",
+   "m": "est",
+   "r": "一",
+   "rm": "un"
+  },
+  {
+   "c": "南",
+   "p": "nán",
+   "m": "sud",
+   "r": "十",
+   "rm": "dix"
+  }
+ ],
+ "convs": [
+  {
+   "id": "hsk3-ville",
+   "st": 0,
+   "title": "Un ingénieur perdu",
+   "who": "工程师",
+   "whoFr": "Ingénieur chinois",
+   "intro": "Un ingénieur chinois arrivé à Lomé la semaine dernière te demande son chemin devant l’usine.",
+   "start": "a",
+   "nodes": {
+    "a": {
+     "h": "你好，请问附近有超市吗？",
+     "p": "Nǐ hǎo, qǐngwèn fùjìn yǒu chāoshì ma?",
+     "fr": "Bonjour, il y a un supermarché près d’ici ?",
+     "o": [
+      {
+       "h": "有，不太远。",
+       "p": "Yǒu, bú tài yuǎn.",
+       "fr": "Oui, pas très loin.",
+       "ok": 1,
+       "n": "b"
+      },
+      {
+       "h": "有，在附近吗。",
+       "p": "Yǒu, zài fùjìn ma.",
+       "fr": "(ce n’est pas une question)",
+       "fix": "Tu réponds, pas besoin de 吗 : « 有，不太远 » (oui, pas très loin)."
+      }
+     ]
+    },
+    "b": {
+     "h": "怎么走？",
+     "p": "Zěnme zǒu?",
+     "fr": "J’y vais comment ?",
+     "o": [
+      {
+       "h": "一直向东走，到了路口向右拐。",
+       "p": "Yìzhí xiàng dōng zǒu, dào le lùkǒu xiàng yòu guǎi.",
+       "fr": "Tout droit vers l’est, puis à droite au carrefour.",
+       "ok": 1,
+       "n": "c"
+      },
+      {
+       "h": "向东一直走路口。",
+       "p": "Xiàng dōng yìzhí zǒu lùkǒu.",
+       "fr": "(phrase pas claire)",
+       "fix": "Dis : « 一直向东走，到了路口向右拐 »."
+      }
+     ]
+    },
+    "c": {
+     "h": "远吗？我想坐出租车。",
+     "p": "Yuǎn ma? Wǒ xiǎng zuò chūzūchē.",
+     "fr": "C’est loin ? Je pensais prendre un taxi.",
+     "o": [
+      {
+       "h": "不远，走五分钟就到了。",
+       "p": "Bù yuǎn, zǒu wǔ fēnzhōng jiù dào le.",
+       "fr": "Non, cinq minutes à pied et tu y es.",
+       "ok": 1,
+       "n": "end"
+      },
+      {
+       "h": "不远，五分钟走。",
+       "p": "Bù yuǎn, wǔ fēnzhōng zǒu.",
+       "fr": "(mauvais ordre)",
+       "fix": "Le verbe vient avant la durée : « 走五分钟就到了 »."
+      }
+     ]
+    },
+    "end": {
+     "h": "太好了，谢谢你！",
+     "p": "Tài hǎo le, xièxie nǐ!",
+     "fr": "Super, merci beaucoup !",
+     "end": 1
+    }
+   }
+  }
+ ]
+}

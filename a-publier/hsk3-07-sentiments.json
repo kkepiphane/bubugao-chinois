@@ -1,0 +1,534 @@
+{
+ "branch": "hsk",
+ "level": 3,
+ "title": "HSK 3 · 7 — Ce que tu ressens",
+ "desc": "Avoir peur, s’inquiéter, être triste ou satisfaite, et rassurer quelqu’un. 13 mots HSK 3 et 14 phrases.",
+ "grammar": {
+  "title": "Adjectif + 极了 : « super… »",
+  "explain": "Pour dire « vraiment très », mets 极了 après l’adjectif : 好极了 = excellent, 累极了 = épuisée. C’est plus fort que 很, et on ne met pas 很 en plus.",
+  "examples": [
+   {
+    "h": "我高兴极了。",
+    "p": "Wǒ gāoxìng jí le.",
+    "fr": "Je suis super contente."
+   },
+   {
+    "h": "今天热极了。",
+    "p": "Jīntiān rè jí le.",
+    "fr": "Il fait une chaleur terrible aujourd’hui."
+   },
+   {
+    "h": "这个菜好吃极了。",
+    "p": "Zhège cài hǎochī jí le.",
+    "fr": "Ce plat est délicieux."
+   },
+   {
+    "h": "别着急，慢慢来。",
+    "p": "Bié zháojí, mànmàn lái.",
+    "fr": "Ne te presse pas, vas-y doucement."
+   }
+  ],
+  "tip": "Pour rassurer quelqu’un, dis 别担心 (ne t’inquiète pas) ou 你放心吧 (compte sur moi). Les chefs chinois aiment beaucoup entendre 你放心吧."
+ },
+ "items": [
+  {
+   "id": "h307_haipa",
+   "h": "害怕",
+   "p": "hai-pa",
+   "t": [
+    4,
+    4
+   ],
+   "fr": "Avoir peur",
+   "st": 0
+  },
+  {
+   "id": "h307_danxin",
+   "h": "担心",
+   "p": "dan-xin",
+   "t": [
+    1,
+    1
+   ],
+   "fr": "S’inquiéter",
+   "st": 0
+  },
+  {
+   "id": "h307_zhaoji",
+   "h": "着急",
+   "p": "zhao-ji",
+   "t": [
+    2,
+    2
+   ],
+   "fr": "Être pressé, stressé",
+   "st": 0
+  },
+  {
+   "id": "h307_nanguo",
+   "h": "难过",
+   "p": "nan-guo",
+   "t": [
+    2,
+    4
+   ],
+   "fr": "Triste, avoir de la peine",
+   "st": 0
+  },
+  {
+   "id": "h307_manyi",
+   "h": "满意",
+   "p": "man-yi",
+   "t": [
+    3,
+    4
+   ],
+   "fr": "Satisfait",
+   "st": 0
+  },
+  {
+   "id": "h307_fangxin",
+   "h": "放心",
+   "p": "fang-xin",
+   "t": [
+    4,
+    1
+   ],
+   "fr": "Être rassuré, ne pas s’en faire",
+   "st": 0
+  },
+  {
+   "id": "h307_guanxin",
+   "h": "关心",
+   "p": "guan-xin",
+   "t": [
+    1,
+    1
+   ],
+   "fr": "Se soucier de quelqu’un",
+   "st": 0
+  },
+  {
+   "id": "h307_reqing",
+   "h": "热情",
+   "p": "re-qing",
+   "t": [
+    4,
+    2
+   ],
+   "fr": "Chaleureux, accueillant",
+   "st": 0
+  },
+  {
+   "id": "h307_qiguai",
+   "h": "奇怪",
+   "p": "qi-guai",
+   "t": [
+    2,
+    4
+   ],
+   "fr": "Bizarre, étrange",
+   "st": 0
+  },
+  {
+   "id": "h307_ku",
+   "h": "哭",
+   "p": "ku",
+   "t": [
+    1
+   ],
+   "fr": "Pleurer",
+   "st": 0
+  },
+  {
+   "id": "h307_anjing",
+   "h": "安静",
+   "p": "an-jing",
+   "t": [
+    1,
+    4
+   ],
+   "fr": "Calme, silencieux",
+   "st": 0
+  },
+  {
+   "id": "h307_ji",
+   "h": "极",
+   "p": "ji",
+   "t": [
+    2
+   ],
+   "fr": "Extrêmement (…极了)",
+   "st": 0
+  },
+  {
+   "id": "h307_a",
+   "h": "啊",
+   "p": "a",
+   "t": [
+    0
+   ],
+   "fr": "Ah ! (à la fin d’une phrase : donne de l’émotion)",
+   "st": 0
+  },
+  {
+   "id": "h307_s_biehaipa",
+   "h": "别害怕",
+   "p": "bie hai-pa",
+   "t": [
+    2,
+    4,
+    4
+   ],
+   "fr": "N’aie pas peur",
+   "st": 0
+  },
+  {
+   "id": "h307_s_biedanxin",
+   "h": "别担心",
+   "p": "bie dan-xin",
+   "t": [
+    2,
+    1,
+    1
+   ],
+   "fr": "Ne t’inquiète pas",
+   "st": 0
+  },
+  {
+   "id": "h307_s_biezhaoji",
+   "h": "别着急，慢慢来",
+   "p": "bie zhao-ji man-man lai",
+   "t": [
+    2,
+    2,
+    2,
+    4,
+    4,
+    2
+   ],
+   "fr": "Ne te presse pas, vas-y doucement",
+   "st": 0,
+   "m": "Quand une nouvelle collègue panique sur sa machine, dis-lui : 别着急，慢慢来。"
+  },
+  {
+   "id": "h307_s_fangxin",
+   "h": "你放心吧",
+   "p": "ni fang-xin ba",
+   "t": [
+    3,
+    4,
+    1,
+    0
+   ],
+   "fr": "Compte sur moi, sois tranquille",
+   "st": 0,
+   "m": "Quand ton chef te confie une tâche, rassure-le : 你放心吧！"
+  },
+  {
+   "id": "h307_s_manyi",
+   "h": "经理很满意",
+   "p": "jing-li hen man-yi",
+   "t": [
+    1,
+    3,
+    3,
+    3,
+    4
+   ],
+   "fr": "Le directeur est très satisfait",
+   "st": 0,
+   "s": [
+    1,
+    2,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "id": "h307_s_gaoxing",
+   "h": "我高兴极了",
+   "p": "wo gao-xing ji le",
+   "t": [
+    3,
+    1,
+    4,
+    2,
+    0
+   ],
+   "fr": "Je suis super contente",
+   "st": 0
+  },
+  {
+   "id": "h307_s_haojile",
+   "h": "好极了",
+   "p": "hao ji le",
+   "t": [
+    3,
+    2,
+    0
+   ],
+   "fr": "Excellent !",
+   "st": 0
+  },
+  {
+   "id": "h307_s_nanguo",
+   "h": "她很难过",
+   "p": "ta hen nan-guo",
+   "t": [
+    1,
+    3,
+    2,
+    4
+   ],
+   "fr": "Elle est très triste",
+   "st": 0
+  },
+  {
+   "id": "h307_s_bieku",
+   "h": "别哭了",
+   "p": "bie ku le",
+   "t": [
+    2,
+    1,
+    0
+   ],
+   "fr": "Ne pleure plus",
+   "st": 0
+  },
+  {
+   "id": "h307_s_qiguai",
+   "h": "真奇怪",
+   "p": "zhen qi-guai",
+   "t": [
+    1,
+    2,
+    4
+   ],
+   "fr": "C’est vraiment bizarre",
+   "st": 0
+  },
+  {
+   "id": "h307_s_anjing",
+   "h": "请安静",
+   "p": "qing an-jing",
+   "t": [
+    3,
+    1,
+    4
+   ],
+   "fr": "Silence, s’il vous plaît",
+   "st": 0
+  },
+  {
+   "id": "h307_s_reqing",
+   "h": "中国同事很热情",
+   "p": "zhong-guo tong-shi hen re-qing",
+   "t": [
+    1,
+    2,
+    2,
+    4,
+    3,
+    4,
+    2
+   ],
+   "fr": "Les collègues chinois sont très chaleureux",
+   "st": 0
+  },
+  {
+   "id": "h307_s_guanxin",
+   "h": "谢谢你的关心",
+   "p": "xie-xie ni de guan-xin",
+   "t": [
+    4,
+    0,
+    3,
+    0,
+    1,
+    1
+   ],
+   "fr": "Merci de t’inquiéter pour moi",
+   "st": 0
+  },
+  {
+   "id": "h307_s_shia",
+   "h": "是啊",
+   "p": "shi a",
+   "t": [
+    4,
+    0
+   ],
+   "fr": "Eh oui ! C’est vrai !",
+   "st": 0
+  }
+ ],
+ "pairs": [
+  [
+   {
+    "h": "哭",
+    "p": "ku",
+    "t": 1,
+    "fr": "pleurer"
+   },
+   {
+    "h": "苦",
+    "p": "ku",
+    "t": 3,
+    "fr": "amer, dur"
+   }
+  ],
+  [
+   {
+    "h": "怕",
+    "p": "pa",
+    "t": 4,
+    "fr": "avoir peur"
+   },
+   {
+    "h": "爬",
+    "p": "pa",
+    "t": 2,
+    "fr": "grimper"
+   }
+  ]
+ ],
+ "chars": [
+  {
+   "c": "怕",
+   "p": "pà",
+   "m": "avoir peur",
+   "r": "忄",
+   "rm": "cœur"
+  },
+  {
+   "c": "担",
+   "p": "dān",
+   "m": "porter, assumer",
+   "r": "扌",
+   "rm": "main"
+  },
+  {
+   "c": "急",
+   "p": "jí",
+   "m": "pressé",
+   "r": "心",
+   "rm": "cœur"
+  },
+  {
+   "c": "满",
+   "p": "mǎn",
+   "m": "plein",
+   "r": "氵",
+   "rm": "eau"
+  },
+  {
+   "c": "情",
+   "p": "qíng",
+   "m": "sentiment",
+   "r": "忄",
+   "rm": "cœur"
+  },
+  {
+   "c": "奇",
+   "p": "qí",
+   "m": "étrange",
+   "r": "大",
+   "rm": "grand"
+  },
+  {
+   "c": "哭",
+   "p": "kū",
+   "m": "pleurer",
+   "r": "口",
+   "rm": "bouche"
+  },
+  {
+   "c": "静",
+   "p": "jìng",
+   "m": "calme",
+   "r": "青",
+   "rm": "bleu-vert"
+  }
+ ],
+ "convs": [
+  {
+   "id": "hsk3-collegue-triste",
+   "st": 0,
+   "title": "Une collègue qui pleure",
+   "who": "小美",
+   "whoFr": "Collègue",
+   "intro": "Pendant la pause, une jeune collègue chinoise pleure dans un coin.",
+   "start": "a",
+   "nodes": {
+    "a": {
+     "h": "我……我做错了，经理很生气。",
+     "p": "Wǒ… wǒ zuò cuò le, jīnglǐ hěn shēngqì.",
+     "fr": "J’ai… j’ai fait une erreur, le directeur est très fâché.",
+     "o": [
+      {
+       "h": "别哭了，别难过。",
+       "p": "Bié kū le, bié nánguò.",
+       "fr": "Ne pleure plus, ne sois pas triste.",
+       "ok": 1,
+       "n": "b"
+      },
+      {
+       "h": "你奇怪极了。",
+       "p": "Nǐ qíguài jí le.",
+       "fr": "Tu es super bizarre.",
+       "fix": "Oh là, ce n’est pas gentil ! Console-la : « 别哭了，别难过 »."
+      }
+     ]
+    },
+    "b": {
+     "h": "我很担心，他会不会让我走？",
+     "p": "Wǒ hěn dānxīn, tā huì bu huì ràng wǒ zǒu?",
+     "fr": "J’ai très peur… Il va me renvoyer ?",
+     "o": [
+      {
+       "h": "别担心，我们一起去跟他说。",
+       "p": "Bié dānxīn, wǒmen yìqǐ qù gēn tā shuō.",
+       "fr": "Ne t’inquiète pas, allons lui parler ensemble.",
+       "ok": 1,
+       "n": "c"
+      },
+      {
+       "h": "别担心，你走吧。",
+       "p": "Bié dānxīn, nǐ zǒu ba.",
+       "fr": "Ne t’inquiète pas, va-t’en.",
+       "fix": "Elle va croire que tu veux qu’elle parte ! Dis plutôt : « 别担心，我们一起去跟他说 »."
+      }
+     ]
+    },
+    "c": {
+     "h": "谢谢你，{name}！你真热情。",
+     "p": "Xièxie nǐ, {name}! Nǐ zhēn rèqíng.",
+     "fr": "Merci, {name} ! Tu es vraiment gentille.",
+     "o": [
+      {
+       "h": "不客气，我们是朋友啊！",
+       "p": "Bú kèqi, wǒmen shì péngyou a!",
+       "fr": "De rien, on est amies !",
+       "ok": 1,
+       "n": "end"
+      },
+      {
+       "h": "不客气，我们是朋友极了。",
+       "p": "Bú kèqi, wǒmen shì péngyou jí le.",
+       "fr": "(极了 mal placé)",
+       "fix": "极了 va après un adjectif, pas après un nom. Dis : « 我们是朋友啊！ »"
+      }
+     ]
+    },
+    "end": {
+     "h": "有你在，我放心了。",
+     "p": "Yǒu nǐ zài, wǒ fàngxīn le.",
+     "fr": "Avec toi à côté, je suis rassurée.",
+     "end": 1
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,598 @@
+{
+ "branch": "hsk",
+ "level": 3,
+ "title": "HSK 3 · 8 — L’argent : payer, prêter, rendre",
+ "desc": "Compter la monnaie, dépenser, prêter et rendre de l’argent, choisir une boisson. 15 mots HSK 3 et 14 phrases.",
+ "grammar": {
+  "title": "只 et 才 : « seulement »",
+  "explain": "只 = seulement, devant le verbe : 我只有一百块 = je n’ai que cent. 才 = « seulement » quand c’est plus tard (ou moins) que prévu : 他十点才来 = il n’est arrivé qu’à 10 h.",
+  "examples": [
+   {
+    "h": "我只有一百块。",
+    "p": "Wǒ zhǐ yǒu yì bǎi kuài.",
+    "fr": "Je n’ai que cent."
+   },
+   {
+    "h": "我只喝水。",
+    "p": "Wǒ zhǐ hē shuǐ.",
+    "fr": "Je ne bois que de l’eau."
+   },
+   {
+    "h": "我下个月才有钱。",
+    "p": "Wǒ xià ge yuè cái yǒu qián.",
+    "fr": "Je n’aurai de l’argent que le mois prochain."
+   },
+   {
+    "h": "他十点才来。",
+    "p": "Tā shí diǎn cái lái.",
+    "fr": "Il n’est arrivé qu’à 10 h."
+   }
+  ],
+  "tip": "Sur les étiquettes, on lit 元, 角, 分 ; à l’oral, on dit 块 et 毛 : 3,50 = 三块五. Et 还 se lit huán quand il veut dire « rendre » (还钱)."
+ },
+ "items": [
+  {
+   "id": "h308_yigong",
+   "h": "一共",
+   "p": "yi-gong",
+   "t": [
+    2,
+    4
+   ],
+   "fr": "En tout",
+   "st": 0
+  },
+  {
+   "id": "h308_zhezhong",
+   "h": "这种",
+   "p": "zhe-zhong",
+   "t": [
+    4,
+    3
+   ],
+   "fr": "Cette sorte, ce genre (种 = sorte)",
+   "st": 0
+  },
+  {
+   "id": "h308_jiao",
+   "h": "角",
+   "p": "jiao",
+   "t": [
+    3
+   ],
+   "fr": "Dixième de yuan (毛 à l’oral)",
+   "st": 0
+  },
+  {
+   "id": "h308_fen",
+   "h": "分",
+   "p": "fen",
+   "t": [
+    1
+   ],
+   "fr": "Centime ; minute",
+   "st": 0
+  },
+  {
+   "id": "h308_huaqian",
+   "h": "花钱",
+   "p": "hua qian",
+   "t": [
+    1,
+    2
+   ],
+   "fr": "Dépenser de l’argent",
+   "st": 0
+  },
+  {
+   "id": "h308_jie",
+   "h": "借",
+   "p": "jie",
+   "t": [
+    4
+   ],
+   "fr": "Prêter, emprunter",
+   "st": 0
+  },
+  {
+   "id": "h308_huanqian",
+   "h": "还钱",
+   "p": "huan qian",
+   "t": [
+    2,
+    2
+   ],
+   "fr": "Rendre l’argent",
+   "st": 0
+  },
+  {
+   "id": "h308_zhiyou",
+   "h": "只有",
+   "p": "zhi-you",
+   "t": [
+    3,
+    3
+   ],
+   "fr": "Seulement, il n’y a que (只 = seulement)",
+   "st": 0,
+   "s": [
+    2,
+    3
+   ]
+  },
+  {
+   "id": "h308_cai",
+   "h": "才",
+   "p": "cai",
+   "t": [
+    2
+   ],
+   "fr": "Seulement ; pas avant (plus tard que prévu)",
+   "st": 0
+  },
+  {
+   "id": "h308_cha",
+   "h": "差",
+   "p": "cha",
+   "t": [
+    4
+   ],
+   "fr": "Manquer, il manque",
+   "st": 0
+  },
+  {
+   "id": "h308_yinhang",
+   "h": "银行",
+   "p": "yin-hang",
+   "t": [
+    2,
+    2
+   ],
+   "fr": "Banque",
+   "st": 0
+  },
+  {
+   "id": "h308_guozhi",
+   "h": "果汁",
+   "p": "guo-zhi",
+   "t": [
+    3,
+    1
+   ],
+   "fr": "Jus de fruits",
+   "st": 0
+  },
+  {
+   "id": "h308_pijiu",
+   "h": "啤酒",
+   "p": "pi-jiu",
+   "t": [
+    2,
+    3
+   ],
+   "fr": "Bière",
+   "st": 0
+  },
+  {
+   "id": "h308_yinliao",
+   "h": "饮料",
+   "p": "yin-liao",
+   "t": [
+    3,
+    4
+   ],
+   "fr": "Boisson",
+   "st": 0
+  },
+  {
+   "id": "h308_xinxian",
+   "h": "新鲜",
+   "p": "xin-xian",
+   "t": [
+    1,
+    1
+   ],
+   "fr": "Frais",
+   "st": 0
+  },
+  {
+   "id": "h308_s_yigong",
+   "h": "一共三百块",
+   "p": "yi-gong san bai kuai",
+   "t": [
+    2,
+    4,
+    1,
+    3,
+    4
+   ],
+   "fr": "Trois cents en tout",
+   "st": 0
+  },
+  {
+   "id": "h308_s_sankuaiwu",
+   "h": "三块五",
+   "p": "san kuai wu",
+   "t": [
+    1,
+    4,
+    3
+   ],
+   "fr": "Trois yuans cinquante",
+   "st": 0
+  },
+  {
+   "id": "h308_s_zhiyou",
+   "h": "我只有一百块",
+   "p": "wo zhi-you yi bai kuai",
+   "t": [
+    3,
+    3,
+    3,
+    4,
+    3,
+    4
+   ],
+   "fr": "Je n’ai que cent",
+   "st": 0,
+   "s": [
+    2,
+    2,
+    3,
+    4,
+    3,
+    4
+   ]
+  },
+  {
+   "id": "h308_s_jieqian",
+   "h": "你能借我一点儿钱吗",
+   "p": "ni neng jie wo yi-dian-r qian ma",
+   "t": [
+    3,
+    2,
+    4,
+    3,
+    4,
+    3,
+    0,
+    2,
+    0
+   ],
+   "fr": "Tu peux me prêter un peu d’argent ?",
+   "st": 0
+  },
+  {
+   "id": "h308_s_huanqian",
+   "h": "我明天还你钱",
+   "p": "wo ming-tian huan ni qian",
+   "t": [
+    3,
+    2,
+    1,
+    2,
+    3,
+    2
+   ],
+   "fr": "Je te rends l’argent demain",
+   "st": 0,
+   "m": "Si tu empruntes à une collègue, rassure-la : 我明天还你钱。"
+  },
+  {
+   "id": "h308_s_cai",
+   "h": "我下个月才有钱",
+   "p": "wo xia ge yue cai you qian",
+   "t": [
+    3,
+    4,
+    0,
+    4,
+    2,
+    3,
+    2
+   ],
+   "fr": "Je n’aurai de l’argent que le mois prochain",
+   "st": 0
+  },
+  {
+   "id": "h308_s_cha",
+   "h": "还差十块",
+   "p": "hai cha shi kuai",
+   "t": [
+    2,
+    4,
+    2,
+    4
+   ],
+   "fr": "Il manque encore dix",
+   "st": 0
+  },
+  {
+   "id": "h308_s_chawufen",
+   "h": "差五分八点",
+   "p": "cha wu fen ba dian",
+   "t": [
+    4,
+    3,
+    1,
+    1,
+    3
+   ],
+   "fr": "Huit heures moins cinq",
+   "st": 0
+  },
+  {
+   "id": "h308_s_huaqian",
+   "h": "你花了多少钱",
+   "p": "ni hua le duo-shao qian",
+   "t": [
+    3,
+    1,
+    0,
+    1,
+    3,
+    2
+   ],
+   "fr": "Tu as dépensé combien ?",
+   "st": 0
+  },
+  {
+   "id": "h308_s_yinhang",
+   "h": "我去银行取钱",
+   "p": "wo qu yin-hang qu qian",
+   "t": [
+    3,
+    4,
+    2,
+    2,
+    3,
+    2
+   ],
+   "fr": "Je vais retirer de l’argent à la banque",
+   "st": 0
+  },
+  {
+   "id": "h308_s_nazhong",
+   "h": "你要哪种饮料",
+   "p": "ni yao na zhong yin-liao",
+   "t": [
+    3,
+    4,
+    3,
+    3,
+    3,
+    4
+   ],
+   "fr": "Tu veux quelle boisson ?",
+   "st": 0,
+   "s": [
+    3,
+    4,
+    2,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "id": "h308_s_guozhi",
+   "h": "来一杯果汁",
+   "p": "lai yi bei guo-zhi",
+   "t": [
+    2,
+    4,
+    1,
+    3,
+    1
+   ],
+   "fr": "Un jus de fruits, s’il te plaît",
+   "st": 0
+  },
+  {
+   "id": "h308_s_pijiu",
+   "h": "我不喝啤酒",
+   "p": "wo bu he pi-jiu",
+   "t": [
+    3,
+    4,
+    1,
+    2,
+    3
+   ],
+   "fr": "Je ne bois pas de bière",
+   "st": 0
+  },
+  {
+   "id": "h308_s_xinxian",
+   "h": "这种水果很新鲜",
+   "p": "zhe zhong shui-guo hen xin-xian",
+   "t": [
+    4,
+    3,
+    3,
+    3,
+    3,
+    1,
+    1
+   ],
+   "fr": "Ces fruits sont très frais",
+   "st": 0,
+   "s": [
+    4,
+    2,
+    2,
+    2,
+    3,
+    1,
+    1
+   ]
+  }
+ ],
+ "pairs": [
+  [
+   {
+    "h": "借",
+    "p": "jie",
+    "t": 4,
+    "fr": "prêter"
+   },
+   {
+    "h": "姐",
+    "p": "jie",
+    "t": 3,
+    "fr": "grande sœur"
+   }
+  ],
+  [
+   {
+    "h": "才",
+    "p": "cai",
+    "t": 2,
+    "fr": "seulement"
+   },
+   {
+    "h": "菜",
+    "p": "cai",
+    "t": 4,
+    "fr": "plat, légume"
+   }
+  ]
+ ],
+ "chars": [
+  {
+   "c": "共",
+   "p": "gòng",
+   "m": "ensemble",
+   "r": "八",
+   "rm": "huit"
+  },
+  {
+   "c": "种",
+   "p": "zhǒng",
+   "m": "sorte",
+   "r": "禾",
+   "rm": "céréale"
+  },
+  {
+   "c": "角",
+   "p": "jiǎo",
+   "m": "corne ; dixième de yuan",
+   "r": "角",
+   "rm": "corne"
+  },
+  {
+   "c": "借",
+   "p": "jiè",
+   "m": "prêter",
+   "r": "亻",
+   "rm": "personne"
+  },
+  {
+   "c": "还",
+   "p": "huán",
+   "m": "rendre (aussi hái : encore)",
+   "r": "辶",
+   "rm": "marche"
+  },
+  {
+   "c": "只",
+   "p": "zhǐ",
+   "m": "seulement",
+   "r": "口",
+   "rm": "bouche"
+  },
+  {
+   "c": "银",
+   "p": "yín",
+   "m": "argent (métal)",
+   "r": "钅",
+   "rm": "métal"
+  },
+  {
+   "c": "酒",
+   "p": "jiǔ",
+   "m": "alcool",
+   "r": "酉",
+   "rm": "jarre"
+  }
+ ],
+ "convs": [
+  {
+   "id": "hsk3-preter",
+   "st": 0,
+   "title": "Prêter de l’argent",
+   "who": "小张",
+   "whoFr": "Collègue",
+   "intro": "C’est la fin du mois. Un collègue chinois vient te voir, un peu gêné.",
+   "start": "a",
+   "nodes": {
+    "a": {
+     "h": "{name}，你能借我两百块吗？",
+     "p": "{name}, nǐ néng jiè wǒ liǎng bǎi kuài ma?",
+     "fr": "{name}, tu peux me prêter deux cents ?",
+     "o": [
+      {
+       "h": "我只有一百块，可以吗？",
+       "p": "Wǒ zhǐ yǒu yì bǎi kuài, kěyǐ ma?",
+       "fr": "Je n’ai que cent, ça va ?",
+       "ok": 1,
+       "n": "b"
+      },
+      {
+       "h": "我才有一百块。",
+       "p": "Wǒ cái yǒu yì bǎi kuài.",
+       "fr": "(mauvais mot)",
+       "fix": "Ici, pour « seulement », c’est 只 : « 我只有一百块 »."
+      }
+     ]
+    },
+    "b": {
+     "h": "可以，谢谢！我下个星期还你。",
+     "p": "Kěyǐ, xièxie! Wǒ xià ge xīngqī huán nǐ.",
+     "fr": "Oui, merci ! Je te rends ça la semaine prochaine.",
+     "o": [
+      {
+       "h": "好的，不着急。",
+       "p": "Hǎo de, bù zháojí.",
+       "fr": "D’accord, rien ne presse.",
+       "ok": 1,
+       "n": "c"
+      },
+      {
+       "h": "好的，你借我。",
+       "p": "Hǎo de, nǐ jiè wǒ.",
+       "fr": "D’accord, prête-moi.",
+       "fix": "C’est lui qui va rendre l’argent. Dis : « 好的，不着急 » (rien ne presse)."
+      }
+     ]
+    },
+    "c": {
+     "h": "你真好！我请你喝饮料吧，你喝什么？",
+     "p": "Nǐ zhēn hǎo! Wǒ qǐng nǐ hē yǐnliào ba, nǐ hē shénme?",
+     "fr": "Tu es gentille ! Je t’offre une boisson, tu prends quoi ?",
+     "o": [
+      {
+       "h": "来一杯果汁吧。",
+       "p": "Lái yì bēi guǒzhī ba.",
+       "fr": "Un jus de fruits, alors.",
+       "ok": 1,
+       "n": "end"
+      },
+      {
+       "h": "来一个果汁吧。",
+       "p": "Lái yí ge guǒzhī ba.",
+       "fr": "(mauvais mot pour compter)",
+       "fix": "Pour une boisson, on compte avec 杯 (verre) : « 来一杯果汁吧 »."
+      }
+     ]
+    },
+    "end": {
+     "h": "好，我去买！",
+     "p": "Hǎo, wǒ qù mǎi!",
+     "fr": "D’accord, je vais l’acheter !",
+     "end": 1
+    }
+   }
+  }
+ ]
+}

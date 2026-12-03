@@ -1,0 +1,630 @@
+{
+ "branch": "hsk",
+ "level": 3,
+ "title": "HSK 3 · 2 — Prendre soin de ton corps",
+ "desc": "Le visage, les oreilles, les jambes, tes habitudes de chaque jour et des conseils de santé. 15 mots HSK 3 et 14 phrases.",
+ "grammar": {
+  "title": "一… 就… : « dès que… »",
+  "explain": "Pour dire qu’une chose arrive juste après une autre, mets 一 devant la première action et 就 devant la deuxième : 我一回家就洗澡 = dès que je rentre, je me douche. Le sujet se met avant 一.",
+  "examples": [
+   {
+    "h": "我一回家就洗澡。",
+    "p": "Wǒ yì huí jiā jiù xǐzǎo.",
+    "fr": "Dès que je rentre, je me douche."
+   },
+   {
+    "h": "他一下班就走了。",
+    "p": "Tā yí xià bān jiù zǒu le.",
+    "fr": "Dès la fin du travail, il est parti."
+   },
+   {
+    "h": "我一累就头疼。",
+    "p": "Wǒ yí lèi jiù tóu téng.",
+    "fr": "Dès que je suis fatiguée, j’ai mal à la tête."
+   },
+   {
+    "h": "你一说我就明白了。",
+    "p": "Nǐ yì shuō wǒ jiù míngbai le.",
+    "fr": "Dès que tu l’as dit, j’ai compris."
+   }
+  ],
+  "tip": "应该 = « il faut, tu devrais » : 你应该休息 = tu devrais te reposer. C’est un conseil gentil, pas un ordre."
+ },
+ "items": [
+  {
+   "id": "h302_bizi",
+   "h": "鼻子",
+   "p": "bi-zi",
+   "t": [
+    2,
+    0
+   ],
+   "fr": "Nez",
+   "st": 0
+  },
+  {
+   "id": "h302_erduo",
+   "h": "耳朵",
+   "p": "er-duo",
+   "t": [
+    3,
+    0
+   ],
+   "fr": "Oreille",
+   "st": 0
+  },
+  {
+   "id": "h302_lian",
+   "h": "脸",
+   "p": "lian",
+   "t": [
+    3
+   ],
+   "fr": "Visage",
+   "st": 0
+  },
+  {
+   "id": "h302_tui",
+   "h": "腿",
+   "p": "tui",
+   "t": [
+    3
+   ],
+   "fr": "Jambe",
+   "st": 0
+  },
+  {
+   "id": "h302_kou",
+   "h": "口",
+   "p": "kou",
+   "t": [
+    3
+   ],
+   "fr": "Bouche ; (pour compter les gens d’une famille)",
+   "st": 0
+  },
+  {
+   "id": "h302_toufa",
+   "h": "头发",
+   "p": "tou-fa",
+   "t": [
+    2,
+    0
+   ],
+   "fr": "Cheveux",
+   "st": 0
+  },
+  {
+   "id": "h302_yanjing",
+   "h": "眼镜",
+   "p": "yan-jing",
+   "t": [
+    3,
+    4
+   ],
+   "fr": "Lunettes",
+   "st": 0
+  },
+  {
+   "id": "h302_mi",
+   "h": "米",
+   "p": "mi",
+   "t": [
+    3
+   ],
+   "fr": "Mètre",
+   "st": 0
+  },
+  {
+   "id": "h302_jiankang",
+   "h": "健康",
+   "p": "jian-kang",
+   "t": [
+    4,
+    1
+   ],
+   "fr": "Santé, en bonne santé",
+   "st": 0
+  },
+  {
+   "id": "h302_duanlian",
+   "h": "锻炼",
+   "p": "duan-lian",
+   "t": [
+    4,
+    4
+   ],
+   "fr": "Faire de l’exercice, s’entraîner",
+   "st": 0
+  },
+  {
+   "id": "h302_shuaya",
+   "h": "刷牙",
+   "p": "shua-ya",
+   "t": [
+    1,
+    2
+   ],
+   "fr": "Se brosser les dents",
+   "st": 0
+  },
+  {
+   "id": "h302_xizao",
+   "h": "洗澡",
+   "p": "xi-zao",
+   "t": [
+    3,
+    3
+   ],
+   "fr": "Se laver, prendre une douche",
+   "st": 0,
+   "s": [
+    2,
+    3
+   ]
+  },
+  {
+   "id": "h302_xiguan",
+   "h": "习惯",
+   "p": "xi-guan",
+   "t": [
+    2,
+    4
+   ],
+   "fr": "Habitude ; s’habituer",
+   "st": 0
+  },
+  {
+   "id": "h302_yiban",
+   "h": "一般",
+   "p": "yi-ban",
+   "t": [
+    4,
+    1
+   ],
+   "fr": "En général, d’habitude",
+   "st": 0
+  },
+  {
+   "id": "h302_yinggai",
+   "h": "应该",
+   "p": "ying-gai",
+   "t": [
+    1,
+    1
+   ],
+   "fr": "Devoir (il faut, tu devrais)",
+   "st": 0
+  },
+  {
+   "id": "h302_s_yihuijia",
+   "h": "我一回家就洗澡",
+   "p": "wo yi hui jia jiu xi-zao",
+   "t": [
+    3,
+    4,
+    2,
+    1,
+    4,
+    3,
+    3
+   ],
+   "fr": "Dès que je rentre, je me douche",
+   "st": 0,
+   "s": [
+    3,
+    4,
+    2,
+    1,
+    4,
+    2,
+    3
+   ]
+  },
+  {
+   "id": "h302_s_yiqichuang",
+   "h": "我一起床就刷牙",
+   "p": "wo yi qi-chuang jiu shua-ya",
+   "t": [
+    3,
+    4,
+    3,
+    2,
+    4,
+    1,
+    2
+   ],
+   "fr": "Dès que je me lève, je me brosse les dents",
+   "st": 0
+  },
+  {
+   "id": "h302_s_tuiteng",
+   "h": "我的腿很疼",
+   "p": "wo de tui hen teng",
+   "t": [
+    3,
+    0,
+    3,
+    3,
+    2
+   ],
+   "fr": "J’ai très mal à la jambe",
+   "st": 0,
+   "s": [
+    3,
+    0,
+    2,
+    3,
+    2
+   ]
+  },
+  {
+   "id": "h302_s_jiankang",
+   "h": "祝你身体健康",
+   "p": "zhu ni shen-ti jian-kang",
+   "t": [
+    4,
+    3,
+    1,
+    3,
+    4,
+    1
+   ],
+   "fr": "Je te souhaite une bonne santé",
+   "st": 0
+  },
+  {
+   "id": "h302_s_duanlian",
+   "h": "我每天锻炼身体",
+   "p": "wo mei-tian duan-lian shen-ti",
+   "t": [
+    3,
+    3,
+    1,
+    4,
+    4,
+    1,
+    3
+   ],
+   "fr": "Je fais du sport tous les jours",
+   "st": 0,
+   "s": [
+    2,
+    3,
+    1,
+    4,
+    4,
+    1,
+    3
+   ]
+  },
+  {
+   "id": "h302_s_yinggai",
+   "h": "你应该休息",
+   "p": "ni ying-gai xiu-xi",
+   "t": [
+    3,
+    1,
+    1,
+    1,
+    0
+   ],
+   "fr": "Tu devrais te reposer",
+   "st": 0
+  },
+  {
+   "id": "h302_s_buxiguan",
+   "h": "我还不习惯",
+   "p": "wo hai bu xi-guan",
+   "t": [
+    3,
+    2,
+    4,
+    2,
+    4
+   ],
+   "fr": "Je n’ai pas encore l’habitude",
+   "st": 0
+  },
+  {
+   "id": "h302_s_xiguanle",
+   "h": "我习惯了",
+   "p": "wo xi-guan le",
+   "t": [
+    3,
+    2,
+    4,
+    0
+   ],
+   "fr": "Je m’y suis habituée",
+   "st": 0,
+   "m": "Quand un collègue chinois te demande si le travail de nuit va, réponds : 我习惯了。"
+  },
+  {
+   "id": "h302_s_yiban",
+   "h": "我一般七点上班",
+   "p": "wo yi-ban qi dian shang-ban",
+   "t": [
+    3,
+    4,
+    1,
+    1,
+    3,
+    4,
+    1
+   ],
+   "fr": "D’habitude, je commence à 7 h",
+   "st": 0
+  },
+  {
+   "id": "h302_s_yanjing",
+   "h": "我的眼镜呢",
+   "p": "wo de yan-jing ne",
+   "t": [
+    3,
+    0,
+    3,
+    4,
+    0
+   ],
+   "fr": "Où sont mes lunettes ?",
+   "st": 0
+  },
+  {
+   "id": "h302_s_yimiliuwu",
+   "h": "我一米六五",
+   "p": "wo yi mi liu wu",
+   "t": [
+    3,
+    4,
+    3,
+    4,
+    3
+   ],
+   "fr": "Je mesure 1,65 m",
+   "st": 0
+  },
+  {
+   "id": "h302_s_wukouren",
+   "h": "我家有五口人",
+   "p": "wo jia you wu kou ren",
+   "t": [
+    3,
+    1,
+    3,
+    3,
+    3,
+    2
+   ],
+   "fr": "Nous sommes cinq dans ma famille",
+   "st": 0,
+   "s": [
+    3,
+    1,
+    2,
+    2,
+    3,
+    2
+   ]
+  },
+  {
+   "id": "h302_s_ganmao",
+   "h": "我感冒了，鼻子不舒服",
+   "p": "wo gan-mao le bi-zi bu shu-fu",
+   "t": [
+    3,
+    3,
+    4,
+    0,
+    2,
+    0,
+    4,
+    1,
+    0
+   ],
+   "fr": "J’ai un rhume, mon nez me gêne",
+   "st": 0,
+   "s": [
+    2,
+    3,
+    4,
+    0,
+    2,
+    0,
+    4,
+    1,
+    0
+   ]
+  },
+  {
+   "id": "h302_s_xilian",
+   "h": "洗脸",
+   "p": "xi lian",
+   "t": [
+    3,
+    3
+   ],
+   "fr": "Se laver le visage",
+   "st": 0,
+   "s": [
+    2,
+    3
+   ]
+  }
+ ],
+ "pairs": [
+  [
+   {
+    "h": "脸",
+    "p": "lian",
+    "t": 3,
+    "fr": "visage"
+   },
+   {
+    "h": "练",
+    "p": "lian",
+    "t": 4,
+    "fr": "exercer (锻炼)"
+   }
+  ],
+  [
+   {
+    "h": "腿",
+    "p": "tui",
+    "t": 3,
+    "fr": "jambe"
+   },
+   {
+    "h": "推",
+    "p": "tui",
+    "t": 1,
+    "fr": "pousser"
+   }
+  ]
+ ],
+ "chars": [
+  {
+   "c": "耳",
+   "p": "ěr",
+   "m": "oreille",
+   "r": "耳",
+   "rm": "oreille"
+  },
+  {
+   "c": "脸",
+   "p": "liǎn",
+   "m": "visage",
+   "r": "月",
+   "rm": "chair"
+  },
+  {
+   "c": "腿",
+   "p": "tuǐ",
+   "m": "jambe",
+   "r": "月",
+   "rm": "chair"
+  },
+  {
+   "c": "健",
+   "p": "jiàn",
+   "m": "fort, en forme",
+   "r": "亻",
+   "rm": "personne"
+  },
+  {
+   "c": "康",
+   "p": "kāng",
+   "m": "santé",
+   "r": "广",
+   "rm": "abri"
+  },
+  {
+   "c": "刷",
+   "p": "shuā",
+   "m": "brosser",
+   "r": "刂",
+   "rm": "couteau"
+  },
+  {
+   "c": "牙",
+   "p": "yá",
+   "m": "dent",
+   "r": "牙",
+   "rm": "dent"
+  },
+  {
+   "c": "澡",
+   "p": "zǎo",
+   "m": "se laver",
+   "r": "氵",
+   "rm": "eau"
+  }
+ ],
+ "convs": [
+  {
+   "id": "hsk3-sante",
+   "st": 0,
+   "title": "Une collègue fatiguée",
+   "who": "小李",
+   "whoFr": "Collègue",
+   "intro": "Ta collègue chinoise a l’air très fatiguée à l’atelier.",
+   "start": "a",
+   "nodes": {
+    "a": {
+     "h": "我最近很累，腿也很疼。",
+     "p": "Wǒ zuìjìn hěn lèi, tuǐ yě hěn téng.",
+     "fr": "Je suis très fatiguée ces jours-ci, et j’ai mal aux jambes.",
+     "o": [
+      {
+       "h": "你应该多休息。",
+       "p": "Nǐ yīnggāi duō xiūxi.",
+       "fr": "Tu devrais te reposer davantage.",
+       "ok": 1,
+       "n": "b"
+      },
+      {
+       "h": "你应该多工作。",
+       "p": "Nǐ yīnggāi duō gōngzuò.",
+       "fr": "Tu devrais travailler davantage.",
+       "fix": "Oh non ! Conseille-lui plutôt de se reposer : « 你应该多休息 »."
+      }
+     ]
+    },
+    "b": {
+     "h": "但是我一回家就要做饭。",
+     "p": "Dànshì wǒ yì huí jiā jiù yào zuò fàn.",
+     "fr": "Mais dès que je rentre, je dois faire à manger.",
+     "o": [
+      {
+       "h": "吃饭以后，你一般几点睡觉？",
+       "p": "Chī fàn yǐhòu, nǐ yìbān jǐ diǎn shuìjiào?",
+       "fr": "Après le repas, tu te couches à quelle heure d’habitude ?",
+       "ok": 1,
+       "n": "c"
+      },
+      {
+       "h": "你一回家睡觉吧。",
+       "p": "Nǐ yì huí jiā shuìjiào ba.",
+       "fr": "(il manque un mot)",
+       "fix": "Avec 一…, il faut 就 : « 你一回家就睡觉吧 » (dès que tu rentres, va dormir)."
+      }
+     ]
+    },
+    "c": {
+     "h": "我一般十二点睡觉。",
+     "p": "Wǒ yìbān shí’èr diǎn shuìjiào.",
+     "fr": "D’habitude, je me couche à minuit.",
+     "o": [
+      {
+       "h": "太晚了！你应该早一点儿睡觉。",
+       "p": "Tài wǎn le! Nǐ yīnggāi zǎo yìdiǎnr shuìjiào.",
+       "fr": "C’est trop tard ! Tu devrais te coucher un peu plus tôt.",
+       "ok": 1,
+       "n": "end"
+      },
+      {
+       "h": "太晚了！你一般应该睡觉。",
+       "p": "Tài wǎn le! Nǐ yìbān yīnggāi shuìjiào.",
+       "fr": "(phrase pas claire)",
+       "fix": "Dis : « 你应该早一点儿睡觉 » (tu devrais te coucher un peu plus tôt)."
+      }
+     ]
+    },
+    "end": {
+     "h": "你说得对，身体健康最重要！",
+     "p": "Nǐ shuō de duì, shēntǐ jiànkāng zuì zhòngyào!",
+     "fr": "Tu as raison, la santé, c’est le plus important !",
+     "end": 1
+    }
+   }
+  }
+ ],
+ "bonus": [
+  {
+   "h": "早睡早起身体好",
+   "p": "zǎo shuì zǎo qǐ shēntǐ hǎo",
+   "fr": "Se coucher tôt et se lever tôt, c’est bon pour la santé",
+   "note": "Un conseil que les mamans chinoises répètent souvent."
+  }
+ ]
+}

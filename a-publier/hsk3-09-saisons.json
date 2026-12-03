@@ -1,0 +1,551 @@
+{
+ "branch": "hsk",
+ "level": 3,
+ "title": "HSK 3 · 9 — Saisons, soleil et nuages",
+ "desc": "Les quatre saisons, le vent, le soleil, la lune, et dire que ça change « de plus en plus ». 12 mots HSK 3 et 14 phrases.",
+ "grammar": {
+  "title": "越来越 + adjectif : « de plus en plus »",
+  "explain": "越来越 + adjectif montre que ça change peu à peu : 越来越热 = de plus en plus chaud. On ajoute souvent 了 à la fin. Pas de 很 : on dit 越来越好, jamais 越来越很好.",
+  "examples": [
+   {
+    "h": "天气越来越热了。",
+    "p": "Tiānqì yuè lái yuè rè le.",
+    "fr": "Il fait de plus en plus chaud."
+   },
+   {
+    "h": "你的汉语越来越好了。",
+    "p": "Nǐ de Hànyǔ yuè lái yuè hǎo le.",
+    "fr": "Ton chinois est de mieux en mieux."
+   },
+   {
+    "h": "工作越来越忙。",
+    "p": "Gōngzuò yuè lái yuè máng.",
+    "fr": "Le travail est de plus en plus chargé."
+   },
+   {
+    "h": "东西越来越贵了。",
+    "p": "Dōngxi yuè lái yuè guì le.",
+    "fr": "Tout devient de plus en plus cher."
+   }
+  ],
+  "tip": "Les saisons se disent avec 天 : 春天, 夏天, 秋天, 冬天. Au Togo, on parle plutôt de saison des pluies (雨季, yǔjì) et de saison sèche (旱季, hànjì)."
+ },
+ "items": [
+  {
+   "id": "h309_chun",
+   "h": "春",
+   "p": "chun",
+   "t": [
+    1
+   ],
+   "fr": "Printemps",
+   "st": 0
+  },
+  {
+   "id": "h309_xia",
+   "h": "夏",
+   "p": "xia",
+   "t": [
+    4
+   ],
+   "fr": "Été",
+   "st": 0
+  },
+  {
+   "id": "h309_qiu",
+   "h": "秋",
+   "p": "qiu",
+   "t": [
+    1
+   ],
+   "fr": "Automne",
+   "st": 0
+  },
+  {
+   "id": "h309_dong",
+   "h": "冬",
+   "p": "dong",
+   "t": [
+    1
+   ],
+   "fr": "Hiver",
+   "st": 0
+  },
+  {
+   "id": "h309_jijie",
+   "h": "季节",
+   "p": "ji-jie",
+   "t": [
+    4,
+    2
+   ],
+   "fr": "Saison",
+   "st": 0
+  },
+  {
+   "id": "h309_guafeng",
+   "h": "刮风",
+   "p": "gua feng",
+   "t": [
+    1,
+    1
+   ],
+   "fr": "Il y a du vent (le vent souffle)",
+   "st": 0
+  },
+  {
+   "id": "h309_taiyang",
+   "h": "太阳",
+   "p": "tai-yang",
+   "t": [
+    4,
+    2
+   ],
+   "fr": "Soleil",
+   "st": 0
+  },
+  {
+   "id": "h309_yueliang",
+   "h": "月亮",
+   "p": "yue-liang",
+   "t": [
+    4,
+    0
+   ],
+   "fr": "Lune",
+   "st": 0
+  },
+  {
+   "id": "h309_yun",
+   "h": "云",
+   "p": "yun",
+   "t": [
+    2
+   ],
+   "fr": "Nuage",
+   "st": 0
+  },
+  {
+   "id": "h309_bianhua",
+   "h": "变化",
+   "p": "bian-hua",
+   "t": [
+    4,
+    4
+   ],
+   "fr": "Changement ; changer",
+   "st": 0
+  },
+  {
+   "id": "h309_yue",
+   "h": "越",
+   "p": "yue",
+   "t": [
+    4
+   ],
+   "fr": "De plus en plus (越来越)",
+   "st": 0
+  },
+  {
+   "id": "h309_san",
+   "h": "伞",
+   "p": "san",
+   "t": [
+    3
+   ],
+   "fr": "Parapluie",
+   "st": 0
+  },
+  {
+   "id": "h309_s_re",
+   "h": "天气越来越热了",
+   "p": "tian-qi yue lai yue re le",
+   "t": [
+    1,
+    4,
+    4,
+    2,
+    4,
+    4,
+    0
+   ],
+   "fr": "Il fait de plus en plus chaud",
+   "st": 0
+  },
+  {
+   "id": "h309_s_hanyu",
+   "h": "你的汉语越来越好了",
+   "p": "ni de Han-yu yue lai yue hao le",
+   "t": [
+    3,
+    0,
+    4,
+    3,
+    4,
+    2,
+    4,
+    3,
+    0
+   ],
+   "fr": "Ton chinois est de mieux en mieux",
+   "st": 0
+  },
+  {
+   "id": "h309_s_mang",
+   "h": "工作越来越忙",
+   "p": "gong-zuo yue lai yue mang",
+   "t": [
+    1,
+    4,
+    4,
+    2,
+    4,
+    2
+   ],
+   "fr": "Le travail est de plus en plus chargé",
+   "st": 0
+  },
+  {
+   "id": "h309_s_guafeng",
+   "h": "今天刮风了",
+   "p": "jin-tian gua feng le",
+   "t": [
+    1,
+    1,
+    1,
+    1,
+    0
+   ],
+   "fr": "Il y a du vent aujourd’hui",
+   "st": 0
+  },
+  {
+   "id": "h309_s_daisan",
+   "h": "带伞吧，要下雨了",
+   "p": "dai san ba yao xia yu le",
+   "t": [
+    4,
+    3,
+    0,
+    4,
+    4,
+    3,
+    0
+   ],
+   "fr": "Prends un parapluie, il va pleuvoir",
+   "st": 0,
+   "m": "Le matin, s’il y a des nuages, dis à ta collègue : 带伞吧，要下雨了。"
+  },
+  {
+   "id": "h309_s_taiyang",
+   "h": "太阳出来了",
+   "p": "tai-yang chu-lai le",
+   "t": [
+    4,
+    2,
+    1,
+    2,
+    0
+   ],
+   "fr": "Le soleil est sorti",
+   "st": 0
+  },
+  {
+   "id": "h309_s_yueliang",
+   "h": "月亮真漂亮",
+   "p": "yue-liang zhen piao-liang",
+   "t": [
+    4,
+    0,
+    1,
+    4,
+    0
+   ],
+   "fr": "La lune est vraiment belle",
+   "st": 0
+  },
+  {
+   "id": "h309_s_yun",
+   "h": "天上有很多云",
+   "p": "tian-shang you hen duo yun",
+   "t": [
+    1,
+    0,
+    3,
+    3,
+    1,
+    2
+   ],
+   "fr": "Il y a beaucoup de nuages dans le ciel",
+   "st": 0,
+   "s": [
+    1,
+    0,
+    2,
+    3,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "h309_s_jijie",
+   "h": "你最喜欢哪个季节",
+   "p": "ni zui xi-huan na-ge ji-jie",
+   "t": [
+    3,
+    4,
+    3,
+    0,
+    3,
+    0,
+    4,
+    2
+   ],
+   "fr": "Quelle saison préfères-tu ?",
+   "st": 0
+  },
+  {
+   "id": "h309_s_duoge",
+   "h": "多哥没有冬天",
+   "p": "Duo-ge mei-you dong-tian",
+   "t": [
+    1,
+    1,
+    2,
+    3,
+    1,
+    1
+   ],
+   "fr": "Au Togo, il n’y a pas d’hiver",
+   "st": 0
+  },
+  {
+   "id": "h309_s_xiatian",
+   "h": "中国的夏天很热",
+   "p": "zhong-guo de xia-tian hen re",
+   "t": [
+    1,
+    2,
+    0,
+    4,
+    1,
+    3,
+    4
+   ],
+   "fr": "En Chine, l’été est très chaud",
+   "st": 0
+  },
+  {
+   "id": "h309_s_chuntian",
+   "h": "春天来了",
+   "p": "chun-tian lai le",
+   "t": [
+    1,
+    1,
+    2,
+    0
+   ],
+   "fr": "Le printemps est arrivé",
+   "st": 0
+  },
+  {
+   "id": "h309_s_bianhua",
+   "h": "天气变化很大",
+   "p": "tian-qi bian-hua hen da",
+   "t": [
+    1,
+    4,
+    4,
+    4,
+    3,
+    4
+   ],
+   "fr": "Le temps change beaucoup",
+   "st": 0
+  },
+  {
+   "id": "h309_s_qiutian",
+   "h": "北京的秋天最漂亮",
+   "p": "Bei-jing de qiu-tian zui piao-liang",
+   "t": [
+    3,
+    1,
+    0,
+    1,
+    1,
+    4,
+    4,
+    0
+   ],
+   "fr": "À Pékin, l’automne est la plus belle saison",
+   "st": 0
+  }
+ ],
+ "pairs": [
+  [
+   {
+    "h": "伞",
+    "p": "san",
+    "t": 3,
+    "fr": "parapluie"
+   },
+   {
+    "h": "三",
+    "p": "san",
+    "t": 1,
+    "fr": "trois"
+   }
+  ],
+  [
+   {
+    "h": "秋",
+    "p": "qiu",
+    "t": 1,
+    "fr": "automne"
+   },
+   {
+    "h": "球",
+    "p": "qiu",
+    "t": 2,
+    "fr": "ballon"
+   }
+  ]
+ ],
+ "chars": [
+  {
+   "c": "春",
+   "p": "chūn",
+   "m": "printemps",
+   "r": "日",
+   "rm": "soleil"
+  },
+  {
+   "c": "夏",
+   "p": "xià",
+   "m": "été",
+   "r": "夊",
+   "rm": "pas lent"
+  },
+  {
+   "c": "秋",
+   "p": "qiū",
+   "m": "automne",
+   "r": "禾",
+   "rm": "céréale"
+  },
+  {
+   "c": "冬",
+   "p": "dōng",
+   "m": "hiver",
+   "r": "夂",
+   "rm": "pas lent"
+  },
+  {
+   "c": "季",
+   "p": "jì",
+   "m": "saison",
+   "r": "子",
+   "rm": "enfant"
+  },
+  {
+   "c": "刮",
+   "p": "guā",
+   "m": "souffler (le vent)",
+   "r": "刂",
+   "rm": "couteau"
+  },
+  {
+   "c": "阳",
+   "p": "yáng",
+   "m": "soleil",
+   "r": "阝",
+   "rm": "colline"
+  },
+  {
+   "c": "云",
+   "p": "yún",
+   "m": "nuage",
+   "r": "二",
+   "rm": "deux"
+  }
+ ],
+ "convs": [
+  {
+   "id": "hsk3-meteo",
+   "st": 0,
+   "title": "Il va pleuvoir",
+   "who": "李师傅",
+   "whoFr": "Technicien chinois",
+   "intro": "Un technicien chinois arrivé à Lomé le mois dernier regarde le ciel.",
+   "start": "a",
+   "nodes": {
+    "a": {
+     "h": "这里的天气跟中国不一样。",
+     "p": "Zhèlǐ de tiānqì gēn Zhōngguó bù yíyàng.",
+     "fr": "Le temps ici n’est pas comme en Chine.",
+     "o": [
+      {
+       "h": "对，多哥没有冬天。",
+       "p": "Duì, Duōgē méiyǒu dōngtiān.",
+       "fr": "Oui, au Togo il n’y a pas d’hiver.",
+       "ok": 1,
+       "n": "b"
+      },
+      {
+       "h": "对，多哥的冬天很冷。",
+       "p": "Duì, Duōgē de dōngtiān hěn lěng.",
+       "fr": "Oui, l’hiver au Togo est très froid.",
+       "fix": "Au Togo il fait chaud toute l’année ! Dis : « 对，多哥没有冬天 »."
+      }
+     ]
+    },
+    "b": {
+     "h": "最近天气越来越热了。",
+     "p": "Zuìjìn tiānqì yuè lái yuè rè le.",
+     "fr": "Ces jours-ci, il fait de plus en plus chaud.",
+     "o": [
+      {
+       "h": "是啊，三月最热。",
+       "p": "Shì a, sān yuè zuì rè.",
+       "fr": "Eh oui, mars est le mois le plus chaud.",
+       "ok": 1,
+       "n": "c"
+      },
+      {
+       "h": "是啊，越来越很热。",
+       "p": "Shì a, yuè lái yuè hěn rè.",
+       "fr": "(un mot en trop)",
+       "fix": "Pas de 很 après 越来越 : « 越来越热 »."
+      }
+     ]
+    },
+    "c": {
+     "h": "你看，天上有很多云。",
+     "p": "Nǐ kàn, tiānshang yǒu hěn duō yún.",
+     "fr": "Regarde, il y a plein de nuages.",
+     "o": [
+      {
+       "h": "要下雨了，带伞吧！",
+       "p": "Yào xià yǔ le, dài sǎn ba!",
+       "fr": "Il va pleuvoir, prends un parapluie !",
+       "ok": 1,
+       "n": "end"
+      },
+      {
+       "h": "要刮雨了。",
+       "p": "Yào guā yǔ le.",
+       "fr": "(mauvais mot)",
+       "fix": "刮 va avec le vent (刮风). Pour la pluie : « 要下雨了，带伞吧！ »"
+      }
+     ]
+    },
+    "end": {
+     "h": "谢谢！我马上去拿伞。",
+     "p": "Xièxie! Wǒ mǎshàng qù ná sǎn.",
+     "fr": "Merci ! Je vais tout de suite chercher un parapluie.",
+     "end": 1
+    }
+   }
+  }
+ ]
+}

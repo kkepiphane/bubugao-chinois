@@ -1,0 +1,572 @@
+{
+ "branch": "hsk",
+ "level": 3,
+ "title": "HSK 3 · 3 — Vêtements : essayer et changer",
+ "desc": "Chemise, pantalon, robe, casquette : essayer, échanger, dire que c’est pareil ou pas. 16 mots HSK 3 et 12 phrases.",
+ "grammar": {
+  "title": "A 跟 B 一样 : « A est comme B »",
+  "explain": "Pour dire que deux choses sont pareilles : A 跟 B 一样. Tu peux ajouter un adjectif après : 跟你一样高 = aussi grande que toi. Pour dire « pas pareil » : 不一样.",
+  "examples": [
+   {
+    "h": "我的鞋跟你的一样。",
+    "p": "Wǒ de xié gēn nǐ de yíyàng.",
+    "fr": "Mes chaussures sont comme les tiennes."
+   },
+   {
+    "h": "她跟我一样高。",
+    "p": "Tā gēn wǒ yíyàng gāo.",
+    "fr": "Elle est aussi grande que moi."
+   },
+   {
+    "h": "这两只鞋不一样。",
+    "p": "Zhè liǎng zhī xié bù yíyàng.",
+    "fr": "Ces deux chaussures ne sont pas pareilles."
+   },
+   {
+    "h": "今天跟昨天一样热。",
+    "p": "Jīntiān gēn zuótiān yíyàng rè.",
+    "fr": "Aujourd’hui, il fait aussi chaud qu’hier."
+   }
+  ],
+  "tip": "条 sert à compter les choses longues : 一条裤子, 一条裙子, 一条路. Pour une seule chaussure, on dit 一只鞋 ; pour la paire, 一双鞋."
+ },
+ "items": [
+  {
+   "id": "h303_chenshan",
+   "h": "衬衫",
+   "p": "chen-shan",
+   "t": [
+    4,
+    1
+   ],
+   "fr": "Chemise",
+   "st": 0
+  },
+  {
+   "id": "h303_kuzi",
+   "h": "裤子",
+   "p": "ku-zi",
+   "t": [
+    4,
+    0
+   ],
+   "fr": "Pantalon",
+   "st": 0
+  },
+  {
+   "id": "h303_qunzi",
+   "h": "裙子",
+   "p": "qun-zi",
+   "t": [
+    2,
+    0
+   ],
+   "fr": "Jupe, robe",
+   "st": 0
+  },
+  {
+   "id": "h303_maozi",
+   "h": "帽子",
+   "p": "mao-zi",
+   "t": [
+    4,
+    0
+   ],
+   "fr": "Chapeau, casquette",
+   "st": 0
+  },
+  {
+   "id": "h303_pixie",
+   "h": "皮鞋",
+   "p": "pi-xie",
+   "t": [
+    2,
+    2
+   ],
+   "fr": "Chaussures en cuir",
+   "st": 0
+  },
+  {
+   "id": "h303_bao",
+   "h": "包",
+   "p": "bao",
+   "t": [
+    1
+   ],
+   "fr": "Sac",
+   "st": 0
+  },
+  {
+   "id": "h303_tiao",
+   "h": "条",
+   "p": "tiao",
+   "t": [
+    2
+   ],
+   "fr": "(pour compter les choses longues : pantalon, jupe, rue)",
+   "st": 0
+  },
+  {
+   "id": "h303_shi",
+   "h": "试",
+   "p": "shi",
+   "t": [
+    4
+   ],
+   "fr": "Essayer",
+   "st": 0
+  },
+  {
+   "id": "h303_huan",
+   "h": "换",
+   "p": "huan",
+   "t": [
+    4
+   ],
+   "fr": "Changer, échanger",
+   "st": 0
+  },
+  {
+   "id": "h303_lan",
+   "h": "蓝",
+   "p": "lan",
+   "t": [
+    2
+   ],
+   "fr": "Bleu",
+   "st": 0
+  },
+  {
+   "id": "h303_lv",
+   "h": "绿",
+   "p": "lv",
+   "t": [
+    4
+   ],
+   "fr": "Vert",
+   "st": 0
+  },
+  {
+   "id": "h303_duan",
+   "h": "短",
+   "p": "duan",
+   "t": [
+    3
+   ],
+   "fr": "Court",
+   "st": 0
+  },
+  {
+   "id": "h303_jiu",
+   "h": "旧",
+   "p": "jiu",
+   "t": [
+    4
+   ],
+   "fr": "Vieux, usé (pour les objets)",
+   "st": 0
+  },
+  {
+   "id": "h303_xiang",
+   "h": "像",
+   "p": "xiang",
+   "t": [
+    4
+   ],
+   "fr": "Ressembler à",
+   "st": 0
+  },
+  {
+   "id": "h303_yiyang",
+   "h": "一样",
+   "p": "yi-yang",
+   "t": [
+    2,
+    4
+   ],
+   "fr": "Pareil, identique",
+   "st": 0
+  },
+  {
+   "id": "h303_gen",
+   "h": "跟",
+   "p": "gen",
+   "t": [
+    1
+   ],
+   "fr": "Avec ; comme (跟…一样)",
+   "st": 0
+  },
+  {
+   "id": "h303_s_genyiyang",
+   "h": "我的鞋跟你的一样",
+   "p": "wo de xie gen ni de yi-yang",
+   "t": [
+    3,
+    0,
+    2,
+    1,
+    3,
+    0,
+    2,
+    4
+   ],
+   "fr": "Mes chaussures sont comme les tiennes",
+   "st": 0
+  },
+  {
+   "id": "h303_s_liangzhi",
+   "h": "这两只鞋不一样",
+   "p": "zhe liang zhi xie bu yi-yang",
+   "t": [
+    4,
+    3,
+    1,
+    2,
+    4,
+    2,
+    4
+   ],
+   "fr": "Ces deux chaussures ne sont pas pareilles",
+   "st": 0,
+   "m": "À l’atelier, si les deux chaussures d’une paire sont différentes, montre-les : 这两只鞋不一样。"
+  },
+  {
+   "id": "h303_s_shiyixia",
+   "h": "我可以试一下吗",
+   "p": "wo ke-yi shi yi-xia ma",
+   "t": [
+    3,
+    3,
+    3,
+    4,
+    2,
+    4,
+    0
+   ],
+   "fr": "Je peux l’essayer ?",
+   "st": 0,
+   "s": [
+    2,
+    2,
+    3,
+    4,
+    2,
+    4,
+    0
+   ]
+  },
+  {
+   "id": "h303_s_huanyishuang",
+   "h": "能换一双吗",
+   "p": "neng huan yi shuang ma",
+   "t": [
+    2,
+    4,
+    4,
+    1,
+    0
+   ],
+   "fr": "On peut changer pour une autre paire ?",
+   "st": 0
+  },
+  {
+   "id": "h303_s_tiaokuzi",
+   "h": "这条裤子太短了",
+   "p": "zhe tiao ku-zi tai duan le",
+   "t": [
+    4,
+    2,
+    4,
+    0,
+    4,
+    3,
+    0
+   ],
+   "fr": "Ce pantalon est trop court",
+   "st": 0
+  },
+  {
+   "id": "h303_s_lanchenshan",
+   "h": "我穿蓝衬衫",
+   "p": "wo chuan lan chen-shan",
+   "t": [
+    3,
+    1,
+    2,
+    4,
+    1
+   ],
+   "fr": "Je porte une chemise bleue",
+   "st": 0
+  },
+  {
+   "id": "h303_s_lvqunzi",
+   "h": "她的绿裙子很漂亮",
+   "p": "ta de lv qun-zi hen piao-liang",
+   "t": [
+    1,
+    0,
+    4,
+    2,
+    0,
+    3,
+    4,
+    0
+   ],
+   "fr": "Sa robe verte est très jolie",
+   "st": 0
+  },
+  {
+   "id": "h303_s_jiubao",
+   "h": "我的包旧了",
+   "p": "wo de bao jiu le",
+   "t": [
+    3,
+    0,
+    1,
+    4,
+    0
+   ],
+   "fr": "Mon sac est usé",
+   "st": 0
+  },
+  {
+   "id": "h303_s_maozi",
+   "h": "你的帽子真好看",
+   "p": "ni de mao-zi zhen hao-kan",
+   "t": [
+    3,
+    0,
+    4,
+    0,
+    1,
+    3,
+    4
+   ],
+   "fr": "Ta casquette est vraiment jolie",
+   "st": 0
+  },
+  {
+   "id": "h303_s_xiang",
+   "h": "你很像你妈妈",
+   "p": "ni hen xiang ni ma-ma",
+   "t": [
+    3,
+    3,
+    4,
+    3,
+    1,
+    0
+   ],
+   "fr": "Tu ressembles beaucoup à ta mère",
+   "st": 0,
+   "s": [
+    2,
+    3,
+    4,
+    3,
+    1,
+    0
+   ]
+  },
+  {
+   "id": "h303_s_pixie",
+   "h": "这双皮鞋多少钱",
+   "p": "zhe shuang pi-xie duo-shao qian",
+   "t": [
+    4,
+    1,
+    2,
+    2,
+    1,
+    3,
+    2
+   ],
+   "fr": "Combien coûtent ces chaussures en cuir ?",
+   "st": 0
+  },
+  {
+   "id": "h303_s_huanyifu",
+   "h": "我去换衣服",
+   "p": "wo qu huan yi-fu",
+   "t": [
+    3,
+    4,
+    4,
+    1,
+    0
+   ],
+   "fr": "Je vais me changer",
+   "st": 0,
+   "m": "Avant le travail, dis à une collègue : 我去换衣服。"
+  }
+ ],
+ "pairs": [
+  [
+   {
+    "h": "试",
+    "p": "shi",
+    "t": 4,
+    "fr": "essayer"
+   },
+   {
+    "h": "十",
+    "p": "shi",
+    "t": 2,
+    "fr": "dix"
+   }
+  ],
+  [
+   {
+    "h": "旧",
+    "p": "jiu",
+    "t": 4,
+    "fr": "usé"
+   },
+   {
+    "h": "九",
+    "p": "jiu",
+    "t": 3,
+    "fr": "neuf (9)"
+   }
+  ]
+ ],
+ "chars": [
+  {
+   "c": "衫",
+   "p": "shān",
+   "m": "chemise",
+   "r": "衤",
+   "rm": "vêtement"
+  },
+  {
+   "c": "裤",
+   "p": "kù",
+   "m": "pantalon",
+   "r": "衤",
+   "rm": "vêtement"
+  },
+  {
+   "c": "裙",
+   "p": "qún",
+   "m": "jupe",
+   "r": "衤",
+   "rm": "vêtement"
+  },
+  {
+   "c": "帽",
+   "p": "mào",
+   "m": "chapeau",
+   "r": "巾",
+   "rm": "tissu"
+  },
+  {
+   "c": "皮",
+   "p": "pí",
+   "m": "peau, cuir",
+   "r": "皮",
+   "rm": "peau"
+  },
+  {
+   "c": "换",
+   "p": "huàn",
+   "m": "changer",
+   "r": "扌",
+   "rm": "main"
+  },
+  {
+   "c": "蓝",
+   "p": "lán",
+   "m": "bleu",
+   "r": "艹",
+   "rm": "herbe"
+  },
+  {
+   "c": "短",
+   "p": "duǎn",
+   "m": "court",
+   "r": "矢",
+   "rm": "flèche"
+  }
+ ],
+ "convs": [
+  {
+   "id": "hsk3-boutique",
+   "st": 0,
+   "title": "Essayer une robe",
+   "who": "店员",
+   "whoFr": "Vendeuse",
+   "intro": "Samedi, tu entres dans une boutique tenue par une Chinoise.",
+   "start": "a",
+   "nodes": {
+    "a": {
+     "h": "欢迎！你想买什么？",
+     "p": "Huānyíng! Nǐ xiǎng mǎi shénme?",
+     "fr": "Bienvenue ! Qu’est-ce que tu veux acheter ?",
+     "o": [
+      {
+       "h": "我想买一条裙子。",
+       "p": "Wǒ xiǎng mǎi yì tiáo qúnzi.",
+       "fr": "Je voudrais une robe.",
+       "ok": 1,
+       "n": "b"
+      },
+      {
+       "h": "我想买一个裙子。",
+       "p": "Wǒ xiǎng mǎi yí ge qúnzi.",
+       "fr": "(mauvais mot pour compter)",
+       "fix": "Une jupe ou une robe se compte avec 条 : « 一条裙子 »."
+      }
+     ]
+    },
+    "b": {
+     "h": "这条绿的怎么样？",
+     "p": "Zhè tiáo lǜ de zěnmeyàng?",
+     "fr": "Que penses-tu de cette verte ?",
+     "o": [
+      {
+       "h": "很漂亮，我可以试一下吗？",
+       "p": "Hěn piàoliang, wǒ kěyǐ shì yíxià ma?",
+       "fr": "Elle est très jolie, je peux l’essayer ?",
+       "ok": 1,
+       "n": "c"
+      },
+      {
+       "h": "很漂亮，我可以一下试吗？",
+       "p": "Hěn piàoliang, wǒ kěyǐ yíxià shì ma?",
+       "fr": "(mauvais ordre)",
+       "fix": "一下 se met après le verbe : « 我可以试一下吗？ »"
+      }
+     ]
+    },
+    "c": {
+     "h": "你穿这条很好看！",
+     "p": "Nǐ chuān zhè tiáo hěn hǎokàn!",
+     "fr": "Elle te va très bien !",
+     "o": [
+      {
+       "h": "有蓝的吗？",
+       "p": "Yǒu lán de ma?",
+       "fr": "Vous l’avez en bleu ?",
+       "ok": 1,
+       "n": "end"
+      },
+      {
+       "h": "有蓝吗？",
+       "p": "Yǒu lán ma?",
+       "fr": "(il manque un mot)",
+       "fix": "Pour dire « une bleue », ajoute 的 : « 有蓝的吗？ »"
+      }
+     ]
+    },
+    "end": {
+     "h": "有，跟这条一样，你等一下。",
+     "p": "Yǒu, gēn zhè tiáo yíyàng, nǐ děng yíxià.",
+     "fr": "Oui, la même que celle-ci. Attends un instant.",
+     "end": 1
+    }
+   }
+  }
+ ]
+}

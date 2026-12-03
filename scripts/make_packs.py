@@ -1255,6 +1255,622 @@ h210_s_zaijiaoshi | 我们在教室上课 | wo-men zai jiao-shi shang ke | 3 0 4
   'end': node('你说得对！加油！', 'Nǐ shuō de duì! Jiāyóu!', 'Tu as raison ! Courage !', end=True)})],
  bonus=[{'h': '活到老，学到老', 'p': 'huó dào lǎo, xué dào lǎo', 'fr': 'On apprend toute sa vie', 'note': 'Mot à mot « vivre jusqu’à vieux, apprendre jusqu’à vieux ».'}]))
 
+# ================= Parcours HSK 3 (ancien format, 300 mots nouveaux) =================
+# Les mots HSK 3 déjà enseignés ailleurs (HSK 1–2, Vie quotidienne, Métier, contenu de base) ne sont pas repris :
+# voir HSK3_AILLEURS en bas du fichier.
+
+# ---------------- HSK 3 · 1 ----------------
+PACKS.append(dict(id='hsk3-01', file='hsk3-01-les-gens.json', branch='hsk', level=3, publish=False,
+ title='HSK 3 · 1 — Les gens autour de toi',
+ desc='Parler de tes voisins, des clients, des grands-parents, et décrire quelqu’un : jeune, mince, intelligent… 16 mots HSK 3 et 13 phrases.',
+ grammar={'title': '又… 又… : « à la fois… et… »',
+  'explain': 'Pour dire deux qualités en même temps, mets 又 devant chaque adjectif : 又高又瘦 = grande et mince. On l’emploie pour deux qualités du même côté : deux bonnes ou deux mauvaises.',
+  'examples': [ex('她又高又瘦。', 'Tā yòu gāo yòu shòu.', 'Elle est grande et mince.'), ex('这双鞋又便宜又好看。', 'Zhè shuāng xié yòu piányi yòu hǎokàn.', 'Ces chaussures sont jolies et pas chères.'), ex('他又年轻又聪明。', 'Tā yòu niánqīng yòu cōngmíng.', 'Il est jeune et intelligent.'), ex('我今天又忙又累。', 'Wǒ jīntiān yòu máng yòu lèi.', 'Aujourd’hui, je suis occupée et fatiguée.')],
+  'tip': 'En Chine, on appelle 阿姨 une femme plus âgée et 叔叔 un homme plus âgé, même s’ils ne sont pas de la famille. C’est poli et gentil.'},
+ items=items('''
+h301_ayi | 阿姨 | a-yi | 1 2 | | Madame, tata (femme plus âgée)
+h301_shushu | 叔叔 | shu-shu | 1 0 | | Monsieur, tonton (homme plus âgé)
+h301_nainai | 奶奶 | nai-nai | 3 0 | | Grand-mère (côté du père)
+h301_yeye | 爷爷 | ye-ye | 2 0 | | Grand-père (côté du père)
+h301_linju | 邻居 | lin-ju | 2 1 | | Voisin, voisine
+h301_keren | 客人 | ke-ren | 4 2 | | Invité, client
+h301_bieren | 别人 | bie-ren | 2 2 | | Les autres (gens)
+h301_ziji | 自己 | zi-ji | 4 3 | | Soi-même
+h301_nianqing | 年轻 | nian-qing | 2 1 | | Jeune
+h301_lao | 老 | lao | 3 | | Vieux, âgé
+h301_ai | 矮 | ai | 3 | | Petit (de taille)
+h301_pang | 胖 | pang | 4 | | Gros, enrobé
+h301_shou | 瘦 | shou | 4 | | Mince, maigre
+h301_keai | 可爱 | ke-ai | 3 4 | | Mignon, adorable
+h301_congming | 聪明 | cong-ming | 1 2 | | Intelligent
+h301_you | 又 | you | 4 | | À la fois (又…又…), de nouveau
+h301_s_gaoshou | 她又高又瘦 | ta you gao you shou | 1 4 1 4 4 | | Elle est grande et mince
+h301_s_congming | 他又年轻又聪明 | ta you nian-qing you cong-ming | 1 4 2 1 4 1 2 | | Il est jeune et intelligent
+h301_s_ayihao | 阿姨好 | a-yi hao | 1 2 3 | | Bonjour, madame | Le matin, salue la dame de la cantine : 阿姨好！
+h301_s_shushuhao | 叔叔好 | shu-shu hao | 1 0 3 | | Bonjour, monsieur
+h301_s_linju | 她是我的邻居 | ta shi wo de lin-ju | 1 4 3 0 2 1 | | C’est ma voisine
+h301_s_ziji | 我自己做 | wo zi-ji zuo | 3 4 3 4 | | Je le fais moi-même
+h301_s_bieren | 别人都走了 | bie-ren dou zou le | 2 2 1 3 0 | | Les autres sont tous partis
+h301_s_keai | 你的孩子真可爱 | ni de hai-zi zhen ke-ai | 3 0 2 0 1 3 4 | | Ton enfant est vraiment mignon
+h301_s_nainai | 我奶奶七十岁了 | wo nai-nai qi-shi sui le | 3 3 0 1 2 4 0 | 2 3 0 1 2 4 0 | Ma grand-mère a soixante-dix ans
+h301_s_nianqing | 你很年轻 | ni hen nian-qing | 3 3 2 1 | 2 3 2 1 | Tu es jeune
+h301_s_keren | 今天有客人 | jin-tian you ke-ren | 1 1 3 4 2 | | Il y a des visiteurs aujourd’hui | Quand des clients chinois visitent l’usine, préviens tes collègues : 今天有客人。
+h301_s_pangle | 我胖了 | wo pang le | 3 4 0 | | J’ai grossi
+h301_s_shoule | 你瘦了 | ni shou le | 3 4 0 | | Tu as maigri
+'''),
+ pairs=[pair(('胖', 'pang', 4, 'gros'), ('旁', 'pang', 2, 'à côté (旁边)')), pair(('瘦', 'shou', 4, 'mince'), ('手', 'shou', 3, 'main'))],
+ chars=chars('''
+姨 | yí | tante | 女 | femme
+叔 | shū | oncle | 又 | main droite
+奶 | nǎi | grand-mère, lait | 女 | femme
+爷 | yé | grand-père | 父 | père
+邻 | lín | voisin | 阝 | ville
+己 | jǐ | soi-même | 己 | soi
+轻 | qīng | léger | 车 | véhicule
+胖 | pàng | gros | 月 | chair
+'''),
+ convs=[conv('hsk3-voisine', 'La nouvelle voisine', '王阿姨', 'Voisine chinoise', 'Une dame chinoise vient d’emménager à côté de chez toi.', {
+  'a': node('你好！我是你的新邻居，我姓王。', 'Nǐ hǎo! Wǒ shì nǐ de xīn línjū, wǒ xìng Wáng.', 'Bonjour ! Je suis ta nouvelle voisine, je m’appelle Wang.', [
+     o('王阿姨好！我叫{name}。', 'Wáng āyí hǎo! Wǒ jiào {name}.', 'Bonjour madame Wang ! Je m’appelle {name}.', True, 'b'),
+     o('王奶奶好！', 'Wáng nǎinai hǎo!', 'Bonjour mamie Wang !', fix='Elle n’est pas si âgée ! Pour une dame plus âgée que toi, dis 阿姨 : « 王阿姨好！ ».')]),
+  'b': node('这是我的孩子，他四岁了。', 'Zhè shì wǒ de háizi, tā sì suì le.', 'C’est mon enfant, il a quatre ans.', [
+     o('他又可爱又聪明！', 'Tā yòu kě’ài yòu cōngmíng!', 'Il est mignon et intelligent !', True, 'c'),
+     o('他又可爱。', 'Tā yòu kě’ài.', '(il manque la suite)', fix='又 va par deux : « 他又可爱又聪明！ » (mignon et intelligent).')]),
+  'c': node('你一个人住吗？', 'Nǐ yí ge rén zhù ma?', 'Tu vis seule ?', [
+     o('对，我自己住。', 'Duì, wǒ zìjǐ zhù.', 'Oui, je vis seule.', True, 'end'),
+     o('对，我别人住。', 'Duì, wǒ biérén zhù.', '(mauvais mot)', fix='别人 = les autres. Pour « toute seule », dis 自己 : « 我自己住 ».')]),
+  'end': node('以后我们是邻居了，有事找我！', 'Yǐhòu wǒmen shì línjū le, yǒu shì zhǎo wǒ!', 'Maintenant on est voisines : si tu as besoin, viens me voir !', end=True)})],
+ bonus=[{'h': '远亲不如近邻', 'p': 'yuǎnqīn bùrú jìnlín', 'fr': 'Un bon voisin vaut mieux qu’un parent lointain', 'note': 'Mot à mot « parent lointain ne vaut pas voisin proche ».'}]))
+
+# ---------------- HSK 3 · 2 ----------------
+PACKS.append(dict(id='hsk3-02', file='hsk3-02-corps.json', branch='hsk', level=3, publish=False,
+ title='HSK 3 · 2 — Prendre soin de ton corps',
+ desc='Le visage, les oreilles, les jambes, tes habitudes de chaque jour et des conseils de santé. 15 mots HSK 3 et 14 phrases.',
+ grammar={'title': '一… 就… : « dès que… »',
+  'explain': 'Pour dire qu’une chose arrive juste après une autre, mets 一 devant la première action et 就 devant la deuxième : 我一回家就洗澡 = dès que je rentre, je me douche. Le sujet se met avant 一.',
+  'examples': [ex('我一回家就洗澡。', 'Wǒ yì huí jiā jiù xǐzǎo.', 'Dès que je rentre, je me douche.'), ex('他一下班就走了。', 'Tā yí xià bān jiù zǒu le.', 'Dès la fin du travail, il est parti.'), ex('我一累就头疼。', 'Wǒ yí lèi jiù tóu téng.', 'Dès que je suis fatiguée, j’ai mal à la tête.'), ex('你一说我就明白了。', 'Nǐ yì shuō wǒ jiù míngbai le.', 'Dès que tu l’as dit, j’ai compris.')],
+  'tip': '应该 = « il faut, tu devrais » : 你应该休息 = tu devrais te reposer. C’est un conseil gentil, pas un ordre.'},
+ items=items('''
+h302_bizi | 鼻子 | bi-zi | 2 0 | | Nez
+h302_erduo | 耳朵 | er-duo | 3 0 | | Oreille
+h302_lian | 脸 | lian | 3 | | Visage
+h302_tui | 腿 | tui | 3 | | Jambe
+h302_kou | 口 | kou | 3 | | Bouche ; (pour compter les gens d’une famille)
+h302_toufa | 头发 | tou-fa | 2 0 | | Cheveux
+h302_yanjing | 眼镜 | yan-jing | 3 4 | | Lunettes
+h302_mi | 米 | mi | 3 | | Mètre
+h302_jiankang | 健康 | jian-kang | 4 1 | | Santé, en bonne santé
+h302_duanlian | 锻炼 | duan-lian | 4 4 | | Faire de l’exercice, s’entraîner
+h302_shuaya | 刷牙 | shua-ya | 1 2 | | Se brosser les dents
+h302_xizao | 洗澡 | xi-zao | 3 3 | 2 3 | Se laver, prendre une douche
+h302_xiguan | 习惯 | xi-guan | 2 4 | | Habitude ; s’habituer
+h302_yiban | 一般 | yi-ban | 4 1 | | En général, d’habitude
+h302_yinggai | 应该 | ying-gai | 1 1 | | Devoir (il faut, tu devrais)
+h302_s_yihuijia | 我一回家就洗澡 | wo yi hui jia jiu xi-zao | 3 4 2 1 4 3 3 | 3 4 2 1 4 2 3 | Dès que je rentre, je me douche
+h302_s_yiqichuang | 我一起床就刷牙 | wo yi qi-chuang jiu shua-ya | 3 4 3 2 4 1 2 | | Dès que je me lève, je me brosse les dents
+h302_s_tuiteng | 我的腿很疼 | wo de tui hen teng | 3 0 3 3 2 | 3 0 2 3 2 | J’ai très mal à la jambe
+h302_s_jiankang | 祝你身体健康 | zhu ni shen-ti jian-kang | 4 3 1 3 4 1 | | Je te souhaite une bonne santé
+h302_s_duanlian | 我每天锻炼身体 | wo mei-tian duan-lian shen-ti | 3 3 1 4 4 1 3 | 2 3 1 4 4 1 3 | Je fais du sport tous les jours
+h302_s_yinggai | 你应该休息 | ni ying-gai xiu-xi | 3 1 1 1 0 | | Tu devrais te reposer
+h302_s_buxiguan | 我还不习惯 | wo hai bu xi-guan | 3 2 4 2 4 | | Je n’ai pas encore l’habitude
+h302_s_xiguanle | 我习惯了 | wo xi-guan le | 3 2 4 0 | | Je m’y suis habituée | Quand un collègue chinois te demande si le travail de nuit va, réponds : 我习惯了。
+h302_s_yiban | 我一般七点上班 | wo yi-ban qi dian shang-ban | 3 4 1 1 3 4 1 | | D’habitude, je commence à 7 h
+h302_s_yanjing | 我的眼镜呢 | wo de yan-jing ne | 3 0 3 4 0 | | Où sont mes lunettes ?
+h302_s_yimiliuwu | 我一米六五 | wo yi mi liu wu | 3 4 3 4 3 | | Je mesure 1,65 m
+h302_s_wukouren | 我家有五口人 | wo jia you wu kou ren | 3 1 3 3 3 2 | 3 1 2 2 3 2 | Nous sommes cinq dans ma famille
+h302_s_ganmao | 我感冒了，鼻子不舒服 | wo gan-mao le bi-zi bu shu-fu | 3 3 4 0 2 0 4 1 0 | 2 3 4 0 2 0 4 1 0 | J’ai un rhume, mon nez me gêne
+h302_s_xilian | 洗脸 | xi lian | 3 3 | 2 3 | Se laver le visage
+'''),
+ pairs=[pair(('脸', 'lian', 3, 'visage'), ('练', 'lian', 4, 'exercer (锻炼)')), pair(('腿', 'tui', 3, 'jambe'), ('推', 'tui', 1, 'pousser'))],
+ chars=chars('''
+耳 | ěr | oreille | 耳 | oreille
+脸 | liǎn | visage | 月 | chair
+腿 | tuǐ | jambe | 月 | chair
+健 | jiàn | fort, en forme | 亻 | personne
+康 | kāng | santé | 广 | abri
+刷 | shuā | brosser | 刂 | couteau
+牙 | yá | dent | 牙 | dent
+澡 | zǎo | se laver | 氵 | eau
+'''),
+ convs=[conv('hsk3-sante', 'Une collègue fatiguée', '小李', 'Collègue', 'Ta collègue chinoise a l’air très fatiguée à l’atelier.', {
+  'a': node('我最近很累，腿也很疼。', 'Wǒ zuìjìn hěn lèi, tuǐ yě hěn téng.', 'Je suis très fatiguée ces jours-ci, et j’ai mal aux jambes.', [
+     o('你应该多休息。', 'Nǐ yīnggāi duō xiūxi.', 'Tu devrais te reposer davantage.', True, 'b'),
+     o('你应该多工作。', 'Nǐ yīnggāi duō gōngzuò.', 'Tu devrais travailler davantage.', fix='Oh non ! Conseille-lui plutôt de se reposer : « 你应该多休息 ».')]),
+  'b': node('但是我一回家就要做饭。', 'Dànshì wǒ yì huí jiā jiù yào zuò fàn.', 'Mais dès que je rentre, je dois faire à manger.', [
+     o('吃饭以后，你一般几点睡觉？', 'Chī fàn yǐhòu, nǐ yìbān jǐ diǎn shuìjiào?', 'Après le repas, tu te couches à quelle heure d’habitude ?', True, 'c'),
+     o('你一回家睡觉吧。', 'Nǐ yì huí jiā shuìjiào ba.', '(il manque un mot)', fix='Avec 一…, il faut 就 : « 你一回家就睡觉吧 » (dès que tu rentres, va dormir).')]),
+  'c': node('我一般十二点睡觉。', 'Wǒ yìbān shí’èr diǎn shuìjiào.', 'D’habitude, je me couche à minuit.', [
+     o('太晚了！你应该早一点儿睡觉。', 'Tài wǎn le! Nǐ yīnggāi zǎo yìdiǎnr shuìjiào.', 'C’est trop tard ! Tu devrais te coucher un peu plus tôt.', True, 'end'),
+     o('太晚了！你一般应该睡觉。', 'Tài wǎn le! Nǐ yìbān yīnggāi shuìjiào.', '(phrase pas claire)', fix='Dis : « 你应该早一点儿睡觉 » (tu devrais te coucher un peu plus tôt).')]),
+  'end': node('你说得对，身体健康最重要！', 'Nǐ shuō de duì, shēntǐ jiànkāng zuì zhòngyào!', 'Tu as raison, la santé, c’est le plus important !', end=True)})],
+ bonus=[{'h': '早睡早起身体好', 'p': 'zǎo shuì zǎo qǐ shēntǐ hǎo', 'fr': 'Se coucher tôt et se lever tôt, c’est bon pour la santé', 'note': 'Un conseil que les mamans chinoises répètent souvent.'}]))
+
+# ---------------- HSK 3 · 3 ----------------
+PACKS.append(dict(id='hsk3-03', file='hsk3-03-vetements.json', branch='hsk', level=3, publish=False,
+ title='HSK 3 · 3 — Vêtements : essayer et changer',
+ desc='Chemise, pantalon, robe, casquette : essayer, échanger, dire que c’est pareil ou pas. 16 mots HSK 3 et 12 phrases.',
+ grammar={'title': 'A 跟 B 一样 : « A est comme B »',
+  'explain': 'Pour dire que deux choses sont pareilles : A 跟 B 一样. Tu peux ajouter un adjectif après : 跟你一样高 = aussi grande que toi. Pour dire « pas pareil » : 不一样.',
+  'examples': [ex('我的鞋跟你的一样。', 'Wǒ de xié gēn nǐ de yíyàng.', 'Mes chaussures sont comme les tiennes.'), ex('她跟我一样高。', 'Tā gēn wǒ yíyàng gāo.', 'Elle est aussi grande que moi.'), ex('这两只鞋不一样。', 'Zhè liǎng zhī xié bù yíyàng.', 'Ces deux chaussures ne sont pas pareilles.'), ex('今天跟昨天一样热。', 'Jīntiān gēn zuótiān yíyàng rè.', 'Aujourd’hui, il fait aussi chaud qu’hier.')],
+  'tip': '条 sert à compter les choses longues : 一条裤子, 一条裙子, 一条路. Pour une seule chaussure, on dit 一只鞋 ; pour la paire, 一双鞋.'},
+ items=items('''
+h303_chenshan | 衬衫 | chen-shan | 4 1 | | Chemise
+h303_kuzi | 裤子 | ku-zi | 4 0 | | Pantalon
+h303_qunzi | 裙子 | qun-zi | 2 0 | | Jupe, robe
+h303_maozi | 帽子 | mao-zi | 4 0 | | Chapeau, casquette
+h303_pixie | 皮鞋 | pi-xie | 2 2 | | Chaussures en cuir
+h303_bao | 包 | bao | 1 | | Sac
+h303_tiao | 条 | tiao | 2 | | (pour compter les choses longues : pantalon, jupe, rue)
+h303_shi | 试 | shi | 4 | | Essayer
+h303_huan | 换 | huan | 4 | | Changer, échanger
+h303_lan | 蓝 | lan | 2 | | Bleu
+h303_lv | 绿 | lv | 4 | | Vert
+h303_duan | 短 | duan | 3 | | Court
+h303_jiu | 旧 | jiu | 4 | | Vieux, usé (pour les objets)
+h303_xiang | 像 | xiang | 4 | | Ressembler à
+h303_yiyang | 一样 | yi-yang | 2 4 | | Pareil, identique
+h303_gen | 跟 | gen | 1 | | Avec ; comme (跟…一样)
+h303_s_genyiyang | 我的鞋跟你的一样 | wo de xie gen ni de yi-yang | 3 0 2 1 3 0 2 4 | | Mes chaussures sont comme les tiennes
+h303_s_liangzhi | 这两只鞋不一样 | zhe liang zhi xie bu yi-yang | 4 3 1 2 4 2 4 | | Ces deux chaussures ne sont pas pareilles | À l’atelier, si les deux chaussures d’une paire sont différentes, montre-les : 这两只鞋不一样。
+h303_s_shiyixia | 我可以试一下吗 | wo ke-yi shi yi-xia ma | 3 3 3 4 2 4 0 | 2 2 3 4 2 4 0 | Je peux l’essayer ?
+h303_s_huanyishuang | 能换一双吗 | neng huan yi shuang ma | 2 4 4 1 0 | | On peut changer pour une autre paire ?
+h303_s_tiaokuzi | 这条裤子太短了 | zhe tiao ku-zi tai duan le | 4 2 4 0 4 3 0 | | Ce pantalon est trop court
+h303_s_lanchenshan | 我穿蓝衬衫 | wo chuan lan chen-shan | 3 1 2 4 1 | | Je porte une chemise bleue
+h303_s_lvqunzi | 她的绿裙子很漂亮 | ta de lv qun-zi hen piao-liang | 1 0 4 2 0 3 4 0 | | Sa robe verte est très jolie
+h303_s_jiubao | 我的包旧了 | wo de bao jiu le | 3 0 1 4 0 | | Mon sac est usé
+h303_s_maozi | 你的帽子真好看 | ni de mao-zi zhen hao-kan | 3 0 4 0 1 3 4 | | Ta casquette est vraiment jolie
+h303_s_xiang | 你很像你妈妈 | ni hen xiang ni ma-ma | 3 3 4 3 1 0 | 2 3 4 3 1 0 | Tu ressembles beaucoup à ta mère
+h303_s_pixie | 这双皮鞋多少钱 | zhe shuang pi-xie duo-shao qian | 4 1 2 2 1 3 2 | | Combien coûtent ces chaussures en cuir ?
+h303_s_huanyifu | 我去换衣服 | wo qu huan yi-fu | 3 4 4 1 0 | | Je vais me changer | Avant le travail, dis à une collègue : 我去换衣服。
+'''),
+ pairs=[pair(('试', 'shi', 4, 'essayer'), ('十', 'shi', 2, 'dix')), pair(('旧', 'jiu', 4, 'usé'), ('九', 'jiu', 3, 'neuf (9)'))],
+ chars=chars('''
+衫 | shān | chemise | 衤 | vêtement
+裤 | kù | pantalon | 衤 | vêtement
+裙 | qún | jupe | 衤 | vêtement
+帽 | mào | chapeau | 巾 | tissu
+皮 | pí | peau, cuir | 皮 | peau
+换 | huàn | changer | 扌 | main
+蓝 | lán | bleu | 艹 | herbe
+短 | duǎn | court | 矢 | flèche
+'''),
+ convs=[conv('hsk3-boutique', 'Essayer une robe', '店员', 'Vendeuse', 'Samedi, tu entres dans une boutique tenue par une Chinoise.', {
+  'a': node('欢迎！你想买什么？', 'Huānyíng! Nǐ xiǎng mǎi shénme?', 'Bienvenue ! Qu’est-ce que tu veux acheter ?', [
+     o('我想买一条裙子。', 'Wǒ xiǎng mǎi yì tiáo qúnzi.', 'Je voudrais une robe.', True, 'b'),
+     o('我想买一个裙子。', 'Wǒ xiǎng mǎi yí ge qúnzi.', '(mauvais mot pour compter)', fix='Une jupe ou une robe se compte avec 条 : « 一条裙子 ».')]),
+  'b': node('这条绿的怎么样？', 'Zhè tiáo lǜ de zěnmeyàng?', 'Que penses-tu de cette verte ?', [
+     o('很漂亮，我可以试一下吗？', 'Hěn piàoliang, wǒ kěyǐ shì yíxià ma?', 'Elle est très jolie, je peux l’essayer ?', True, 'c'),
+     o('很漂亮，我可以一下试吗？', 'Hěn piàoliang, wǒ kěyǐ yíxià shì ma?', '(mauvais ordre)', fix='一下 se met après le verbe : « 我可以试一下吗？ »')]),
+  'c': node('你穿这条很好看！', 'Nǐ chuān zhè tiáo hěn hǎokàn!', 'Elle te va très bien !', [
+     o('有蓝的吗？', 'Yǒu lán de ma?', 'Vous l’avez en bleu ?', True, 'end'),
+     o('有蓝吗？', 'Yǒu lán ma?', '(il manque un mot)', fix='Pour dire « une bleue », ajoute 的 : « 有蓝的吗？ »')]),
+  'end': node('有，跟这条一样，你等一下。', 'Yǒu, gēn zhè tiáo yíyàng, nǐ děng yíxià.', 'Oui, la même que celle-ci. Attends un instant.', end=True)})]))
+
+# ---------------- HSK 3 · 4 ----------------
+PACKS.append(dict(id='hsk3-04', file='hsk3-04-ranger.json', branch='hsk', level=3, publish=False,
+ title='HSK 3 · 4 — Ranger et nettoyer',
+ desc='Poser, porter, ranger, éteindre la lumière : donner et comprendre des consignes précises avec 把. 14 mots HSK 3 et 13 phrases.',
+ grammar={'title': '把 : dire ce qu’on fait d’une chose',
+  'explain': 'Avec 把, on met la chose juste après 把, puis ce qu’on en fait : 把门关上 = ferme la porte. C’est la façon normale de donner une consigne précise. Après le verbe, il faut toujours quelque chose en plus (上, 了, 在 + lieu…).',
+  'examples': [ex('把门关上。', 'Bǎ mén guānshang.', 'Ferme la porte.'), ex('请把鞋放在箱子里。', 'Qǐng bǎ xié fàng zài xiāngzi li.', 'Mets les chaussures dans le carton, s’il te plaît.'), ex('我把灯关了。', 'Wǒ bǎ dēng guān le.', 'J’ai éteint la lumière.'), ex('你把这个拿给经理。', 'Nǐ bǎ zhège ná gěi jīnglǐ.', 'Apporte ça au directeur.')],
+  'tip': '搬 = porter quelque chose de lourd (ou déménager : 搬家) ; 拿 = prendre dans la main.'},
+ items=items('''
+h304_ba | 把 | ba | 3 | | (met la chose avant le verbe : 把门关上)
+h304_ban | 搬 | ban | 1 | | Porter (lourd), déplacer, déménager
+h304_fang | 放 | fang | 4 | | Poser, mettre
+h304_na | 拿 | na | 2 | | Prendre (en main), apporter
+h304_yong | 用 | yong | 4 | | Utiliser
+h304_dasao | 打扫 | da-sao | 3 3 | 2 3 | Faire le ménage, nettoyer
+h304_ganjing | 干净 | gan-jing | 1 4 | | Propre
+h304_bingxiang | 冰箱 | bing-xiang | 1 1 | | Frigo
+h304_chufang | 厨房 | chu-fang | 2 2 | | Cuisine
+h304_panzi | 盘子 | pan-zi | 2 0 | | Assiette, plateau
+h304_pingzi | 瓶子 | ping-zi | 2 0 | | Bouteille
+h304_deng | 灯 | deng | 1 | | Lampe, lumière
+h304_guan | 关 | guan | 1 | | Fermer, éteindre
+h304_kongtiao | 空调 | kong-tiao | 1 2 | | Climatisation
+h304_s_guanmen | 把门关上 | ba men guan-shang | 3 2 1 0 | | Ferme la porte
+h304_s_guandeng | 把灯关了 | ba deng guan le | 3 1 1 0 | | Éteins la lumière | En fin de journée, dis à ta collègue : 把灯关了。
+h304_s_kongtiao | 把空调打开 | ba kong-tiao da-kai | 3 1 2 3 1 | | Allume la clim
+h304_s_fangxie | 把鞋放在箱子里 | ba xie fang zai xiang-zi li | 3 2 4 4 1 0 3 | | Mets les chaussures dans le carton
+h304_s_na | 帮我拿一下 | bang wo na yi-xia | 1 3 2 2 4 | | Tiens-moi ça un instant
+h304_s_banxiangzi | 我们一起搬箱子 | wo-men yi-qi ban xiang-zi | 3 0 4 3 1 1 0 | | Portons les cartons ensemble
+h304_s_banjia | 我下个月搬家 | wo xia ge yue ban jia | 3 4 0 4 1 1 | | Je déménage le mois prochain
+h304_s_dasao | 我们打扫一下车间 | wo-men da-sao yi-xia che-jian | 3 0 3 3 2 4 1 1 | 3 0 2 3 2 4 1 1 | Nettoyons un peu l’atelier
+h304_s_ganjing | 桌子很干净 | zhuo-zi hen gan-jing | 1 0 3 1 4 | | La table est très propre
+h304_s_yong | 这个怎么用 | zhe-ge zen-me yong | 4 0 3 0 4 | | Comment on utilise ça ? | Devant une nouvelle machine, demande au technicien : 这个怎么用？
+h304_s_bingxiang | 水在冰箱里 | shui zai bing-xiang li | 3 4 1 1 3 | | L’eau est dans le frigo
+h304_s_xipanzi | 我去厨房洗盘子 | wo qu chu-fang xi pan-zi | 3 4 2 2 3 2 0 | | Je vais laver les assiettes à la cuisine
+h304_s_pingzi | 别把瓶子放在这儿 | bie ba ping-zi fang zai zhe-r | 2 3 2 0 4 4 4 0 | | Ne laisse pas la bouteille ici
+'''),
+ pairs=[pair(('搬', 'ban', 1, 'porter'), ('半', 'ban', 4, 'moitié')), pair(('拿', 'na', 2, 'prendre'), ('那', 'na', 4, 'cela'))],
+ chars=chars('''
+把 | bǎ | tenir, prendre | 扌 | main
+搬 | bān | porter, déménager | 扌 | main
+放 | fàng | poser | 攵 | action
+拿 | ná | prendre | 手 | main
+扫 | sǎo | balayer | 扌 | main
+净 | jìng | propre | 冫 | glace
+冰 | bīng | glace | 冫 | glace
+灯 | dēng | lampe | 火 | feu
+'''),
+ convs=[conv('hsk3-fin-journee', 'Fin de journée à l’atelier', '组长', 'Cheffe d’équipe', 'Il est 17 h. Ta cheffe d’équipe te donne les dernières consignes.', {
+  'a': node('{name}，把这些鞋放在箱子里。', '{name}, bǎ zhèxiē xié fàng zài xiāngzi li.', '{name}, mets ces chaussures dans le carton.', [
+     o('好的，我现在就放。', 'Hǎo de, wǒ xiànzài jiù fàng.', 'D’accord, je les mets tout de suite.', True, 'b'),
+     o('好的，我把放在箱子里。', 'Hǎo de, wǒ bǎ fàng zài xiāngzi li.', '(il manque la chose)', fix='Après 把, il faut dire la chose : « 我把鞋放在箱子里 ».')]),
+  'b': node('箱子很重，你一个人能搬吗？', 'Xiāngzi hěn zhòng, nǐ yí ge rén néng bān ma?', 'Le carton est lourd, tu peux le porter seule ?', [
+     o('太重了，我们一起搬吧。', 'Tài zhòng le, wǒmen yìqǐ bān ba.', 'C’est trop lourd, portons-le ensemble.', True, 'c'),
+     o('太重了，我拿一下。', 'Tài zhòng le, wǒ ná yíxià.', '(mauvais mot)', fix='Pour une chose lourde, on dit 搬, et on demande de l’aide : « 我们一起搬吧 ».')]),
+  'c': node('好。走以前，把灯和空调关了。', 'Hǎo. Zǒu yǐqián, bǎ dēng hé kōngtiáo guān le.', 'Bien. Avant de partir, éteins la lumière et la clim.', [
+     o('好的，我把灯和空调都关了。', 'Hǎo de, wǒ bǎ dēng hé kōngtiáo dōu guān le.', 'C’est fait, j’ai tout éteint.', True, 'end'),
+     o('好的，我关灯和空调把。', 'Hǎo de, wǒ guān dēng hé kōngtiáo bǎ.', '(mauvais ordre)', fix='把 vient avant la chose : « 我把灯和空调关了 ».')]),
+  'end': node('谢谢！车间很干净，明天见！', 'Xièxie! Chējiān hěn gānjìng, míngtiān jiàn!', 'Merci ! L’atelier est bien propre, à demain !', end=True)})]))
+
+# ---------------- HSK 3 · 5 ----------------
+PACKS.append(dict(id='hsk3-05', file='hsk3-05-ville.json', branch='hsk', level=3, publish=False,
+ title='HSK 3 · 5 — En ville : se repérer',
+ desc='Supermarché, banque, parc, toilettes, métro, et les quatre directions pour guider quelqu’un. 16 mots HSK 3 et 12 phrases.',
+ grammar={'title': '向 + direction : « vers… »',
+  'explain': '向 indique la direction : 向东走 = marcher vers l’est, 向右拐 = tourner à droite. Tu peux aussi dire 往 (wǎng), c’est pareil. Pour dire « entre A et B » : 在 A 和 B 中间.',
+  'examples': [ex('一直向东走。', 'Yìzhí xiàng dōng zǒu.', 'Va tout droit vers l’est.'), ex('到了路口向左拐。', 'Dào le lùkǒu xiàng zuǒ guǎi.', 'Au carrefour, tourne à gauche.'), ex('向前走五分钟就到了。', 'Xiàng qián zǒu wǔ fēnzhōng jiù dào le.', 'Avance cinq minutes et tu y es.'), ex('超市在银行和公园中间。', 'Chāoshì zài yínháng hé gōngyuán zhōngjiān.', 'Le supermarché est entre la banque et le parc.')],
+  'tip': 'En chinois, on dit les directions dans l’ordre 东南西北 (est, sud, ouest, nord). « Nord-est » se dit 东北, comme la région du même nom.'},
+ items=items('''
+h305_chengshi | 城市 | cheng-shi | 2 4 | | Ville
+h305_jiedao | 街道 | jie-dao | 1 4 | | Rue, quartier
+h305_fujin | 附近 | fu-jin | 4 4 | | Près d’ici, les environs
+h305_chaoshi | 超市 | chao-shi | 1 4 | | Supermarché
+h305_gongyuan | 公园 | gong-yuan | 1 2 | | Parc, jardin public
+h305_tushuguan | 图书馆 | tu-shu-guan | 2 1 3 | | Bibliothèque
+h305_xishoujian | 洗手间 | xi-shou-jian | 3 3 1 | 2 3 1 | Toilettes
+h305_ditie | 地铁 | di-tie | 4 3 | | Métro
+h305_ditu | 地图 | di-tu | 4 2 | | Carte, plan
+h305_dong | 东 | dong | 1 | | Est
+h305_nan | 南 | nan | 2 | | Sud
+h305_xi | 西 | xi | 1 | | Ouest
+h305_beifang | 北方 | bei-fang | 3 1 | | Le Nord (région)
+h305_zhongjian | 中间 | zhong-jian | 1 1 | | Au milieu, entre
+h305_xiang | 向 | xiang | 4 | | Vers, en direction de
+h305_yizhi | 一直 | yi-zhi | 4 2 | | Tout droit ; tout le temps
+h305_s_xishoujian | 洗手间在哪儿 | xi-shou-jian zai na-r | 3 3 1 4 3 0 | 2 3 1 4 3 0 | Où sont les toilettes ? | Dans un restaurant chinois ou un supermarché, demande : 洗手间在哪儿？
+h305_s_fujin | 附近有超市吗 | fu-jin you chao-shi ma | 4 4 3 1 4 0 | | Il y a un supermarché près d’ici ?
+h305_s_xiangdong | 一直向东走 | yi-zhi xiang dong zou | 4 2 4 1 3 | | Va tout droit vers l’est
+h305_s_xiangyou | 向右拐 | xiang you guai | 4 4 3 | | Tourne à droite
+h305_s_zhongjian | 商店在公园和学校中间 | shang-dian zai gong-yuan he xue-xiao zhong-jian | 1 4 4 1 2 2 2 4 1 1 | | Le magasin est entre le parc et l’école
+h305_s_ditie | 我们坐地铁去吧 | wo-men zuo di-tie qu ba | 3 0 4 4 3 4 0 | | Prenons le métro
+h305_s_ditu | 你看一下地图 | ni kan yi-xia di-tu | 3 4 2 4 4 2 | | Regarde le plan
+h305_s_chengshi | 洛美是一个大城市 | Luo-mei shi yi ge da cheng-shi | 4 3 4 2 0 4 2 4 | | Lomé est une grande ville
+h305_s_beifang | 我老板是北方人 | wo lao-ban shi bei-fang ren | 3 3 3 4 3 1 2 | 2 2 3 4 3 1 2 | Mon patron vient du nord de la Chine
+h305_s_dongnanxibei | 东南西北 | dong nan xi bei | 1 2 1 3 | | Est, sud, ouest, nord
+h305_s_gongyuan | 我们在公园门口见 | wo-men zai gong-yuan men-kou jian | 3 0 4 1 2 2 3 4 | | Retrouvons-nous à l’entrée du parc
+h305_s_tushuguan | 图书馆在学校里 | tu-shu-guan zai xue-xiao li | 2 1 3 4 2 4 3 | | La bibliothèque est dans l’école
+'''),
+ pairs=[pair(('图', 'tu', 2, 'image, plan'), ('土', 'tu', 3, 'terre')), pair(('东', 'dong', 1, 'est'), ('动', 'dong', 4, 'bouger'))],
+ chars=chars('''
+城 | chéng | ville | 土 | terre
+街 | jiē | rue | 行 | marcher
+超 | chāo | dépasser | 走 | marcher
+园 | yuán | jardin | 囗 | enclos
+图 | tú | image, plan | 囗 | enclos
+铁 | tiě | fer | 钅 | métal
+东 | dōng | est | 一 | un
+南 | nán | sud | 十 | dix
+'''),
+ convs=[conv('hsk3-ville', 'Un ingénieur perdu', '工程师', 'Ingénieur chinois', 'Un ingénieur chinois arrivé à Lomé la semaine dernière te demande son chemin devant l’usine.', {
+  'a': node('你好，请问附近有超市吗？', 'Nǐ hǎo, qǐngwèn fùjìn yǒu chāoshì ma?', 'Bonjour, il y a un supermarché près d’ici ?', [
+     o('有，不太远。', 'Yǒu, bú tài yuǎn.', 'Oui, pas très loin.', True, 'b'),
+     o('有，在附近吗。', 'Yǒu, zài fùjìn ma.', '(ce n’est pas une question)', fix='Tu réponds, pas besoin de 吗 : « 有，不太远 » (oui, pas très loin).')]),
+  'b': node('怎么走？', 'Zěnme zǒu?', 'J’y vais comment ?', [
+     o('一直向东走，到了路口向右拐。', 'Yìzhí xiàng dōng zǒu, dào le lùkǒu xiàng yòu guǎi.', 'Tout droit vers l’est, puis à droite au carrefour.', True, 'c'),
+     o('向东一直走路口。', 'Xiàng dōng yìzhí zǒu lùkǒu.', '(phrase pas claire)', fix='Dis : « 一直向东走，到了路口向右拐 ».')]),
+  'c': node('远吗？我想坐出租车。', 'Yuǎn ma? Wǒ xiǎng zuò chūzūchē.', 'C’est loin ? Je pensais prendre un taxi.', [
+     o('不远，走五分钟就到了。', 'Bù yuǎn, zǒu wǔ fēnzhōng jiù dào le.', 'Non, cinq minutes à pied et tu y es.', True, 'end'),
+     o('不远，五分钟走。', 'Bù yuǎn, wǔ fēnzhōng zǒu.', '(mauvais ordre)', fix='Le verbe vient avant la durée : « 走五分钟就到了 ».')]),
+  'end': node('太好了，谢谢你！', 'Tài hǎo le, xièxie nǐ!', 'Super, merci beaucoup !', end=True)})]))
+
+# ---------------- HSK 3 · 6 ----------------
+PACKS.append(dict(id='hsk3-06', file='hsk3-06-bureau.json', branch='hsk', level=3, publish=False,
+ title='HSK 3 · 6 — Au bureau : réunions et e-mails',
+ desc='Monter au bureau, participer à une réunion, répondre au téléphone, dire les étapes dans l’ordre. 16 mots HSK 3 et 13 phrases.',
+ grammar={'title': '先… 然后… 最后… : « d’abord, ensuite, enfin »',
+  'explain': 'Pour donner les étapes dans l’ordre : 先 (d’abord), 然后 (ensuite), 最后 (enfin). 先 se met juste devant le verbe : 我先走了 = je pars avant vous.',
+  'examples': [ex('先洗手，然后吃饭。', 'Xiān xǐ shǒu, ránhòu chī fàn.', 'D’abord on se lave les mains, ensuite on mange.'), ex('你先看一下，然后告诉我。', 'Nǐ xiān kàn yíxià, ránhòu gàosu wǒ.', 'Regarde d’abord, puis dis-moi.'), ex('先检查，然后装箱，最后写数字。', 'Xiān jiǎnchá, ránhòu zhuāng xiāng, zuìhòu xiě shùzì.', 'D’abord on contrôle, puis on met en carton, enfin on note le nombre.'), ex('我先走了。', 'Wǒ xiān zǒu le.', 'Je pars (avant vous).')],
+  'tip': 'En Chine, le rez-de-chaussée s’appelle 一楼. Donc 三楼 = notre 2e étage ! 层 sert à compter les étages : 这个楼有五层.'},
+ items=items('''
+h306_bangongshi | 办公室 | ban-gong-shi | 4 1 4 | | Bureau (la pièce)
+h306_huiyi | 会议 | hui-yi | 4 4 | | Réunion
+h306_canjia | 参加 | can-jia | 1 1 | | Participer
+h306_jieshu | 结束 | jie-shu | 2 4 | | Finir, se terminer
+h306_lou | 楼 | lou | 2 | | Bâtiment ; étage
+h306_ceng | 层 | ceng | 2 | | Étage (pour compter)
+h306_dianti | 电梯 | dian-ti | 4 1 | | Ascenseur
+h306_xian | 先 | xian | 1 | | D’abord
+h306_ranhou | 然后 | ran-hou | 2 4 | | Ensuite
+h306_zuihou | 最后 | zui-hou | 4 4 | | Enfin, en dernier
+h306_mashang | 马上 | ma-shang | 3 4 | | Tout de suite
+h306_gangcai | 刚才 | gang-cai | 1 2 | | Tout à l’heure (il y a un instant)
+h306_youjian | 电子邮件 | dian-zi you-jian | 4 3 2 4 | | E-mail
+h306_guanyu | 关于 | guan-yu | 1 2 | | Au sujet de, à propos de
+h306_ban | 班 | ban | 1 | | Équipe, poste (de travail) ; classe
+h306_jie | 接 | jie | 1 | | Répondre (au téléphone) ; aller chercher
+h306_s_bangongshi | 经理在办公室 | jing-li zai ban-gong-shi | 1 3 4 4 1 4 | | Le directeur est dans son bureau
+h306_s_sanlou | 办公室在三楼 | ban-gong-shi zai san lou | 4 1 4 4 1 2 | | Le bureau est au 2e étage (三楼)
+h306_s_kaihui | 下午三点开会 | xia-wu san dian kai hui | 4 3 1 3 1 4 | | Réunion à 15 h
+h306_s_canjia | 我也参加会议吗 | wo ye can-jia hui-yi ma | 3 3 1 1 4 4 0 | 2 3 1 1 4 4 0 | Je participe aussi à la réunion ?
+h306_s_jieshu | 会议几点结束 | hui-yi ji dian jie-shu | 4 4 3 3 2 4 | 4 4 2 3 2 4 | La réunion finit à quelle heure ?
+h306_s_mashang | 我马上来 | wo ma-shang lai | 3 3 4 2 | 2 3 4 2 | J’arrive tout de suite | Quand ton chef t’appelle, réponds : 我马上来！
+h306_s_gangcai | 刚才谁打电话了 | gang-cai shei da dian-hua le | 1 2 2 3 4 4 0 | | Qui a appelé tout à l’heure ?
+h306_s_jiedianhua | 我去接电话 | wo qu jie dian-hua | 3 4 1 4 4 | | Je vais répondre au téléphone
+h306_s_xianranhou | 先洗手，然后吃饭 | xian xi shou ran-hou chi fan | 1 3 3 2 4 1 4 | 1 2 3 2 4 1 4 | D’abord on se lave les mains, ensuite on mange
+h306_s_youjian | 我给你发电子邮件 | wo gei ni fa dian-zi you-jian | 3 3 3 1 4 3 2 4 | 2 2 3 1 4 3 2 4 | Je t’envoie un e-mail
+h306_s_guanyu | 关于加班的事 | guan-yu jia ban de shi | 1 2 1 1 0 4 | | Au sujet des heures supplémentaires
+h306_s_wanban | 我上晚班 | wo shang wan ban | 3 4 3 1 | | Je suis dans l’équipe du soir
+h306_s_dianti | 我们坐电梯吧 | wo-men zuo dian-ti ba | 3 0 4 4 1 0 | | Prenons l’ascenseur
+'''),
+ pairs=[pair(('接', 'jie', 1, 'répondre, aller chercher'), ('姐', 'jie', 3, 'grande sœur')), pair(('先', 'xian', 1, 'd’abord'), ('线', 'xian', 4, 'fil'))],
+ chars=chars('''
+办 | bàn | faire, s’occuper de | 力 | force
+室 | shì | pièce | 宀 | toit
+楼 | lóu | bâtiment, étage | 木 | bois
+层 | céng | étage | 尸 | abri
+梯 | tī | échelle, escalier | 木 | bois
+刚 | gāng | à l’instant | 刂 | couteau
+然 | rán | ainsi | 灬 | feu
+结 | jié | nouer, finir | 纟 | soie
+'''),
+ convs=[conv('hsk3-reunion', 'Une réunion avec le directeur', '秘书', 'Secrétaire', 'La secrétaire du directeur vient te voir à l’atelier.', {
+  'a': node('{name}，下午三点在办公室开会，你也参加。', '{name}, xiàwǔ sān diǎn zài bàngōngshì kāi huì, nǐ yě cānjiā.', '{name}, réunion à 15 h au bureau, tu y participes aussi.', [
+     o('好的。办公室在几楼？', 'Hǎo de. Bàngōngshì zài jǐ lóu?', 'D’accord. Le bureau est à quel étage ?', True, 'b'),
+     o('好的。办公室在几楼吗？', 'Hǎo de. Bàngōngshì zài jǐ lóu ma?', '(un mot en trop)', fix='Avec 几, pas de 吗 : « 办公室在几楼？ »')]),
+  'b': node('在三楼。你可以坐电梯。', 'Zài sān lóu. Nǐ kěyǐ zuò diàntī.', 'Au 2e étage (三楼). Tu peux prendre l’ascenseur.', [
+     o('会议是关于什么的？', 'Huìyì shì guānyú shénme de?', 'La réunion, c’est à propos de quoi ?', True, 'c'),
+     o('会议关于是什么？', 'Huìyì guānyú shì shénme?', '(mauvais ordre)', fix='Dis : « 会议是关于什么的？ »')]),
+  'c': node('关于新的工作时间。先开会，然后一起吃饭。', 'Guānyú xīn de gōngzuò shíjiān. Xiān kāi huì, ránhòu yìqǐ chī fàn.', 'Des nouveaux horaires. D’abord la réunion, ensuite on mange ensemble.', [
+     o('好的，我三点以前到。', 'Hǎo de, wǒ sān diǎn yǐqián dào.', 'D’accord, j’arrive avant 15 h.', True, 'end'),
+     o('好的，我然后到。', 'Hǎo de, wǒ ránhòu dào.', '(phrase pas claire)', fix='Dis simplement l’heure : « 好的，我三点以前到 ».')]),
+  'end': node('好，一会儿见！', 'Hǎo, yíhuìr jiàn!', 'Bien, à tout à l’heure !', end=True)})]))
+
+# ---------------- HSK 3 · 7 ----------------
+PACKS.append(dict(id='hsk3-07', file='hsk3-07-sentiments.json', branch='hsk', level=3, publish=False,
+ title='HSK 3 · 7 — Ce que tu ressens',
+ desc='Avoir peur, s’inquiéter, être triste ou satisfaite, et rassurer quelqu’un. 13 mots HSK 3 et 14 phrases.',
+ grammar={'title': 'Adjectif + 极了 : « super… »',
+  'explain': 'Pour dire « vraiment très », mets 极了 après l’adjectif : 好极了 = excellent, 累极了 = épuisée. C’est plus fort que 很, et on ne met pas 很 en plus.',
+  'examples': [ex('我高兴极了。', 'Wǒ gāoxìng jí le.', 'Je suis super contente.'), ex('今天热极了。', 'Jīntiān rè jí le.', 'Il fait une chaleur terrible aujourd’hui.'), ex('这个菜好吃极了。', 'Zhège cài hǎochī jí le.', 'Ce plat est délicieux.'), ex('别着急，慢慢来。', 'Bié zháojí, mànmàn lái.', 'Ne te presse pas, vas-y doucement.')],
+  'tip': 'Pour rassurer quelqu’un, dis 别担心 (ne t’inquiète pas) ou 你放心吧 (compte sur moi). Les chefs chinois aiment beaucoup entendre 你放心吧.'},
+ items=items('''
+h307_haipa | 害怕 | hai-pa | 4 4 | | Avoir peur
+h307_danxin | 担心 | dan-xin | 1 1 | | S’inquiéter
+h307_zhaoji | 着急 | zhao-ji | 2 2 | | Être pressé, stressé
+h307_nanguo | 难过 | nan-guo | 2 4 | | Triste, avoir de la peine
+h307_manyi | 满意 | man-yi | 3 4 | | Satisfait
+h307_fangxin | 放心 | fang-xin | 4 1 | | Être rassuré, ne pas s’en faire
+h307_guanxin | 关心 | guan-xin | 1 1 | | Se soucier de quelqu’un
+h307_reqing | 热情 | re-qing | 4 2 | | Chaleureux, accueillant
+h307_qiguai | 奇怪 | qi-guai | 2 4 | | Bizarre, étrange
+h307_ku | 哭 | ku | 1 | | Pleurer
+h307_anjing | 安静 | an-jing | 1 4 | | Calme, silencieux
+h307_ji | 极 | ji | 2 | | Extrêmement (…极了)
+h307_a | 啊 | a | 0 | | Ah ! (à la fin d’une phrase : donne de l’émotion)
+h307_s_biehaipa | 别害怕 | bie hai-pa | 2 4 4 | | N’aie pas peur
+h307_s_biedanxin | 别担心 | bie dan-xin | 2 1 1 | | Ne t’inquiète pas
+h307_s_biezhaoji | 别着急，慢慢来 | bie zhao-ji man-man lai | 2 2 2 4 4 2 | | Ne te presse pas, vas-y doucement | Quand une nouvelle collègue panique sur sa machine, dis-lui : 别着急，慢慢来。
+h307_s_fangxin | 你放心吧 | ni fang-xin ba | 3 4 1 0 | | Compte sur moi, sois tranquille | Quand ton chef te confie une tâche, rassure-le : 你放心吧！
+h307_s_manyi | 经理很满意 | jing-li hen man-yi | 1 3 3 3 4 | 1 2 2 3 4 | Le directeur est très satisfait
+h307_s_gaoxing | 我高兴极了 | wo gao-xing ji le | 3 1 4 2 0 | | Je suis super contente
+h307_s_haojile | 好极了 | hao ji le | 3 2 0 | | Excellent !
+h307_s_nanguo | 她很难过 | ta hen nan-guo | 1 3 2 4 | | Elle est très triste
+h307_s_bieku | 别哭了 | bie ku le | 2 1 0 | | Ne pleure plus
+h307_s_qiguai | 真奇怪 | zhen qi-guai | 1 2 4 | | C’est vraiment bizarre
+h307_s_anjing | 请安静 | qing an-jing | 3 1 4 | | Silence, s’il vous plaît
+h307_s_reqing | 中国同事很热情 | zhong-guo tong-shi hen re-qing | 1 2 2 4 3 4 2 | | Les collègues chinois sont très chaleureux
+h307_s_guanxin | 谢谢你的关心 | xie-xie ni de guan-xin | 4 0 3 0 1 1 | | Merci de t’inquiéter pour moi
+h307_s_shia | 是啊 | shi a | 4 0 | | Eh oui ! C’est vrai !
+'''),
+ pairs=[pair(('哭', 'ku', 1, 'pleurer'), ('苦', 'ku', 3, 'amer, dur')), pair(('怕', 'pa', 4, 'avoir peur'), ('爬', 'pa', 2, 'grimper'))],
+ chars=chars('''
+怕 | pà | avoir peur | 忄 | cœur
+担 | dān | porter, assumer | 扌 | main
+急 | jí | pressé | 心 | cœur
+满 | mǎn | plein | 氵 | eau
+情 | qíng | sentiment | 忄 | cœur
+奇 | qí | étrange | 大 | grand
+哭 | kū | pleurer | 口 | bouche
+静 | jìng | calme | 青 | bleu-vert
+'''),
+ convs=[conv('hsk3-collegue-triste', 'Une collègue qui pleure', '小美', 'Collègue', 'Pendant la pause, une jeune collègue chinoise pleure dans un coin.', {
+  'a': node('我……我做错了，经理很生气。', 'Wǒ… wǒ zuò cuò le, jīnglǐ hěn shēngqì.', 'J’ai… j’ai fait une erreur, le directeur est très fâché.', [
+     o('别哭了，别难过。', 'Bié kū le, bié nánguò.', 'Ne pleure plus, ne sois pas triste.', True, 'b'),
+     o('你奇怪极了。', 'Nǐ qíguài jí le.', 'Tu es super bizarre.', fix='Oh là, ce n’est pas gentil ! Console-la : « 别哭了，别难过 ».')]),
+  'b': node('我很担心，他会不会让我走？', 'Wǒ hěn dānxīn, tā huì bu huì ràng wǒ zǒu?', 'J’ai très peur… Il va me renvoyer ?', [
+     o('别担心，我们一起去跟他说。', 'Bié dānxīn, wǒmen yìqǐ qù gēn tā shuō.', 'Ne t’inquiète pas, allons lui parler ensemble.', True, 'c'),
+     o('别担心，你走吧。', 'Bié dānxīn, nǐ zǒu ba.', 'Ne t’inquiète pas, va-t’en.', fix='Elle va croire que tu veux qu’elle parte ! Dis plutôt : « 别担心，我们一起去跟他说 ».')]),
+  'c': node('谢谢你，{name}！你真热情。', 'Xièxie nǐ, {name}! Nǐ zhēn rèqíng.', 'Merci, {name} ! Tu es vraiment gentille.', [
+     o('不客气，我们是朋友啊！', 'Bú kèqi, wǒmen shì péngyou a!', 'De rien, on est amies !', True, 'end'),
+     o('不客气，我们是朋友极了。', 'Bú kèqi, wǒmen shì péngyou jí le.', '(极了 mal placé)', fix='极了 va après un adjectif, pas après un nom. Dis : « 我们是朋友啊！ »')]),
+  'end': node('有你在，我放心了。', 'Yǒu nǐ zài, wǒ fàngxīn le.', 'Avec toi à côté, je suis rassurée.', end=True)})]))
+
+# ---------------- HSK 3 · 8 ----------------
+PACKS.append(dict(id='hsk3-08', file='hsk3-08-argent.json', branch='hsk', level=3, publish=False,
+ title='HSK 3 · 8 — L’argent : payer, prêter, rendre',
+ desc='Compter la monnaie, dépenser, prêter et rendre de l’argent, choisir une boisson. 15 mots HSK 3 et 14 phrases.',
+ grammar={'title': '只 et 才 : « seulement »',
+  'explain': '只 = seulement, devant le verbe : 我只有一百块 = je n’ai que cent. 才 = « seulement » quand c’est plus tard (ou moins) que prévu : 他十点才来 = il n’est arrivé qu’à 10 h.',
+  'examples': [ex('我只有一百块。', 'Wǒ zhǐ yǒu yì bǎi kuài.', 'Je n’ai que cent.'), ex('我只喝水。', 'Wǒ zhǐ hē shuǐ.', 'Je ne bois que de l’eau.'), ex('我下个月才有钱。', 'Wǒ xià ge yuè cái yǒu qián.', 'Je n’aurai de l’argent que le mois prochain.'), ex('他十点才来。', 'Tā shí diǎn cái lái.', 'Il n’est arrivé qu’à 10 h.')],
+  'tip': 'Sur les étiquettes, on lit 元, 角, 分 ; à l’oral, on dit 块 et 毛 : 3,50 = 三块五. Et 还 se lit huán quand il veut dire « rendre » (还钱).'},
+ items=items('''
+h308_yigong | 一共 | yi-gong | 2 4 | | En tout
+h308_zhezhong | 这种 | zhe-zhong | 4 3 | | Cette sorte, ce genre (种 = sorte)
+h308_jiao | 角 | jiao | 3 | | Dixième de yuan (毛 à l’oral)
+h308_fen | 分 | fen | 1 | | Centime ; minute
+h308_huaqian | 花钱 | hua qian | 1 2 | | Dépenser de l’argent
+h308_jie | 借 | jie | 4 | | Prêter, emprunter
+h308_huanqian | 还钱 | huan qian | 2 2 | | Rendre l’argent
+h308_zhiyou | 只有 | zhi-you | 3 3 | 2 3 | Seulement, il n’y a que (只 = seulement)
+h308_cai | 才 | cai | 2 | | Seulement ; pas avant (plus tard que prévu)
+h308_cha | 差 | cha | 4 | | Manquer, il manque
+h308_yinhang | 银行 | yin-hang | 2 2 | | Banque
+h308_guozhi | 果汁 | guo-zhi | 3 1 | | Jus de fruits
+h308_pijiu | 啤酒 | pi-jiu | 2 3 | | Bière
+h308_yinliao | 饮料 | yin-liao | 3 4 | | Boisson
+h308_xinxian | 新鲜 | xin-xian | 1 1 | | Frais
+h308_s_yigong | 一共三百块 | yi-gong san bai kuai | 2 4 1 3 4 | | Trois cents en tout
+h308_s_sankuaiwu | 三块五 | san kuai wu | 1 4 3 | | Trois yuans cinquante
+h308_s_zhiyou | 我只有一百块 | wo zhi-you yi bai kuai | 3 3 3 4 3 4 | 2 2 3 4 3 4 | Je n’ai que cent
+h308_s_jieqian | 你能借我一点儿钱吗 | ni neng jie wo yi-dian-r qian ma | 3 2 4 3 4 3 0 2 0 | | Tu peux me prêter un peu d’argent ?
+h308_s_huanqian | 我明天还你钱 | wo ming-tian huan ni qian | 3 2 1 2 3 2 | | Je te rends l’argent demain | Si tu empruntes à une collègue, rassure-la : 我明天还你钱。
+h308_s_cai | 我下个月才有钱 | wo xia ge yue cai you qian | 3 4 0 4 2 3 2 | | Je n’aurai de l’argent que le mois prochain
+h308_s_cha | 还差十块 | hai cha shi kuai | 2 4 2 4 | | Il manque encore dix
+h308_s_chawufen | 差五分八点 | cha wu fen ba dian | 4 3 1 1 3 | | Huit heures moins cinq
+h308_s_huaqian | 你花了多少钱 | ni hua le duo-shao qian | 3 1 0 1 3 2 | | Tu as dépensé combien ?
+h308_s_yinhang | 我去银行取钱 | wo qu yin-hang qu qian | 3 4 2 2 3 2 | | Je vais retirer de l’argent à la banque
+h308_s_nazhong | 你要哪种饮料 | ni yao na zhong yin-liao | 3 4 3 3 3 4 | 3 4 2 2 3 4 | Tu veux quelle boisson ?
+h308_s_guozhi | 来一杯果汁 | lai yi bei guo-zhi | 2 4 1 3 1 | | Un jus de fruits, s’il te plaît
+h308_s_pijiu | 我不喝啤酒 | wo bu he pi-jiu | 3 4 1 2 3 | | Je ne bois pas de bière
+h308_s_xinxian | 这种水果很新鲜 | zhe zhong shui-guo hen xin-xian | 4 3 3 3 3 1 1 | 4 2 2 2 3 1 1 | Ces fruits sont très frais
+'''),
+ pairs=[pair(('借', 'jie', 4, 'prêter'), ('姐', 'jie', 3, 'grande sœur')), pair(('才', 'cai', 2, 'seulement'), ('菜', 'cai', 4, 'plat, légume'))],
+ chars=chars('''
+共 | gòng | ensemble | 八 | huit
+种 | zhǒng | sorte | 禾 | céréale
+角 | jiǎo | corne ; dixième de yuan | 角 | corne
+借 | jiè | prêter | 亻 | personne
+还 | huán | rendre (aussi hái : encore) | 辶 | marche
+只 | zhǐ | seulement | 口 | bouche
+银 | yín | argent (métal) | 钅 | métal
+酒 | jiǔ | alcool | 酉 | jarre
+'''),
+ convs=[conv('hsk3-preter', 'Prêter de l’argent', '小张', 'Collègue', 'C’est la fin du mois. Un collègue chinois vient te voir, un peu gêné.', {
+  'a': node('{name}，你能借我两百块吗？', '{name}, nǐ néng jiè wǒ liǎng bǎi kuài ma?', '{name}, tu peux me prêter deux cents ?', [
+     o('我只有一百块，可以吗？', 'Wǒ zhǐ yǒu yì bǎi kuài, kěyǐ ma?', 'Je n’ai que cent, ça va ?', True, 'b'),
+     o('我才有一百块。', 'Wǒ cái yǒu yì bǎi kuài.', '(mauvais mot)', fix='Ici, pour « seulement », c’est 只 : « 我只有一百块 ».')]),
+  'b': node('可以，谢谢！我下个星期还你。', 'Kěyǐ, xièxie! Wǒ xià ge xīngqī huán nǐ.', 'Oui, merci ! Je te rends ça la semaine prochaine.', [
+     o('好的，不着急。', 'Hǎo de, bù zháojí.', 'D’accord, rien ne presse.', True, 'c'),
+     o('好的，你借我。', 'Hǎo de, nǐ jiè wǒ.', 'D’accord, prête-moi.', fix='C’est lui qui va rendre l’argent. Dis : « 好的，不着急 » (rien ne presse).')]),
+  'c': node('你真好！我请你喝饮料吧，你喝什么？', 'Nǐ zhēn hǎo! Wǒ qǐng nǐ hē yǐnliào ba, nǐ hē shénme?', 'Tu es gentille ! Je t’offre une boisson, tu prends quoi ?', [
+     o('来一杯果汁吧。', 'Lái yì bēi guǒzhī ba.', 'Un jus de fruits, alors.', True, 'end'),
+     o('来一个果汁吧。', 'Lái yí ge guǒzhī ba.', '(mauvais mot pour compter)', fix='Pour une boisson, on compte avec 杯 (verre) : « 来一杯果汁吧 ».')]),
+  'end': node('好，我去买！', 'Hǎo, wǒ qù mǎi!', 'D’accord, je vais l’acheter !', end=True)})]))
+
+# ---------------- HSK 3 · 9 ----------------
+PACKS.append(dict(id='hsk3-09', file='hsk3-09-saisons.json', branch='hsk', level=3, publish=False,
+ title='HSK 3 · 9 — Saisons, soleil et nuages',
+ desc='Les quatre saisons, le vent, le soleil, la lune, et dire que ça change « de plus en plus ». 12 mots HSK 3 et 14 phrases.',
+ grammar={'title': '越来越 + adjectif : « de plus en plus »',
+  'explain': '越来越 + adjectif montre que ça change peu à peu : 越来越热 = de plus en plus chaud. On ajoute souvent 了 à la fin. Pas de 很 : on dit 越来越好, jamais 越来越很好.',
+  'examples': [ex('天气越来越热了。', 'Tiānqì yuè lái yuè rè le.', 'Il fait de plus en plus chaud.'), ex('你的汉语越来越好了。', 'Nǐ de Hànyǔ yuè lái yuè hǎo le.', 'Ton chinois est de mieux en mieux.'), ex('工作越来越忙。', 'Gōngzuò yuè lái yuè máng.', 'Le travail est de plus en plus chargé.'), ex('东西越来越贵了。', 'Dōngxi yuè lái yuè guì le.', 'Tout devient de plus en plus cher.')],
+  'tip': 'Les saisons se disent avec 天 : 春天, 夏天, 秋天, 冬天. Au Togo, on parle plutôt de saison des pluies (雨季, yǔjì) et de saison sèche (旱季, hànjì).'},
+ items=items('''
+h309_chun | 春 | chun | 1 | | Printemps
+h309_xia | 夏 | xia | 4 | | Été
+h309_qiu | 秋 | qiu | 1 | | Automne
+h309_dong | 冬 | dong | 1 | | Hiver
+h309_jijie | 季节 | ji-jie | 4 2 | | Saison
+h309_guafeng | 刮风 | gua feng | 1 1 | | Il y a du vent (le vent souffle)
+h309_taiyang | 太阳 | tai-yang | 4 2 | | Soleil
+h309_yueliang | 月亮 | yue-liang | 4 0 | | Lune
+h309_yun | 云 | yun | 2 | | Nuage
+h309_bianhua | 变化 | bian-hua | 4 4 | | Changement ; changer
+h309_yue | 越 | yue | 4 | | De plus en plus (越来越)
+h309_san | 伞 | san | 3 | | Parapluie
+h309_s_re | 天气越来越热了 | tian-qi yue lai yue re le | 1 4 4 2 4 4 0 | | Il fait de plus en plus chaud
+h309_s_hanyu | 你的汉语越来越好了 | ni de Han-yu yue lai yue hao le | 3 0 4 3 4 2 4 3 0 | | Ton chinois est de mieux en mieux
+h309_s_mang | 工作越来越忙 | gong-zuo yue lai yue mang | 1 4 4 2 4 2 | | Le travail est de plus en plus chargé
+h309_s_guafeng | 今天刮风了 | jin-tian gua feng le | 1 1 1 1 0 | | Il y a du vent aujourd’hui
+h309_s_daisan | 带伞吧，要下雨了 | dai san ba yao xia yu le | 4 3 0 4 4 3 0 | | Prends un parapluie, il va pleuvoir | Le matin, s’il y a des nuages, dis à ta collègue : 带伞吧，要下雨了。
+h309_s_taiyang | 太阳出来了 | tai-yang chu-lai le | 4 2 1 2 0 | | Le soleil est sorti
+h309_s_yueliang | 月亮真漂亮 | yue-liang zhen piao-liang | 4 0 1 4 0 | | La lune est vraiment belle
+h309_s_yun | 天上有很多云 | tian-shang you hen duo yun | 1 0 3 3 1 2 | 1 0 2 3 1 2 | Il y a beaucoup de nuages dans le ciel
+h309_s_jijie | 你最喜欢哪个季节 | ni zui xi-huan na-ge ji-jie | 3 4 3 0 3 0 4 2 | | Quelle saison préfères-tu ?
+h309_s_duoge | 多哥没有冬天 | Duo-ge mei-you dong-tian | 1 1 2 3 1 1 | | Au Togo, il n’y a pas d’hiver
+h309_s_xiatian | 中国的夏天很热 | zhong-guo de xia-tian hen re | 1 2 0 4 1 3 4 | | En Chine, l’été est très chaud
+h309_s_chuntian | 春天来了 | chun-tian lai le | 1 1 2 0 | | Le printemps est arrivé
+h309_s_bianhua | 天气变化很大 | tian-qi bian-hua hen da | 1 4 4 4 3 4 | | Le temps change beaucoup
+h309_s_qiutian | 北京的秋天最漂亮 | Bei-jing de qiu-tian zui piao-liang | 3 1 0 1 1 4 4 0 | | À Pékin, l’automne est la plus belle saison
+'''),
+ pairs=[pair(('伞', 'san', 3, 'parapluie'), ('三', 'san', 1, 'trois')), pair(('秋', 'qiu', 1, 'automne'), ('球', 'qiu', 2, 'ballon'))],
+ chars=chars('''
+春 | chūn | printemps | 日 | soleil
+夏 | xià | été | 夊 | pas lent
+秋 | qiū | automne | 禾 | céréale
+冬 | dōng | hiver | 夂 | pas lent
+季 | jì | saison | 子 | enfant
+刮 | guā | souffler (le vent) | 刂 | couteau
+阳 | yáng | soleil | 阝 | colline
+云 | yún | nuage | 二 | deux
+'''),
+ convs=[conv('hsk3-meteo', 'Il va pleuvoir', '李师傅', 'Technicien chinois', 'Un technicien chinois arrivé à Lomé le mois dernier regarde le ciel.', {
+  'a': node('这里的天气跟中国不一样。', 'Zhèlǐ de tiānqì gēn Zhōngguó bù yíyàng.', 'Le temps ici n’est pas comme en Chine.', [
+     o('对，多哥没有冬天。', 'Duì, Duōgē méiyǒu dōngtiān.', 'Oui, au Togo il n’y a pas d’hiver.', True, 'b'),
+     o('对，多哥的冬天很冷。', 'Duì, Duōgē de dōngtiān hěn lěng.', 'Oui, l’hiver au Togo est très froid.', fix='Au Togo il fait chaud toute l’année ! Dis : « 对，多哥没有冬天 ».')]),
+  'b': node('最近天气越来越热了。', 'Zuìjìn tiānqì yuè lái yuè rè le.', 'Ces jours-ci, il fait de plus en plus chaud.', [
+     o('是啊，三月最热。', 'Shì a, sān yuè zuì rè.', 'Eh oui, mars est le mois le plus chaud.', True, 'c'),
+     o('是啊，越来越很热。', 'Shì a, yuè lái yuè hěn rè.', '(un mot en trop)', fix='Pas de 很 après 越来越 : « 越来越热 ».')]),
+  'c': node('你看，天上有很多云。', 'Nǐ kàn, tiānshang yǒu hěn duō yún.', 'Regarde, il y a plein de nuages.', [
+     o('要下雨了，带伞吧！', 'Yào xià yǔ le, dài sǎn ba!', 'Il va pleuvoir, prends un parapluie !', True, 'end'),
+     o('要刮雨了。', 'Yào guā yǔ le.', '(mauvais mot)', fix='刮 va avec le vent (刮风). Pour la pluie : « 要下雨了，带伞吧！ »')]),
+  'end': node('谢谢！我马上去拿伞。', 'Xièxie! Wǒ mǎshàng qù ná sǎn.', 'Merci ! Je vais tout de suite chercher un parapluie.', end=True)})]))
+
+# ---------------- HSK 3 · 10 ----------------
+PACKS.append(dict(id='hsk3-10', file='hsk3-10-nature.json', branch='hsk', level=3, publish=False,
+ title='HSK 3 · 10 — Nature, animaux et sortie',
+ desc='Arbres, fleurs, animaux, randonnée, vélo et photos, et dire « encore plus… que ». 13 mots HSK 3 et 14 phrases.',
+ grammar={'title': 'A 比 B 更 + adjectif : « encore plus… que »',
+  'explain': 'Tu connais déjà 比. Avec 更, tu dis « encore plus » : 北京比洛美更冷 = Pékin est encore plus froid que Lomé. 更 se met juste devant l’adjectif. Attention : jamais 很 avec 比.',
+  'examples': [ex('北京比洛美更冷。', 'Běijīng bǐ Luòměi gèng lěng.', 'Pékin est encore plus froid que Lomé.'), ex('这双鞋更便宜。', 'Zhè shuāng xié gèng piányi.', 'Cette paire est encore moins chère.'), ex('骑摩托车比走路更快。', 'Qí mótuōchē bǐ zǒu lù gèng kuài.', 'À moto, c’est encore plus rapide qu’à pied.'), ex('我更喜欢熊猫。', 'Wǒ gèng xǐhuan xióngmāo.', 'Je préfère les pandas.')],
+  'tip': '骑 = monter à califourchon : 骑马 (cheval), 骑自行车 (vélo), 骑摩托车 (moto). Pour la voiture ou le bus, on dit 坐.'},
+ items=items('''
+h310_cao | 草 | cao | 3 | | Herbe
+h310_shu | 树 | shu | 4 | | Arbre
+h310_hua | 花 | hua | 1 | | Fleur
+h310_dongwu | 动物 | dong-wu | 4 4 | | Animal
+h310_xiongmao | 熊猫 | xiong-mao | 2 1 | | Panda
+h310_niao | 鸟 | niao | 3 | | Oiseau
+h310_ma | 马 | ma | 3 | | Cheval
+h310_he | 河 | he | 2 | | Rivière, fleuve
+h310_pashan | 爬山 | pa shan | 2 1 | | Faire de la montagne, randonner
+h310_qi | 骑 | qi | 2 | | Monter (à vélo, à moto, à cheval)
+h310_zhaopian | 照片 | zhao-pian | 4 4 | | Photo
+h310_zhaoxiangji | 照相机 | zhao-xiang-ji | 4 4 1 | | Appareil photo
+h310_geng | 更 | geng | 4 | | Encore plus
+h310_s_bigeng | 北京比洛美更冷 | Bei-jing bi Luo-mei geng leng | 3 1 3 4 3 4 3 | | Pékin est encore plus froid que Lomé
+h310_s_genghao | 这个更好 | zhe-ge geng hao | 4 0 4 3 | | Celui-ci est encore mieux
+h310_s_qimotuo | 我骑摩托车上班 | wo qi mo-tuo-che shang-ban | 3 2 2 1 1 4 1 | | Je vais au travail à moto
+h310_s_zixingche | 你会骑自行车吗 | ni hui qi zi-xing-che ma | 3 4 2 4 2 1 0 | | Tu sais faire du vélo ?
+h310_s_ma | 他骑马 | ta qi ma | 1 2 3 | | Il monte à cheval
+h310_s_pashan | 周末我们去爬山吧 | zhou-mo wo-men qu pa shan ba | 1 4 3 0 4 2 1 0 | | Ce week-end, allons faire une randonnée
+h310_s_zhaopian | 我们照一张照片吧 | wo-men zhao yi zhang zhao-pian ba | 3 0 4 4 1 4 4 0 | | Prenons une photo !
+h310_s_kanzhaopian | 给你看我的照片 | gei ni kan wo de zhao-pian | 3 3 4 3 0 4 4 | 2 3 4 3 0 4 4 | Je te montre mes photos | Montre une photo de ta famille à une collègue chinoise : 给你看我的照片。
+h310_s_xiongmao | 熊猫很可爱 | xiong-mao hen ke-ai | 2 1 3 3 4 | 2 1 2 3 4 | Les pandas sont très mignons
+h310_s_niao | 树上有一只鸟 | shu-shang you yi zhi niao | 4 0 3 4 1 3 | | Il y a un oiseau dans l’arbre
+h310_s_hua | 这些花真漂亮 | zhe-xie hua zhen piao-liang | 4 1 1 1 4 0 | | Ces fleurs sont vraiment belles
+h310_s_cao | 别在草上走 | bie zai cao-shang zou | 2 4 3 0 3 | | Ne marche pas sur l’herbe
+h310_s_he | 河里有鱼 | he li you yu | 2 3 3 2 | 2 2 3 2 | Il y a des poissons dans la rivière
+h310_s_dongwu | 你喜欢什么动物 | ni xi-huan shen-me dong-wu | 3 3 0 2 0 4 4 | 2 3 0 2 0 4 4 | Quel animal aimes-tu ?
+'''),
+ pairs=[pair(('马', 'ma', 3, 'cheval'), ('妈', 'ma', 1, 'maman')), pair(('花', 'hua', 1, 'fleur'), ('话', 'hua', 4, 'parole'))],
+ chars=chars('''
+草 | cǎo | herbe | 艹 | herbe
+树 | shù | arbre | 木 | bois
+花 | huā | fleur ; dépenser | 艹 | herbe
+物 | wù | chose, être vivant | 牛 | bœuf
+熊 | xióng | ours | 灬 | feu
+猫 | māo | chat | 犭 | animal
+鸟 | niǎo | oiseau | 鸟 | oiseau
+骑 | qí | monter à cheval, à vélo | 马 | cheval
+'''),
+ convs=[conv('hsk3-dimanche', 'Une sortie le dimanche', '小王', 'Collègue', 'Un collègue chinois veut découvrir les environs de Lomé.', {
+  'a': node('周末你想去哪儿玩？', 'Zhōumò nǐ xiǎng qù nǎr wán?', 'Ce week-end, tu veux aller où ?', [
+     o('我们去爬山吧！', 'Wǒmen qù pá shān ba!', 'Allons faire une randonnée en montagne !', True, 'b'),
+     o('我们去骑山吧！', 'Wǒmen qù qí shān ba!', '(mauvais verbe)', fix='Pour la montagne, on dit 爬山 (grimper) : « 我们去爬山吧！ »')]),
+  'b': node('好啊！坐车还是骑摩托车？', 'Hǎo a! Zuò chē háishi qí mótuōchē?', 'Bonne idée ! En voiture ou à moto ?', [
+     o('坐车吧，坐车比骑摩托车更舒服。', 'Zuò chē ba, zuò chē bǐ qí mótuōchē gèng shūfu.', 'En voiture, c’est plus confortable qu’à moto.', True, 'c'),
+     o('坐车比骑摩托车很舒服。', 'Zuò chē bǐ qí mótuōchē hěn shūfu.', '(很 interdit avec 比)', fix='Avec 比, pas de 很 : mets 更 : « 坐车比骑摩托车更舒服 ».')]),
+  'c': node('别忘了带照相机！', 'Bié wàng le dài zhàoxiàngjī!', 'N’oublie pas l’appareil photo !', [
+     o('好，我们照很多照片！', 'Hǎo, wǒmen zhào hěn duō zhàopiàn!', 'Oui, on va prendre plein de photos !', True, 'end'),
+     o('好，我们照很多照相机！', 'Hǎo, wǒmen zhào hěn duō zhàoxiàngjī!', '(mauvais mot)', fix='照相机 = l’appareil ; ce qu’on prend, ce sont des 照片 : « 我们照很多照片！ »')]),
+  'end': node('太好了！星期天见！', 'Tài hǎo le! Xīngqītiān jiàn!', 'Super ! À dimanche !', end=True)})],
+ bonus=[{'h': '车到山前必有路', 'p': 'chē dào shān qián bì yǒu lù', 'fr': 'Il y a toujours une solution', 'note': 'Mot à mot « quand la voiture arrive devant la montagne, il y a forcément une route ».'}]))
+
 # ---------------- Branche Usine et travail ----------------
 PACKS.append(dict(id='travail-compter', file='travail-01-compter.json', branch='travail', publish=True,
  title='Usine · Compter à l’atelier',

@@ -1,0 +1,558 @@
+{
+ "branch": "hsk",
+ "level": 3,
+ "title": "HSK 3 · 4 — Ranger et nettoyer",
+ "desc": "Poser, porter, ranger, éteindre la lumière : donner et comprendre des consignes précises avec 把. 14 mots HSK 3 et 13 phrases.",
+ "grammar": {
+  "title": "把 : dire ce qu’on fait d’une chose",
+  "explain": "Avec 把, on met la chose juste après 把, puis ce qu’on en fait : 把门关上 = ferme la porte. C’est la façon normale de donner une consigne précise. Après le verbe, il faut toujours quelque chose en plus (上, 了, 在 + lieu…).",
+  "examples": [
+   {
+    "h": "把门关上。",
+    "p": "Bǎ mén guānshang.",
+    "fr": "Ferme la porte."
+   },
+   {
+    "h": "请把鞋放在箱子里。",
+    "p": "Qǐng bǎ xié fàng zài xiāngzi li.",
+    "fr": "Mets les chaussures dans le carton, s’il te plaît."
+   },
+   {
+    "h": "我把灯关了。",
+    "p": "Wǒ bǎ dēng guān le.",
+    "fr": "J’ai éteint la lumière."
+   },
+   {
+    "h": "你把这个拿给经理。",
+    "p": "Nǐ bǎ zhège ná gěi jīnglǐ.",
+    "fr": "Apporte ça au directeur."
+   }
+  ],
+  "tip": "搬 = porter quelque chose de lourd (ou déménager : 搬家) ; 拿 = prendre dans la main."
+ },
+ "items": [
+  {
+   "id": "h304_ba",
+   "h": "把",
+   "p": "ba",
+   "t": [
+    3
+   ],
+   "fr": "(met la chose avant le verbe : 把门关上)",
+   "st": 0
+  },
+  {
+   "id": "h304_ban",
+   "h": "搬",
+   "p": "ban",
+   "t": [
+    1
+   ],
+   "fr": "Porter (lourd), déplacer, déménager",
+   "st": 0
+  },
+  {
+   "id": "h304_fang",
+   "h": "放",
+   "p": "fang",
+   "t": [
+    4
+   ],
+   "fr": "Poser, mettre",
+   "st": 0
+  },
+  {
+   "id": "h304_na",
+   "h": "拿",
+   "p": "na",
+   "t": [
+    2
+   ],
+   "fr": "Prendre (en main), apporter",
+   "st": 0
+  },
+  {
+   "id": "h304_yong",
+   "h": "用",
+   "p": "yong",
+   "t": [
+    4
+   ],
+   "fr": "Utiliser",
+   "st": 0
+  },
+  {
+   "id": "h304_dasao",
+   "h": "打扫",
+   "p": "da-sao",
+   "t": [
+    3,
+    3
+   ],
+   "fr": "Faire le ménage, nettoyer",
+   "st": 0,
+   "s": [
+    2,
+    3
+   ]
+  },
+  {
+   "id": "h304_ganjing",
+   "h": "干净",
+   "p": "gan-jing",
+   "t": [
+    1,
+    4
+   ],
+   "fr": "Propre",
+   "st": 0
+  },
+  {
+   "id": "h304_bingxiang",
+   "h": "冰箱",
+   "p": "bing-xiang",
+   "t": [
+    1,
+    1
+   ],
+   "fr": "Frigo",
+   "st": 0
+  },
+  {
+   "id": "h304_chufang",
+   "h": "厨房",
+   "p": "chu-fang",
+   "t": [
+    2,
+    2
+   ],
+   "fr": "Cuisine",
+   "st": 0
+  },
+  {
+   "id": "h304_panzi",
+   "h": "盘子",
+   "p": "pan-zi",
+   "t": [
+    2,
+    0
+   ],
+   "fr": "Assiette, plateau",
+   "st": 0
+  },
+  {
+   "id": "h304_pingzi",
+   "h": "瓶子",
+   "p": "ping-zi",
+   "t": [
+    2,
+    0
+   ],
+   "fr": "Bouteille",
+   "st": 0
+  },
+  {
+   "id": "h304_deng",
+   "h": "灯",
+   "p": "deng",
+   "t": [
+    1
+   ],
+   "fr": "Lampe, lumière",
+   "st": 0
+  },
+  {
+   "id": "h304_guan",
+   "h": "关",
+   "p": "guan",
+   "t": [
+    1
+   ],
+   "fr": "Fermer, éteindre",
+   "st": 0
+  },
+  {
+   "id": "h304_kongtiao",
+   "h": "空调",
+   "p": "kong-tiao",
+   "t": [
+    1,
+    2
+   ],
+   "fr": "Climatisation",
+   "st": 0
+  },
+  {
+   "id": "h304_s_guanmen",
+   "h": "把门关上",
+   "p": "ba men guan-shang",
+   "t": [
+    3,
+    2,
+    1,
+    0
+   ],
+   "fr": "Ferme la porte",
+   "st": 0
+  },
+  {
+   "id": "h304_s_guandeng",
+   "h": "把灯关了",
+   "p": "ba deng guan le",
+   "t": [
+    3,
+    1,
+    1,
+    0
+   ],
+   "fr": "Éteins la lumière",
+   "st": 0,
+   "m": "En fin de journée, dis à ta collègue : 把灯关了。"
+  },
+  {
+   "id": "h304_s_kongtiao",
+   "h": "把空调打开",
+   "p": "ba kong-tiao da-kai",
+   "t": [
+    3,
+    1,
+    2,
+    3,
+    1
+   ],
+   "fr": "Allume la clim",
+   "st": 0
+  },
+  {
+   "id": "h304_s_fangxie",
+   "h": "把鞋放在箱子里",
+   "p": "ba xie fang zai xiang-zi li",
+   "t": [
+    3,
+    2,
+    4,
+    4,
+    1,
+    0,
+    3
+   ],
+   "fr": "Mets les chaussures dans le carton",
+   "st": 0
+  },
+  {
+   "id": "h304_s_na",
+   "h": "帮我拿一下",
+   "p": "bang wo na yi-xia",
+   "t": [
+    1,
+    3,
+    2,
+    2,
+    4
+   ],
+   "fr": "Tiens-moi ça un instant",
+   "st": 0
+  },
+  {
+   "id": "h304_s_banxiangzi",
+   "h": "我们一起搬箱子",
+   "p": "wo-men yi-qi ban xiang-zi",
+   "t": [
+    3,
+    0,
+    4,
+    3,
+    1,
+    1,
+    0
+   ],
+   "fr": "Portons les cartons ensemble",
+   "st": 0
+  },
+  {
+   "id": "h304_s_banjia",
+   "h": "我下个月搬家",
+   "p": "wo xia ge yue ban jia",
+   "t": [
+    3,
+    4,
+    0,
+    4,
+    1,
+    1
+   ],
+   "fr": "Je déménage le mois prochain",
+   "st": 0
+  },
+  {
+   "id": "h304_s_dasao",
+   "h": "我们打扫一下车间",
+   "p": "wo-men da-sao yi-xia che-jian",
+   "t": [
+    3,
+    0,
+    3,
+    3,
+    2,
+    4,
+    1,
+    1
+   ],
+   "fr": "Nettoyons un peu l’atelier",
+   "st": 0,
+   "s": [
+    3,
+    0,
+    2,
+    3,
+    2,
+    4,
+    1,
+    1
+   ]
+  },
+  {
+   "id": "h304_s_ganjing",
+   "h": "桌子很干净",
+   "p": "zhuo-zi hen gan-jing",
+   "t": [
+    1,
+    0,
+    3,
+    1,
+    4
+   ],
+   "fr": "La table est très propre",
+   "st": 0
+  },
+  {
+   "id": "h304_s_yong",
+   "h": "这个怎么用",
+   "p": "zhe-ge zen-me yong",
+   "t": [
+    4,
+    0,
+    3,
+    0,
+    4
+   ],
+   "fr": "Comment on utilise ça ?",
+   "st": 0,
+   "m": "Devant une nouvelle machine, demande au technicien : 这个怎么用？"
+  },
+  {
+   "id": "h304_s_bingxiang",
+   "h": "水在冰箱里",
+   "p": "shui zai bing-xiang li",
+   "t": [
+    3,
+    4,
+    1,
+    1,
+    3
+   ],
+   "fr": "L’eau est dans le frigo",
+   "st": 0
+  },
+  {
+   "id": "h304_s_xipanzi",
+   "h": "我去厨房洗盘子",
+   "p": "wo qu chu-fang xi pan-zi",
+   "t": [
+    3,
+    4,
+    2,
+    2,
+    3,
+    2,
+    0
+   ],
+   "fr": "Je vais laver les assiettes à la cuisine",
+   "st": 0
+  },
+  {
+   "id": "h304_s_pingzi",
+   "h": "别把瓶子放在这儿",
+   "p": "bie ba ping-zi fang zai zhe-r",
+   "t": [
+    2,
+    3,
+    2,
+    0,
+    4,
+    4,
+    4,
+    0
+   ],
+   "fr": "Ne laisse pas la bouteille ici",
+   "st": 0
+  }
+ ],
+ "pairs": [
+  [
+   {
+    "h": "搬",
+    "p": "ban",
+    "t": 1,
+    "fr": "porter"
+   },
+   {
+    "h": "半",
+    "p": "ban",
+    "t": 4,
+    "fr": "moitié"
+   }
+  ],
+  [
+   {
+    "h": "拿",
+    "p": "na",
+    "t": 2,
+    "fr": "prendre"
+   },
+   {
+    "h": "那",
+    "p": "na",
+    "t": 4,
+    "fr": "cela"
+   }
+  ]
+ ],
+ "chars": [
+  {
+   "c": "把",
+   "p": "bǎ",
+   "m": "tenir, prendre",
+   "r": "扌",
+   "rm": "main"
+  },
+  {
+   "c": "搬",
+   "p": "bān",
+   "m": "porter, déménager",
+   "r": "扌",
+   "rm": "main"
+  },
+  {
+   "c": "放",
+   "p": "fàng",
+   "m": "poser",
+   "r": "攵",
+   "rm": "action"
+  },
+  {
+   "c": "拿",
+   "p": "ná",
+   "m": "prendre",
+   "r": "手",
+   "rm": "main"
+  },
+  {
+   "c": "扫",
+   "p": "sǎo",
+   "m": "balayer",
+   "r": "扌",
+   "rm": "main"
+  },
+  {
+   "c": "净",
+   "p": "jìng",
+   "m": "propre",
+   "r": "冫",
+   "rm": "glace"
+  },
+  {
+   "c": "冰",
+   "p": "bīng",
+   "m": "glace",
+   "r": "冫",
+   "rm": "glace"
+  },
+  {
+   "c": "灯",
+   "p": "dēng",
+   "m": "lampe",
+   "r": "火",
+   "rm": "feu"
+  }
+ ],
+ "convs": [
+  {
+   "id": "hsk3-fin-journee",
+   "st": 0,
+   "title": "Fin de journée à l’atelier",
+   "who": "组长",
+   "whoFr": "Cheffe d’équipe",
+   "intro": "Il est 17 h. Ta cheffe d’équipe te donne les dernières consignes.",
+   "start": "a",
+   "nodes": {
+    "a": {
+     "h": "{name}，把这些鞋放在箱子里。",
+     "p": "{name}, bǎ zhèxiē xié fàng zài xiāngzi li.",
+     "fr": "{name}, mets ces chaussures dans le carton.",
+     "o": [
+      {
+       "h": "好的，我现在就放。",
+       "p": "Hǎo de, wǒ xiànzài jiù fàng.",
+       "fr": "D’accord, je les mets tout de suite.",
+       "ok": 1,
+       "n": "b"
+      },
+      {
+       "h": "好的，我把放在箱子里。",
+       "p": "Hǎo de, wǒ bǎ fàng zài xiāngzi li.",
+       "fr": "(il manque la chose)",
+       "fix": "Après 把, il faut dire la chose : « 我把鞋放在箱子里 »."
+      }
+     ]
+    },
+    "b": {
+     "h": "箱子很重，你一个人能搬吗？",
+     "p": "Xiāngzi hěn zhòng, nǐ yí ge rén néng bān ma?",
+     "fr": "Le carton est lourd, tu peux le porter seule ?",
+     "o": [
+      {
+       "h": "太重了，我们一起搬吧。",
+       "p": "Tài zhòng le, wǒmen yìqǐ bān ba.",
+       "fr": "C’est trop lourd, portons-le ensemble.",
+       "ok": 1,
+       "n": "c"
+      },
+      {
+       "h": "太重了，我拿一下。",
+       "p": "Tài zhòng le, wǒ ná yíxià.",
+       "fr": "(mauvais mot)",
+       "fix": "Pour une chose lourde, on dit 搬, et on demande de l’aide : « 我们一起搬吧 »."
+      }
+     ]
+    },
+    "c": {
+     "h": "好。走以前，把灯和空调关了。",
+     "p": "Hǎo. Zǒu yǐqián, bǎ dēng hé kōngtiáo guān le.",
+     "fr": "Bien. Avant de partir, éteins la lumière et la clim.",
+     "o": [
+      {
+       "h": "好的，我把灯和空调都关了。",
+       "p": "Hǎo de, wǒ bǎ dēng hé kōngtiáo dōu guān le.",
+       "fr": "C’est fait, j’ai tout éteint.",
+       "ok": 1,
+       "n": "end"
+      },
+      {
+       "h": "好的，我关灯和空调把。",
+       "p": "Hǎo de, wǒ guān dēng hé kōngtiáo bǎ.",
+       "fr": "(mauvais ordre)",
+       "fix": "把 vient avant la chose : « 我把灯和空调关了 »."
+      }
+     ]
+    },
+    "end": {
+     "h": "谢谢！车间很干净，明天见！",
+     "p": "Xièxie! Chējiān hěn gānjìng, míngtiān jiàn!",
+     "fr": "Merci ! L’atelier est bien propre, à demain !",
+     "end": 1
+    }
+   }
+  }
+ ]
+}

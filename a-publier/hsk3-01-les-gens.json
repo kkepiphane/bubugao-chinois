@@ -1,0 +1,577 @@
+{
+ "branch": "hsk",
+ "level": 3,
+ "title": "HSK 3 · 1 — Les gens autour de toi",
+ "desc": "Parler de tes voisins, des clients, des grands-parents, et décrire quelqu’un : jeune, mince, intelligent… 16 mots HSK 3 et 13 phrases.",
+ "grammar": {
+  "title": "又… 又… : « à la fois… et… »",
+  "explain": "Pour dire deux qualités en même temps, mets 又 devant chaque adjectif : 又高又瘦 = grande et mince. On l’emploie pour deux qualités du même côté : deux bonnes ou deux mauvaises.",
+  "examples": [
+   {
+    "h": "她又高又瘦。",
+    "p": "Tā yòu gāo yòu shòu.",
+    "fr": "Elle est grande et mince."
+   },
+   {
+    "h": "这双鞋又便宜又好看。",
+    "p": "Zhè shuāng xié yòu piányi yòu hǎokàn.",
+    "fr": "Ces chaussures sont jolies et pas chères."
+   },
+   {
+    "h": "他又年轻又聪明。",
+    "p": "Tā yòu niánqīng yòu cōngmíng.",
+    "fr": "Il est jeune et intelligent."
+   },
+   {
+    "h": "我今天又忙又累。",
+    "p": "Wǒ jīntiān yòu máng yòu lèi.",
+    "fr": "Aujourd’hui, je suis occupée et fatiguée."
+   }
+  ],
+  "tip": "En Chine, on appelle 阿姨 une femme plus âgée et 叔叔 un homme plus âgé, même s’ils ne sont pas de la famille. C’est poli et gentil."
+ },
+ "items": [
+  {
+   "id": "h301_ayi",
+   "h": "阿姨",
+   "p": "a-yi",
+   "t": [
+    1,
+    2
+   ],
+   "fr": "Madame, tata (femme plus âgée)",
+   "st": 0
+  },
+  {
+   "id": "h301_shushu",
+   "h": "叔叔",
+   "p": "shu-shu",
+   "t": [
+    1,
+    0
+   ],
+   "fr": "Monsieur, tonton (homme plus âgé)",
+   "st": 0
+  },
+  {
+   "id": "h301_nainai",
+   "h": "奶奶",
+   "p": "nai-nai",
+   "t": [
+    3,
+    0
+   ],
+   "fr": "Grand-mère (côté du père)",
+   "st": 0
+  },
+  {
+   "id": "h301_yeye",
+   "h": "爷爷",
+   "p": "ye-ye",
+   "t": [
+    2,
+    0
+   ],
+   "fr": "Grand-père (côté du père)",
+   "st": 0
+  },
+  {
+   "id": "h301_linju",
+   "h": "邻居",
+   "p": "lin-ju",
+   "t": [
+    2,
+    1
+   ],
+   "fr": "Voisin, voisine",
+   "st": 0
+  },
+  {
+   "id": "h301_keren",
+   "h": "客人",
+   "p": "ke-ren",
+   "t": [
+    4,
+    2
+   ],
+   "fr": "Invité, client",
+   "st": 0
+  },
+  {
+   "id": "h301_bieren",
+   "h": "别人",
+   "p": "bie-ren",
+   "t": [
+    2,
+    2
+   ],
+   "fr": "Les autres (gens)",
+   "st": 0
+  },
+  {
+   "id": "h301_ziji",
+   "h": "自己",
+   "p": "zi-ji",
+   "t": [
+    4,
+    3
+   ],
+   "fr": "Soi-même",
+   "st": 0
+  },
+  {
+   "id": "h301_nianqing",
+   "h": "年轻",
+   "p": "nian-qing",
+   "t": [
+    2,
+    1
+   ],
+   "fr": "Jeune",
+   "st": 0
+  },
+  {
+   "id": "h301_lao",
+   "h": "老",
+   "p": "lao",
+   "t": [
+    3
+   ],
+   "fr": "Vieux, âgé",
+   "st": 0
+  },
+  {
+   "id": "h301_ai",
+   "h": "矮",
+   "p": "ai",
+   "t": [
+    3
+   ],
+   "fr": "Petit (de taille)",
+   "st": 0
+  },
+  {
+   "id": "h301_pang",
+   "h": "胖",
+   "p": "pang",
+   "t": [
+    4
+   ],
+   "fr": "Gros, enrobé",
+   "st": 0
+  },
+  {
+   "id": "h301_shou",
+   "h": "瘦",
+   "p": "shou",
+   "t": [
+    4
+   ],
+   "fr": "Mince, maigre",
+   "st": 0
+  },
+  {
+   "id": "h301_keai",
+   "h": "可爱",
+   "p": "ke-ai",
+   "t": [
+    3,
+    4
+   ],
+   "fr": "Mignon, adorable",
+   "st": 0
+  },
+  {
+   "id": "h301_congming",
+   "h": "聪明",
+   "p": "cong-ming",
+   "t": [
+    1,
+    2
+   ],
+   "fr": "Intelligent",
+   "st": 0
+  },
+  {
+   "id": "h301_you",
+   "h": "又",
+   "p": "you",
+   "t": [
+    4
+   ],
+   "fr": "À la fois (又…又…), de nouveau",
+   "st": 0
+  },
+  {
+   "id": "h301_s_gaoshou",
+   "h": "她又高又瘦",
+   "p": "ta you gao you shou",
+   "t": [
+    1,
+    4,
+    1,
+    4,
+    4
+   ],
+   "fr": "Elle est grande et mince",
+   "st": 0
+  },
+  {
+   "id": "h301_s_congming",
+   "h": "他又年轻又聪明",
+   "p": "ta you nian-qing you cong-ming",
+   "t": [
+    1,
+    4,
+    2,
+    1,
+    4,
+    1,
+    2
+   ],
+   "fr": "Il est jeune et intelligent",
+   "st": 0
+  },
+  {
+   "id": "h301_s_ayihao",
+   "h": "阿姨好",
+   "p": "a-yi hao",
+   "t": [
+    1,
+    2,
+    3
+   ],
+   "fr": "Bonjour, madame",
+   "st": 0,
+   "m": "Le matin, salue la dame de la cantine : 阿姨好！"
+  },
+  {
+   "id": "h301_s_shushuhao",
+   "h": "叔叔好",
+   "p": "shu-shu hao",
+   "t": [
+    1,
+    0,
+    3
+   ],
+   "fr": "Bonjour, monsieur",
+   "st": 0
+  },
+  {
+   "id": "h301_s_linju",
+   "h": "她是我的邻居",
+   "p": "ta shi wo de lin-ju",
+   "t": [
+    1,
+    4,
+    3,
+    0,
+    2,
+    1
+   ],
+   "fr": "C’est ma voisine",
+   "st": 0
+  },
+  {
+   "id": "h301_s_ziji",
+   "h": "我自己做",
+   "p": "wo zi-ji zuo",
+   "t": [
+    3,
+    4,
+    3,
+    4
+   ],
+   "fr": "Je le fais moi-même",
+   "st": 0
+  },
+  {
+   "id": "h301_s_bieren",
+   "h": "别人都走了",
+   "p": "bie-ren dou zou le",
+   "t": [
+    2,
+    2,
+    1,
+    3,
+    0
+   ],
+   "fr": "Les autres sont tous partis",
+   "st": 0
+  },
+  {
+   "id": "h301_s_keai",
+   "h": "你的孩子真可爱",
+   "p": "ni de hai-zi zhen ke-ai",
+   "t": [
+    3,
+    0,
+    2,
+    0,
+    1,
+    3,
+    4
+   ],
+   "fr": "Ton enfant est vraiment mignon",
+   "st": 0
+  },
+  {
+   "id": "h301_s_nainai",
+   "h": "我奶奶七十岁了",
+   "p": "wo nai-nai qi-shi sui le",
+   "t": [
+    3,
+    3,
+    0,
+    1,
+    2,
+    4,
+    0
+   ],
+   "fr": "Ma grand-mère a soixante-dix ans",
+   "st": 0,
+   "s": [
+    2,
+    3,
+    0,
+    1,
+    2,
+    4,
+    0
+   ]
+  },
+  {
+   "id": "h301_s_nianqing",
+   "h": "你很年轻",
+   "p": "ni hen nian-qing",
+   "t": [
+    3,
+    3,
+    2,
+    1
+   ],
+   "fr": "Tu es jeune",
+   "st": 0,
+   "s": [
+    2,
+    3,
+    2,
+    1
+   ]
+  },
+  {
+   "id": "h301_s_keren",
+   "h": "今天有客人",
+   "p": "jin-tian you ke-ren",
+   "t": [
+    1,
+    1,
+    3,
+    4,
+    2
+   ],
+   "fr": "Il y a des visiteurs aujourd’hui",
+   "st": 0,
+   "m": "Quand des clients chinois visitent l’usine, préviens tes collègues : 今天有客人。"
+  },
+  {
+   "id": "h301_s_pangle",
+   "h": "我胖了",
+   "p": "wo pang le",
+   "t": [
+    3,
+    4,
+    0
+   ],
+   "fr": "J’ai grossi",
+   "st": 0
+  },
+  {
+   "id": "h301_s_shoule",
+   "h": "你瘦了",
+   "p": "ni shou le",
+   "t": [
+    3,
+    4,
+    0
+   ],
+   "fr": "Tu as maigri",
+   "st": 0
+  }
+ ],
+ "pairs": [
+  [
+   {
+    "h": "胖",
+    "p": "pang",
+    "t": 4,
+    "fr": "gros"
+   },
+   {
+    "h": "旁",
+    "p": "pang",
+    "t": 2,
+    "fr": "à côté (旁边)"
+   }
+  ],
+  [
+   {
+    "h": "瘦",
+    "p": "shou",
+    "t": 4,
+    "fr": "mince"
+   },
+   {
+    "h": "手",
+    "p": "shou",
+    "t": 3,
+    "fr": "main"
+   }
+  ]
+ ],
+ "chars": [
+  {
+   "c": "姨",
+   "p": "yí",
+   "m": "tante",
+   "r": "女",
+   "rm": "femme"
+  },
+  {
+   "c": "叔",
+   "p": "shū",
+   "m": "oncle",
+   "r": "又",
+   "rm": "main droite"
+  },
+  {
+   "c": "奶",
+   "p": "nǎi",
+   "m": "grand-mère, lait",
+   "r": "女",
+   "rm": "femme"
+  },
+  {
+   "c": "爷",
+   "p": "yé",
+   "m": "grand-père",
+   "r": "父",
+   "rm": "père"
+  },
+  {
+   "c": "邻",
+   "p": "lín",
+   "m": "voisin",
+   "r": "阝",
+   "rm": "ville"
+  },
+  {
+   "c": "己",
+   "p": "jǐ",
+   "m": "soi-même",
+   "r": "己",
+   "rm": "soi"
+  },
+  {
+   "c": "轻",
+   "p": "qīng",
+   "m": "léger",
+   "r": "车",
+   "rm": "véhicule"
+  },
+  {
+   "c": "胖",
+   "p": "pàng",
+   "m": "gros",
+   "r": "月",
+   "rm": "chair"
+  }
+ ],
+ "convs": [
+  {
+   "id": "hsk3-voisine",
+   "st": 0,
+   "title": "La nouvelle voisine",
+   "who": "王阿姨",
+   "whoFr": "Voisine chinoise",
+   "intro": "Une dame chinoise vient d’emménager à côté de chez toi.",
+   "start": "a",
+   "nodes": {
+    "a": {
+     "h": "你好！我是你的新邻居，我姓王。",
+     "p": "Nǐ hǎo! Wǒ shì nǐ de xīn línjū, wǒ xìng Wáng.",
+     "fr": "Bonjour ! Je suis ta nouvelle voisine, je m’appelle Wang.",
+     "o": [
+      {
+       "h": "王阿姨好！我叫{name}。",
+       "p": "Wáng āyí hǎo! Wǒ jiào {name}.",
+       "fr": "Bonjour madame Wang ! Je m’appelle {name}.",
+       "ok": 1,
+       "n": "b"
+      },
+      {
+       "h": "王奶奶好！",
+       "p": "Wáng nǎinai hǎo!",
+       "fr": "Bonjour mamie Wang !",
+       "fix": "Elle n’est pas si âgée ! Pour une dame plus âgée que toi, dis 阿姨 : « 王阿姨好！ »."
+      }
+     ]
+    },
+    "b": {
+     "h": "这是我的孩子，他四岁了。",
+     "p": "Zhè shì wǒ de háizi, tā sì suì le.",
+     "fr": "C’est mon enfant, il a quatre ans.",
+     "o": [
+      {
+       "h": "他又可爱又聪明！",
+       "p": "Tā yòu kě’ài yòu cōngmíng!",
+       "fr": "Il est mignon et intelligent !",
+       "ok": 1,
+       "n": "c"
+      },
+      {
+       "h": "他又可爱。",
+       "p": "Tā yòu kě’ài.",
+       "fr": "(il manque la suite)",
+       "fix": "又 va par deux : « 他又可爱又聪明！ » (mignon et intelligent)."
+      }
+     ]
+    },
+    "c": {
+     "h": "你一个人住吗？",
+     "p": "Nǐ yí ge rén zhù ma?",
+     "fr": "Tu vis seule ?",
+     "o": [
+      {
+       "h": "对，我自己住。",
+       "p": "Duì, wǒ zìjǐ zhù.",
+       "fr": "Oui, je vis seule.",
+       "ok": 1,
+       "n": "end"
+      },
+      {
+       "h": "对，我别人住。",
+       "p": "Duì, wǒ biérén zhù.",
+       "fr": "(mauvais mot)",
+       "fix": "别人 = les autres. Pour « toute seule », dis 自己 : « 我自己住 »."
+      }
+     ]
+    },
+    "end": {
+     "h": "以后我们是邻居了，有事找我！",
+     "p": "Yǐhòu wǒmen shì línjū le, yǒu shì zhǎo wǒ!",
+     "fr": "Maintenant on est voisines : si tu as besoin, viens me voir !",
+     "end": 1
+    }
+   }
+  }
+ ],
+ "bonus": [
+  {
+   "h": "远亲不如近邻",
+   "p": "yuǎnqīn bùrú jìnlín",
+   "fr": "Un bon voisin vaut mieux qu’un parent lointain",
+   "note": "Mot à mot « parent lointain ne vaut pas voisin proche »."
+  }
+ ]
+}
