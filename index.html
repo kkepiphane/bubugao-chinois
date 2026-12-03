@@ -1700,7 +1700,12 @@ const CANDO={'base':'Comprendre les consignes de base à l’atelier','hsk1-01':
   'hsk3-03':'Essayer et échanger des vêtements','hsk3-04':'Donner des consignes pour ranger et nettoyer avec 把',
   'hsk3-05':'Guider quelqu’un en ville','hsk3-06':'Suivre une réunion et dire les étapes dans l’ordre',
   'hsk3-07':'Dire ce que tu ressens et rassurer quelqu’un','hsk3-08':'Prêter, rendre et compter la monnaie',
-  'hsk3-09':'Parler des saisons et de ce qui change','hsk3-10':'Proposer une sortie et dire « encore plus » avec 更'};
+  'hsk3-09':'Parler des saisons et de ce qui change','hsk3-10':'Proposer une sortie et dire « encore plus » avec 更',
+  'hsk3-11':'Dire « avant de… », « après… », « souvent » et « enfin »','hsk3-12':'Dire si tu as fini, compris ou fait une erreur',
+  'hsk3-13':'Dire ce que tu n’entends pas et faire réexpliquer','hsk3-14':'Parler de tes loisirs et faire deux choses à la fois',
+  'hsk3-15':'Voyager : valise, avion, passeport','hsk3-16':'Parler des exigences du travail et proposer une solution',
+  'hsk3-17':'Féliciter, offrir un cadeau et dire quand c’est arrivé','hsk3-18':'Raconter un incident avec 被',
+  'hsk3-19':'Choisir, comparer et dire « en plus de… »','hsk3-20':'Parler de ton avenir et demander une promotion'};
 const shortTitle=p=>(p.title||p.id).split(/ — | · (?=[^·]*$)/).pop();
 const canDo=p=>CANDO[p.id]||shortTitle(p);
 const proverbesGagnes=()=>Math.min(PROVERBES.length,donePacks().length);

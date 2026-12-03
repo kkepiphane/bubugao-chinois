@@ -1,0 +1,614 @@
+{
+ "branch": "hsk",
+ "level": 3,
+ "title": "HSK 3 · 16 — Exigences et solutions",
+ "desc": "Les exigences du chef, les besoins, résoudre un problème, être d’accord ou pas, et dire « si… alors… ». 13 mots HSK 3 et 14 phrases.",
+ "grammar": {
+  "title": "如果… 就… : « si… alors… »",
+  "explain": "如果 = si. On met 如果 au début de la condition, et souvent 就 dans la suite : 如果有问题，就告诉我 = s’il y a un problème, dis-le-moi. 就 se met après le sujet de la deuxième partie.",
+  "examples": [
+   {
+    "h": "如果有问题，就告诉我。",
+    "p": "Rúguǒ yǒu wèntí, jiù gàosu wǒ.",
+    "fr": "S’il y a un problème, dis-le-moi."
+   },
+   {
+    "h": "如果你忙，我来做。",
+    "p": "Rúguǒ nǐ máng, wǒ lái zuò.",
+    "fr": "Si tu es occupée, je m’en occupe."
+   },
+   {
+    "h": "如果下雨，我们就不去了。",
+    "p": "Rúguǒ xià yǔ, wǒmen jiù bú qù le.",
+    "fr": "S’il pleut, on n’y va pas."
+   },
+   {
+    "h": "如果机器坏了，你就叫我。",
+    "p": "Rúguǒ jīqì huài le, nǐ jiù jiào wǒ.",
+    "fr": "Si la machine tombe en panne, appelle-moi."
+   }
+  ],
+  "tip": "一定 = « c’est sûr, absolument » : 我一定来 = je viendrai sans faute. 一定要 = il faut absolument : 一定要注意安全."
+ },
+ "items": [
+  {
+   "id": "h316_yaoqiu",
+   "h": "要求",
+   "p": "yao-qiu",
+   "t": [
+    1,
+    2
+   ],
+   "fr": "Exiger ; exigence",
+   "st": 0
+  },
+  {
+   "id": "h316_xuyao",
+   "h": "需要",
+   "p": "xu-yao",
+   "t": [
+    1,
+    4
+   ],
+   "fr": "Avoir besoin de",
+   "st": 0
+  },
+  {
+   "id": "h316_jiejue",
+   "h": "解决",
+   "p": "jie-jue",
+   "t": [
+    3,
+    2
+   ],
+   "fr": "Résoudre",
+   "st": 0
+  },
+  {
+   "id": "h316_zhongyao",
+   "h": "重要",
+   "p": "zhong-yao",
+   "t": [
+    4,
+    4
+   ],
+   "fr": "Important",
+   "st": 0
+  },
+  {
+   "id": "h316_zhuyao",
+   "h": "主要",
+   "p": "zhu-yao",
+   "t": [
+    3,
+    4
+   ],
+   "fr": "Principal ; surtout",
+   "st": 0
+  },
+  {
+   "id": "h316_yiding",
+   "h": "一定",
+   "p": "yi-ding",
+   "t": [
+    2,
+    4
+   ],
+   "fr": "Sûrement, absolument",
+   "st": 0
+  },
+  {
+   "id": "h316_zhuyi",
+   "h": "注意",
+   "p": "zhu-yi",
+   "t": [
+    4,
+    4
+   ],
+   "fr": "Faire attention",
+   "st": 0
+  },
+  {
+   "id": "h316_tongyi",
+   "h": "同意",
+   "p": "tong-yi",
+   "t": [
+    2,
+    4
+   ],
+   "fr": "Être d’accord",
+   "st": 0
+  },
+  {
+   "id": "h316_yingxiang",
+   "h": "影响",
+   "p": "ying-xiang",
+   "t": [
+    3,
+    3
+   ],
+   "fr": "Influencer, gêner ; influence",
+   "st": 0,
+   "s": [
+    2,
+    3
+   ]
+  },
+  {
+   "id": "h316_zuoyong",
+   "h": "作用",
+   "p": "zuo-yong",
+   "t": [
+    4,
+    4
+   ],
+   "fr": "Effet, rôle, utilité",
+   "st": 0
+  },
+  {
+   "id": "h316_huanjing",
+   "h": "环境",
+   "p": "huan-jing",
+   "t": [
+    2,
+    4
+   ],
+   "fr": "Environnement, cadre",
+   "st": 0
+  },
+  {
+   "id": "h316_ruguo",
+   "h": "如果",
+   "p": "ru-guo",
+   "t": [
+    2,
+    3
+   ],
+   "fr": "Si",
+   "st": 0
+  },
+  {
+   "id": "h316_genju",
+   "h": "根据",
+   "p": "gen-ju",
+   "t": [
+    1,
+    4
+   ],
+   "fr": "D’après, selon",
+   "st": 0
+  },
+  {
+   "id": "h316_s_ruguo",
+   "h": "如果有问题，就告诉我",
+   "p": "ru-guo you wen-ti jiu gao-su wo",
+   "t": [
+    2,
+    3,
+    3,
+    4,
+    2,
+    4,
+    4,
+    0,
+    3
+   ],
+   "fr": "S’il y a un problème, dis-le-moi",
+   "st": 0,
+   "s": [
+    2,
+    2,
+    3,
+    4,
+    2,
+    4,
+    4,
+    0,
+    3
+   ],
+   "m": "Quand tu montres le travail à une nouvelle collègue, termine par : 如果有问题，就告诉我。"
+  },
+  {
+   "id": "h316_s_ruguomang",
+   "h": "如果你忙，我来做",
+   "p": "ru-guo ni mang wo lai zuo",
+   "t": [
+    2,
+    3,
+    3,
+    2,
+    3,
+    2,
+    4
+   ],
+   "fr": "Si tu es occupée, je m’en occupe",
+   "st": 0,
+   "s": [
+    2,
+    2,
+    3,
+    2,
+    3,
+    2,
+    4
+   ]
+  },
+  {
+   "id": "h316_s_yaoqiu",
+   "h": "经理的要求很高",
+   "p": "jing-li de yao-qiu hen gao",
+   "t": [
+    1,
+    3,
+    0,
+    1,
+    2,
+    3,
+    1
+   ],
+   "fr": "Le directeur est très exigeant",
+   "st": 0
+  },
+  {
+   "id": "h316_s_xuyao",
+   "h": "你需要帮忙吗",
+   "p": "ni xu-yao bang-mang ma",
+   "t": [
+    3,
+    1,
+    4,
+    1,
+    2,
+    0
+   ],
+   "fr": "Tu as besoin d’aide ?",
+   "st": 0
+  },
+  {
+   "id": "h316_s_jiejue",
+   "h": "问题解决了",
+   "p": "wen-ti jie-jue le",
+   "t": [
+    4,
+    2,
+    3,
+    2,
+    0
+   ],
+   "fr": "Le problème est réglé",
+   "st": 0
+  },
+  {
+   "id": "h316_s_zhongyao",
+   "h": "安全最重要",
+   "p": "an-quan zui zhong-yao",
+   "t": [
+    1,
+    2,
+    4,
+    4,
+    4
+   ],
+   "fr": "La sécurité avant tout",
+   "st": 0
+  },
+  {
+   "id": "h316_s_yiding",
+   "h": "我一定准时到",
+   "p": "wo yi-ding zhun-shi dao",
+   "t": [
+    3,
+    2,
+    4,
+    3,
+    2,
+    4
+   ],
+   "fr": "Je serai à l’heure, c’est sûr",
+   "st": 0
+  },
+  {
+   "id": "h316_s_tongyi",
+   "h": "我同意",
+   "p": "wo tong-yi",
+   "t": [
+    3,
+    2,
+    4
+   ],
+   "fr": "Je suis d’accord",
+   "st": 0
+  },
+  {
+   "id": "h316_s_butongyi",
+   "h": "我不同意",
+   "p": "wo bu tong-yi",
+   "t": [
+    3,
+    4,
+    2,
+    4
+   ],
+   "fr": "Je ne suis pas d’accord",
+   "st": 0
+  },
+  {
+   "id": "h316_s_yingxiang",
+   "h": "天气热会影响工作",
+   "p": "tian-qi re hui ying-xiang gong-zuo",
+   "t": [
+    1,
+    4,
+    4,
+    4,
+    3,
+    3,
+    1,
+    4
+   ],
+   "fr": "La chaleur gêne le travail",
+   "st": 0,
+   "s": [
+    1,
+    4,
+    4,
+    4,
+    2,
+    3,
+    1,
+    4
+   ]
+  },
+  {
+   "id": "h316_s_huanjing",
+   "h": "这里的工作环境很好",
+   "p": "zhe-li de gong-zuo huan-jing hen hao",
+   "t": [
+    4,
+    3,
+    0,
+    1,
+    4,
+    2,
+    4,
+    3,
+    3
+   ],
+   "fr": "Ici, les conditions de travail sont bonnes",
+   "st": 0,
+   "s": [
+    4,
+    3,
+    0,
+    1,
+    4,
+    2,
+    4,
+    2,
+    3
+   ]
+  },
+  {
+   "id": "h316_s_genju",
+   "h": "根据要求做",
+   "p": "gen-ju yao-qiu zuo",
+   "t": [
+    1,
+    4,
+    1,
+    2,
+    4
+   ],
+   "fr": "Fais selon les consignes",
+   "st": 0
+  },
+  {
+   "id": "h316_s_zhuyao",
+   "h": "我主要做检查",
+   "p": "wo zhu-yao zuo jian-cha",
+   "t": [
+    3,
+    3,
+    4,
+    4,
+    3,
+    2
+   ],
+   "fr": "Je fais surtout du contrôle",
+   "st": 0,
+   "s": [
+    2,
+    3,
+    4,
+    4,
+    3,
+    2
+   ]
+  },
+  {
+   "id": "h316_s_zuoyong",
+   "h": "这个机器有什么作用",
+   "p": "zhe-ge ji-qi you shen-me zuo-yong",
+   "t": [
+    4,
+    0,
+    1,
+    1,
+    3,
+    2,
+    0,
+    4,
+    4
+   ],
+   "fr": "À quoi sert cette machine ?",
+   "st": 0
+  }
+ ],
+ "pairs": [
+  [
+   {
+    "h": "注",
+    "p": "zhu",
+    "t": 4,
+    "fr": "faire attention"
+   },
+   {
+    "h": "猪",
+    "p": "zhu",
+    "t": 1,
+    "fr": "cochon"
+   }
+  ],
+  [
+   {
+    "h": "境",
+    "p": "jing",
+    "t": 4,
+    "fr": "environnement"
+   },
+   {
+    "h": "京",
+    "p": "jing",
+    "t": 1,
+    "fr": "capitale (北京)"
+   }
+  ]
+ ],
+ "chars": [
+  {
+   "c": "需",
+   "p": "xū",
+   "m": "avoir besoin",
+   "r": "雨",
+   "rm": "pluie"
+  },
+  {
+   "c": "决",
+   "p": "jué",
+   "m": "décider",
+   "r": "冫",
+   "rm": "glace"
+  },
+  {
+   "c": "注",
+   "p": "zhù",
+   "m": "faire attention",
+   "r": "氵",
+   "rm": "eau"
+  },
+  {
+   "c": "意",
+   "p": "yì",
+   "m": "idée, sens",
+   "r": "心",
+   "rm": "cœur"
+  },
+  {
+   "c": "影",
+   "p": "yǐng",
+   "m": "ombre, image",
+   "r": "彡",
+   "rm": "traits"
+  },
+  {
+   "c": "响",
+   "p": "xiǎng",
+   "m": "bruit, résonner",
+   "r": "口",
+   "rm": "bouche"
+  },
+  {
+   "c": "环",
+   "p": "huán",
+   "m": "anneau, autour",
+   "r": "王",
+   "rm": "jade"
+  },
+  {
+   "c": "境",
+   "p": "jìng",
+   "m": "frontière, milieu",
+   "r": "土",
+   "rm": "terre"
+  }
+ ],
+ "convs": [
+  {
+   "id": "hsk3-commande-urgente",
+   "st": 0,
+   "title": "Une commande urgente",
+   "who": "陈经理",
+   "whoFr": "Directeur",
+   "intro": "Un gros client veut 2 000 paires pour vendredi. Le directeur réunit les chefs d’équipe.",
+   "start": "a",
+   "nodes": {
+    "a": {
+     "h": "客人要求星期五以前做完两千双。",
+     "p": "Kèrén yāoqiú xīngqīwǔ yǐqián zuò wán liǎng qiān shuāng.",
+     "fr": "Le client exige 2 000 paires finies avant vendredi.",
+     "o": [
+      {
+       "h": "我们需要加班吗？",
+       "p": "Wǒmen xūyào jiā bān ma?",
+       "fr": "On a besoin de faire des heures sup ?",
+       "ok": 1,
+       "n": "b"
+      },
+      {
+       "h": "我们要求加班吗？",
+       "p": "Wǒmen yāoqiú jiā bān ma?",
+       "fr": "(mauvais mot)",
+       "fix": "要求 = exiger ; ici c’est 需要 (avoir besoin) : « 我们需要加班吗？ »"
+      }
+     ]
+    },
+    "b": {
+     "h": "对，如果来不及，就要加班。你同意吗？",
+     "p": "Duì, rúguǒ láibují, jiù yào jiā bān. Nǐ tóngyì ma?",
+     "fr": "Oui, si on n’a pas le temps, il faudra des heures sup. Tu es d’accord ?",
+     "o": [
+      {
+       "h": "我同意。但是一定要注意安全。",
+       "p": "Wǒ tóngyì. Dànshì yídìng yào zhùyì ānquán.",
+       "fr": "D’accord. Mais il faut absolument faire attention à la sécurité.",
+       "ok": 1,
+       "n": "c"
+      },
+      {
+       "h": "我同意。但是一定注意要安全。",
+       "p": "Wǒ tóngyì. Dànshì yídìng zhùyì yào ānquán.",
+       "fr": "(mauvais ordre)",
+       "fix": "要 se met devant 注意 : « 一定要注意安全 »."
+      }
+     ]
+    },
+    "c": {
+     "h": "很好。这个问题主要是机器不够。",
+     "p": "Hěn hǎo. Zhège wèntí zhǔyào shì jīqì bú gòu.",
+     "fr": "Très bien. Le problème principal, c’est qu’il n’y a pas assez de machines.",
+     "o": [
+      {
+       "h": "我来想办法解决。",
+       "p": "Wǒ lái xiǎng bànfǎ jiějué.",
+       "fr": "Je vais chercher une solution.",
+       "ok": 1,
+       "n": "end"
+      },
+      {
+       "h": "我来解决办法。",
+       "p": "Wǒ lái jiějué bànfǎ.",
+       "fr": "(mauvaise association)",
+       "fix": "On dit 想办法 (chercher un moyen) et 解决问题 (résoudre un problème) : « 我来想办法解决 »."
+      }
+     ]
+    },
+    "end": {
+     "h": "太好了，谢谢你！这个客人很重要。",
+     "p": "Tài hǎo le, xièxie nǐ! Zhège kèrén hěn zhòngyào.",
+     "fr": "Super, merci ! Ce client est très important.",
+     "end": 1
+    }
+   }
+  }
+ ]
+}

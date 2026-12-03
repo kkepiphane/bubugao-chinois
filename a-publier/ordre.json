@@ -185,6 +185,56 @@
    "id": "hsk3-10",
    "file": "hsk3-10-nature.json",
    "title": "HSK 3 · 10 — Nature, animaux et sortie"
+  },
+  {
+   "id": "hsk3-11",
+   "file": "hsk3-11-temps.json",
+   "title": "HSK 3 · 11 — Avant, après, toujours, enfin"
+  },
+  {
+   "id": "hsk3-12",
+   "file": "hsk3-12-ecole.json",
+   "title": "HSK 3 · 12 — Cours du soir et devoirs"
+  },
+  {
+   "id": "hsk3-13",
+   "file": "hsk3-13-comprendre.json",
+   "title": "HSK 3 · 13 — Comprendre et se faire comprendre"
+  },
+  {
+   "id": "hsk3-14",
+   "file": "hsk3-14-loisirs.json",
+   "title": "HSK 3 · 14 — Loisirs, jeux et écrans"
+  },
+  {
+   "id": "hsk3-15",
+   "file": "hsk3-15-voyage.json",
+   "title": "HSK 3 · 15 — En voyage"
+  },
+  {
+   "id": "hsk3-16",
+   "file": "hsk3-16-exigences.json",
+   "title": "HSK 3 · 16 — Exigences et solutions"
+  },
+  {
+   "id": "hsk3-17",
+   "file": "hsk3-17-relations.json",
+   "title": "HSK 3 · 17 — Mariage, cadeaux et vœux"
+  },
+  {
+   "id": "hsk3-18",
+   "file": "hsk3-18-incidents.json",
+   "title": "HSK 3 · 18 — Petits incidents"
+  },
+  {
+   "id": "hsk3-19",
+   "file": "hsk3-19-choisir.json",
+   "title": "HSK 3 · 19 — Choisir et comparer"
+  },
+  {
+   "id": "hsk3-20",
+   "file": "hsk3-20-avenir.json",
+   "title": "HSK 3 · 20 — Ton avenir, ta promotion"
   }
  ]
 }

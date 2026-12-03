@@ -1,0 +1,590 @@
+{
+ "branch": "hsk",
+ "level": 3,
+ "title": "HSK 3 · 15 — En voyage",
+ "desc": "Valise, avion qui décolle, pays du monde, endroits, et dire que quelque chose va bientôt arriver. 12 mots HSK 3 et 15 phrases.",
+ "grammar": {
+  "title": "快要… 了 : « bientôt »",
+  "explain": "Pour dire que quelque chose va arriver très bientôt : 快要 + verbe + 了, ou simplement 要 + verbe + 了 : 飞机快要起飞了 = l’avion va bientôt décoller. N’oublie pas le 了 à la fin.",
+  "examples": [
+   {
+    "h": "飞机快要起飞了。",
+    "p": "Fēijī kuàiyào qǐfēi le.",
+    "fr": "L’avion va bientôt décoller."
+   },
+   {
+    "h": "车要开了，快上车！",
+    "p": "Chē yào kāi le, kuài shàng chē!",
+    "fr": "Le car va partir, monte vite !"
+   },
+   {
+    "h": "快要下班了。",
+    "p": "Kuàiyào xià bān le.",
+    "fr": "C’est bientôt la fin du travail."
+   },
+   {
+    "h": "我快要结婚了。",
+    "p": "Wǒ kuàiyào jiéhūn le.",
+    "fr": "Je vais bientôt me marier."
+   }
+  ],
+  "tip": "辆 sert à compter les véhicules : 一辆车, 两辆摩托车. Et 带 = emporter une chose ou emmener quelqu’un : 带伞, 带我去."
+ },
+ "items": [
+  {
+   "id": "h315_xinglixiang",
+   "h": "行李箱",
+   "p": "xing-li-xiang",
+   "t": [
+    2,
+    0,
+    1
+   ],
+   "fr": "Valise",
+   "st": 0
+  },
+  {
+   "id": "h315_qifei",
+   "h": "起飞",
+   "p": "qi-fei",
+   "t": [
+    3,
+    1
+   ],
+   "fr": "Décoller",
+   "st": 0
+  },
+  {
+   "id": "h315_guojia",
+   "h": "国家",
+   "p": "guo-jia",
+   "t": [
+    2,
+    1
+   ],
+   "fr": "Pays",
+   "st": 0
+  },
+  {
+   "id": "h315_shijie",
+   "h": "世界",
+   "p": "shi-jie",
+   "t": [
+    4,
+    4
+   ],
+   "fr": "Monde",
+   "st": 0
+  },
+  {
+   "id": "h315_huanghe",
+   "h": "黄河",
+   "p": "Huang-he",
+   "t": [
+    2,
+    2
+   ],
+   "fr": "Le fleuve Jaune",
+   "st": 0
+  },
+  {
+   "id": "h315_difang",
+   "h": "地方",
+   "p": "di-fang",
+   "t": [
+    4,
+    0
+   ],
+   "fr": "Endroit",
+   "st": 0
+  },
+  {
+   "id": "h315_dai",
+   "h": "带",
+   "p": "dai",
+   "t": [
+    4
+   ],
+   "fr": "Emporter, emmener",
+   "st": 0
+  },
+  {
+   "id": "h315_yudao",
+   "h": "遇到",
+   "p": "yu-dao",
+   "t": [
+    4,
+    4
+   ],
+   "fr": "Rencontrer par hasard, tomber sur",
+   "st": 0
+  },
+  {
+   "id": "h315_fangbian",
+   "h": "方便",
+   "p": "fang-bian",
+   "t": [
+    1,
+    4
+   ],
+   "fr": "Pratique, commode",
+   "st": 0
+  },
+  {
+   "id": "h315_likai",
+   "h": "离开",
+   "p": "li-kai",
+   "t": [
+    2,
+    1
+   ],
+   "fr": "Quitter, partir de",
+   "st": 0
+  },
+  {
+   "id": "h315_liang",
+   "h": "辆",
+   "p": "liang",
+   "t": [
+    4
+   ],
+   "fr": "(pour compter les véhicules)",
+   "st": 0
+  },
+  {
+   "id": "h315_jingguo",
+   "h": "经过",
+   "p": "jing-guo",
+   "t": [
+    1,
+    4
+   ],
+   "fr": "Passer par",
+   "st": 0
+  },
+  {
+   "id": "h315_s_qifei",
+   "h": "飞机快要起飞了",
+   "p": "fei-ji kuai-yao qi-fei le",
+   "t": [
+    1,
+    1,
+    4,
+    4,
+    3,
+    1,
+    0
+   ],
+   "fr": "L’avion va bientôt décoller",
+   "st": 0
+  },
+  {
+   "id": "h315_s_yaokai",
+   "h": "车要开了",
+   "p": "che yao kai le",
+   "t": [
+    1,
+    4,
+    1,
+    0
+   ],
+   "fr": "Le car va partir",
+   "st": 0
+  },
+  {
+   "id": "h315_s_xinglixiang",
+   "h": "我的行李箱呢",
+   "p": "wo de xing-li-xiang ne",
+   "t": [
+    3,
+    0,
+    2,
+    0,
+    1,
+    0
+   ],
+   "fr": "Où est ma valise ?",
+   "st": 0
+  },
+  {
+   "id": "h315_s_huzhao",
+   "h": "别忘了带护照",
+   "p": "bie wang le dai hu-zhao",
+   "t": [
+    2,
+    4,
+    0,
+    4,
+    4,
+    4
+   ],
+   "fr": "N’oublie pas ton passeport",
+   "st": 0
+  },
+  {
+   "id": "h315_s_guojia",
+   "h": "你去过几个国家",
+   "p": "ni qu guo ji ge guo-jia",
+   "t": [
+    3,
+    4,
+    0,
+    3,
+    0,
+    2,
+    1
+   ],
+   "fr": "Tu es allé dans combien de pays ?",
+   "st": 0
+  },
+  {
+   "id": "h315_s_shijie",
+   "h": "我想去看看世界",
+   "p": "wo xiang qu kan-kan shi-jie",
+   "t": [
+    3,
+    3,
+    4,
+    4,
+    0,
+    4,
+    4
+   ],
+   "fr": "J’aimerais aller voir le monde",
+   "st": 0,
+   "s": [
+    2,
+    3,
+    4,
+    4,
+    0,
+    4,
+    4
+   ]
+  },
+  {
+   "id": "h315_s_huanghe",
+   "h": "黄河在中国北方",
+   "p": "Huang-he zai Zhong-guo bei-fang",
+   "t": [
+    2,
+    2,
+    4,
+    1,
+    2,
+    3,
+    1
+   ],
+   "fr": "Le fleuve Jaune est dans le nord de la Chine",
+   "st": 0
+  },
+  {
+   "id": "h315_s_difang",
+   "h": "这个地方很漂亮",
+   "p": "zhe-ge di-fang hen piao-liang",
+   "t": [
+    4,
+    0,
+    4,
+    0,
+    3,
+    4,
+    0
+   ],
+   "fr": "Cet endroit est très beau",
+   "st": 0
+  },
+  {
+   "id": "h315_s_yudao",
+   "h": "我在机场遇到了老同学",
+   "p": "wo zai ji-chang yu-dao le lao tong-xue",
+   "t": [
+    3,
+    4,
+    1,
+    3,
+    4,
+    4,
+    0,
+    3,
+    2,
+    2
+   ],
+   "fr": "À l’aéroport, je suis tombée sur une ancienne camarade",
+   "st": 0
+  },
+  {
+   "id": "h315_s_fangbian",
+   "h": "坐地铁很方便",
+   "p": "zuo di-tie hen fang-bian",
+   "t": [
+    4,
+    4,
+    3,
+    3,
+    1,
+    4
+   ],
+   "fr": "Le métro, c’est très pratique",
+   "st": 0,
+   "s": [
+    4,
+    4,
+    2,
+    3,
+    1,
+    4
+   ]
+  },
+  {
+   "id": "h315_s_likai",
+   "h": "我明天离开洛美",
+   "p": "wo ming-tian li-kai Luo-mei",
+   "t": [
+    3,
+    2,
+    1,
+    2,
+    1,
+    4,
+    3
+   ],
+   "fr": "Je quitte Lomé demain",
+   "st": 0
+  },
+  {
+   "id": "h315_s_liang",
+   "h": "门口有一辆车",
+   "p": "men-kou you yi liang che",
+   "t": [
+    2,
+    3,
+    3,
+    2,
+    4,
+    1
+   ],
+   "fr": "Il y a une voiture devant la porte",
+   "st": 0,
+   "s": [
+    2,
+    2,
+    3,
+    2,
+    4,
+    1
+   ]
+  },
+  {
+   "id": "h315_s_jingguo",
+   "h": "我们经过北京",
+   "p": "wo-men jing-guo Bei-jing",
+   "t": [
+    3,
+    0,
+    1,
+    4,
+    3,
+    1
+   ],
+   "fr": "Nous passons par Pékin",
+   "st": 0
+  },
+  {
+   "id": "h315_s_daiwo",
+   "h": "你能带我去吗",
+   "p": "ni neng dai wo qu ma",
+   "t": [
+    3,
+    2,
+    4,
+    3,
+    4,
+    0
+   ],
+   "fr": "Tu peux m’y emmener ?",
+   "st": 0,
+   "m": "Quand un collègue va au marché en voiture, demande-lui : 你能带我去吗？"
+  },
+  {
+   "id": "h315_s_yilu",
+   "h": "一路平安",
+   "p": "yi lu ping-an",
+   "t": [
+    2,
+    4,
+    2,
+    1
+   ],
+   "fr": "Bon voyage ! (fais bonne route)",
+   "st": 0
+  }
+ ],
+ "pairs": [
+  [
+   {
+    "h": "辆",
+    "p": "liang",
+    "t": 4,
+    "fr": "véhicule (compter)"
+   },
+   {
+    "h": "两",
+    "p": "liang",
+    "t": 3,
+    "fr": "deux"
+   }
+  ],
+  [
+   {
+    "h": "离",
+    "p": "li",
+    "t": 2,
+    "fr": "quitter"
+   },
+   {
+    "h": "里",
+    "p": "li",
+    "t": 3,
+    "fr": "dedans"
+   }
+  ]
+ ],
+ "chars": [
+  {
+   "c": "李",
+   "p": "lǐ",
+   "m": "prune ; bagages (行李)",
+   "r": "木",
+   "rm": "bois"
+  },
+  {
+   "c": "世",
+   "p": "shì",
+   "m": "génération, monde",
+   "r": "一",
+   "rm": "un"
+  },
+  {
+   "c": "界",
+   "p": "jiè",
+   "m": "limite, monde",
+   "r": "田",
+   "rm": "champ"
+  },
+  {
+   "c": "带",
+   "p": "dài",
+   "m": "emporter",
+   "r": "巾",
+   "rm": "tissu"
+  },
+  {
+   "c": "遇",
+   "p": "yù",
+   "m": "rencontrer",
+   "r": "辶",
+   "rm": "marche"
+  },
+  {
+   "c": "便",
+   "p": "biàn",
+   "m": "pratique",
+   "r": "亻",
+   "rm": "personne"
+  },
+  {
+   "c": "离",
+   "p": "lí",
+   "m": "quitter",
+   "r": "亠",
+   "rm": "couvercle"
+  },
+  {
+   "c": "辆",
+   "p": "liàng",
+   "m": "véhicule (compter)",
+   "r": "车",
+   "rm": "véhicule"
+  }
+ ],
+ "convs": [
+  {
+   "id": "hsk3-aeroport",
+   "st": 0,
+   "title": "À l’aéroport",
+   "who": "工作人员",
+   "whoFr": "Employée de l’aéroport",
+   "intro": "L’usine t’envoie en formation en Chine ! Tu arrives au comptoir de l’aéroport de Lomé.",
+   "start": "a",
+   "nodes": {
+    "a": {
+     "h": "你好，请给我你的护照。",
+     "p": "Nǐ hǎo, qǐng gěi wǒ nǐ de hùzhào.",
+     "fr": "Bonjour, ton passeport s’il te plaît.",
+     "o": [
+      {
+       "h": "好的，这是我的护照。",
+       "p": "Hǎo de, zhè shì wǒ de hùzhào.",
+       "fr": "Voilà mon passeport.",
+       "ok": 1,
+       "n": "b"
+      },
+      {
+       "h": "好的，这是我的行李箱。",
+       "p": "Hǎo de, zhè shì wǒ de xínglixiāng.",
+       "fr": "Voilà ma valise.",
+       "fix": "On te demande le passeport (护照), pas la valise : « 这是我的护照 »."
+      }
+     ]
+    },
+    "b": {
+     "h": "你带了几个行李箱？",
+     "p": "Nǐ dài le jǐ ge xínglixiāng?",
+     "fr": "Tu as combien de valises ?",
+     "o": [
+      {
+       "h": "我只带了一个。",
+       "p": "Wǒ zhǐ dài le yí ge.",
+       "fr": "Une seule.",
+       "ok": 1,
+       "n": "c"
+      },
+      {
+       "h": "我带了一辆。",
+       "p": "Wǒ dài le yí liàng.",
+       "fr": "(mauvais mot pour compter)",
+       "fix": "辆, c’est pour les véhicules ! Pour une valise : « 我只带了一个 »."
+      }
+     ]
+    },
+    "c": {
+     "h": "好。快点儿，飞机快要起飞了！",
+     "p": "Hǎo. Kuài diǎnr, fēijī kuàiyào qǐfēi le!",
+     "fr": "Bien. Dépêche-toi, l’avion va bientôt décoller !",
+     "o": [
+      {
+       "h": "谢谢！我马上去。",
+       "p": "Xièxie! Wǒ mǎshàng qù.",
+       "fr": "Merci ! J’y vais tout de suite.",
+       "ok": 1,
+       "n": "end"
+      },
+      {
+       "h": "谢谢！飞机快要起飞。",
+       "p": "Xièxie! Fēijī kuàiyào qǐfēi.",
+       "fr": "(tu répètes, sans 了)",
+       "fix": "Réponds plutôt « 谢谢！我马上去 ». Et avec 快要, il faut 了 à la fin."
+      }
+     ]
+    },
+    "end": {
+     "h": "一路平安！",
+     "p": "Yí lù píng’ān!",
+     "fr": "Bon voyage !",
+     "end": 1
+    }
+   }
+  }
+ ]
+}

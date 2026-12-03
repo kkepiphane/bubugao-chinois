@@ -1,0 +1,626 @@
+{
+ "branch": "hsk",
+ "level": 3,
+ "title": "HSK 3 · 17 — Mariage, cadeaux et vœux",
+ "desc": "Se marier, se retrouver, offrir un cadeau, faire des vœux, rendre service, et préciser quand, où, comment avec 是…的. 13 mots HSK 3 et 16 phrases.",
+ "grammar": {
+  "title": "是… 的 : préciser quand, où, comment",
+  "explain": "Pour parler d’une chose déjà faite et préciser quand, où ou comment, on met 是 devant la précision et 的 à la fin : 我们是去年结婚的 = c’est l’an dernier que nous nous sommes mariés. 你是怎么来的？= Tu es venue comment ?",
+  "examples": [
+   {
+    "h": "我们是去年结婚的。",
+    "p": "Wǒmen shì qùnián jiéhūn de.",
+    "fr": "Nous nous sommes mariés l’an dernier."
+   },
+   {
+    "h": "你是怎么来的？",
+    "p": "Nǐ shì zěnme lái de?",
+    "fr": "Tu es venue comment ?"
+   },
+   {
+    "h": "我是骑摩托车来的。",
+    "p": "Wǒ shì qí mótuōchē lái de.",
+    "fr": "Je suis venue à moto."
+   },
+   {
+    "h": "我是在洛美长大的。",
+    "p": "Wǒ shì zài Luòměi zhǎngdà de.",
+    "fr": "J’ai grandi à Lomé."
+   }
+  ],
+  "tip": "长 a deux lectures : cháng = long (长头发), zhǎng = grandir (长大). Et 位 sert à compter les personnes poliment : 这位, 三位客人."
+ },
+ "items": [
+  {
+   "id": "h317_jiehun",
+   "h": "结婚",
+   "p": "jie-hun",
+   "t": [
+    2,
+    1
+   ],
+   "fr": "Se marier",
+   "st": 0
+  },
+  {
+   "id": "h317_jianmian",
+   "h": "见面",
+   "p": "jian-mian",
+   "t": [
+    4,
+    4
+   ],
+   "fr": "Se voir, se retrouver",
+   "st": 0
+  },
+  {
+   "id": "h317_liwu",
+   "h": "礼物",
+   "p": "li-wu",
+   "t": [
+    3,
+    4
+   ],
+   "fr": "Cadeau",
+   "st": 0
+  },
+  {
+   "id": "h317_zhaogu",
+   "h": "照顾",
+   "p": "zhao-gu",
+   "t": [
+    4,
+    4
+   ],
+   "fr": "S’occuper de, prendre soin de",
+   "st": 0
+  },
+  {
+   "id": "h317_zhu",
+   "h": "祝",
+   "p": "zhu",
+   "t": [
+    4
+   ],
+   "fr": "Souhaiter",
+   "st": 0
+  },
+  {
+   "id": "h317_yuanyi",
+   "h": "愿意",
+   "p": "yuan-yi",
+   "t": [
+    4,
+    4
+   ],
+   "fr": "Vouloir bien, accepter",
+   "st": 0
+  },
+  {
+   "id": "h317_guanxi",
+   "h": "关系",
+   "p": "guan-xi",
+   "t": [
+    1,
+    4
+   ],
+   "fr": "Relation",
+   "st": 0
+  },
+  {
+   "id": "h317_xin",
+   "h": "信",
+   "p": "xin",
+   "t": [
+    4
+   ],
+   "fr": "Lettre",
+   "st": 0
+  },
+  {
+   "id": "h317_liaotian",
+   "h": "聊天",
+   "p": "liao-tian",
+   "t": [
+    2,
+    1
+   ],
+   "fr": "Bavarder, discuter",
+   "st": 0
+  },
+  {
+   "id": "h317_bangmang",
+   "h": "帮忙",
+   "p": "bang-mang",
+   "t": [
+    1,
+    2
+   ],
+   "fr": "Aider, rendre service",
+   "st": 0
+  },
+  {
+   "id": "h317_zhangda",
+   "h": "长大",
+   "p": "zhang-da",
+   "t": [
+    3,
+    4
+   ],
+   "fr": "Grandir",
+   "st": 0
+  },
+  {
+   "id": "h317_wei",
+   "h": "位",
+   "p": "wei",
+   "t": [
+    4
+   ],
+   "fr": "(pour compter les personnes, poli)",
+   "st": 0
+  },
+  {
+   "id": "h317_dangao",
+   "h": "蛋糕",
+   "p": "dan-gao",
+   "t": [
+    4,
+    1
+   ],
+   "fr": "Gâteau",
+   "st": 0
+  },
+  {
+   "id": "h317_s_jiehun",
+   "h": "我们是去年结婚的",
+   "p": "wo-men shi qu-nian jie-hun de",
+   "t": [
+    3,
+    0,
+    4,
+    4,
+    2,
+    2,
+    1,
+    0
+   ],
+   "fr": "Nous nous sommes mariés l’an dernier",
+   "st": 0
+  },
+  {
+   "id": "h317_s_zenmelai",
+   "h": "你是怎么来的",
+   "p": "ni shi zen-me lai de",
+   "t": [
+    3,
+    4,
+    3,
+    0,
+    2,
+    0
+   ],
+   "fr": "Tu es venue comment ?",
+   "st": 0
+  },
+  {
+   "id": "h317_s_motuolai",
+   "h": "我是骑摩托车来的",
+   "p": "wo shi qi mo-tuo-che lai de",
+   "t": [
+    3,
+    4,
+    2,
+    2,
+    1,
+    1,
+    2,
+    0
+   ],
+   "fr": "Je suis venue à moto",
+   "st": 0
+  },
+  {
+   "id": "h317_s_jianmian",
+   "h": "我们在哪儿见面",
+   "p": "wo-men zai na-r jian-mian",
+   "t": [
+    3,
+    0,
+    4,
+    3,
+    0,
+    4,
+    4
+   ],
+   "fr": "On se retrouve où ?",
+   "st": 0
+  },
+  {
+   "id": "h317_s_liwu",
+   "h": "这是给你的礼物",
+   "p": "zhe shi gei ni de li-wu",
+   "t": [
+    4,
+    4,
+    3,
+    3,
+    0,
+    3,
+    4
+   ],
+   "fr": "C’est un cadeau pour toi",
+   "st": 0,
+   "s": [
+    4,
+    4,
+    2,
+    3,
+    0,
+    3,
+    4
+   ]
+  },
+  {
+   "id": "h317_s_zhaogu",
+   "h": "我照顾我妈妈",
+   "p": "wo zhao-gu wo ma-ma",
+   "t": [
+    3,
+    4,
+    4,
+    3,
+    1,
+    0
+   ],
+   "fr": "Je m’occupe de ma mère",
+   "st": 0
+  },
+  {
+   "id": "h317_s_shengri",
+   "h": "祝你生日快乐",
+   "p": "zhu ni sheng-ri kuai-le",
+   "t": [
+    4,
+    3,
+    1,
+    4,
+    4,
+    4
+   ],
+   "fr": "Joyeux anniversaire !",
+   "st": 0,
+   "m": "Le jour de l’anniversaire d’une collègue chinoise, dis-lui : 祝你生日快乐！"
+  },
+  {
+   "id": "h317_s_xingfu",
+   "h": "祝你们幸福",
+   "p": "zhu ni-men xing-fu",
+   "t": [
+    4,
+    3,
+    0,
+    4,
+    2
+   ],
+   "fr": "Tous mes vœux de bonheur",
+   "st": 0
+  },
+  {
+   "id": "h317_s_yuanyi",
+   "h": "你愿意帮我吗",
+   "p": "ni yuan-yi bang wo ma",
+   "t": [
+    3,
+    4,
+    4,
+    1,
+    3,
+    0
+   ],
+   "fr": "Tu veux bien m’aider ?",
+   "st": 0
+  },
+  {
+   "id": "h317_s_bangmang",
+   "h": "谢谢你帮忙",
+   "p": "xie-xie ni bang-mang",
+   "t": [
+    4,
+    0,
+    3,
+    1,
+    2
+   ],
+   "fr": "Merci de ton aide",
+   "st": 0
+  },
+  {
+   "id": "h317_s_liaotian",
+   "h": "我们聊聊天吧",
+   "p": "wo-men liao-liao tian ba",
+   "t": [
+    3,
+    0,
+    2,
+    0,
+    1,
+    0
+   ],
+   "fr": "Discutons un peu",
+   "st": 0
+  },
+  {
+   "id": "h317_s_guanxi",
+   "h": "我们关系很好",
+   "p": "wo-men guan-xi hen hao",
+   "t": [
+    3,
+    0,
+    1,
+    4,
+    3,
+    3
+   ],
+   "fr": "On s’entend très bien",
+   "st": 0,
+   "s": [
+    3,
+    0,
+    1,
+    4,
+    2,
+    3
+   ]
+  },
+  {
+   "id": "h317_s_zhangda",
+   "h": "我是在洛美长大的",
+   "p": "wo shi zai Luo-mei zhang-da de",
+   "t": [
+    3,
+    4,
+    4,
+    4,
+    3,
+    3,
+    4,
+    0
+   ],
+   "fr": "J’ai grandi à Lomé",
+   "st": 0,
+   "s": [
+    3,
+    4,
+    4,
+    4,
+    2,
+    3,
+    4,
+    0
+   ]
+  },
+  {
+   "id": "h317_s_zhewei",
+   "h": "这位是我丈夫",
+   "p": "zhe wei shi wo zhang-fu",
+   "t": [
+    4,
+    4,
+    4,
+    3,
+    4,
+    0
+   ],
+   "fr": "Je te présente mon mari",
+   "st": 0
+  },
+  {
+   "id": "h317_s_dangao",
+   "h": "我们一起吃蛋糕吧",
+   "p": "wo-men yi-qi chi dan-gao ba",
+   "t": [
+    3,
+    0,
+    4,
+    3,
+    1,
+    4,
+    1,
+    0
+   ],
+   "fr": "Mangeons le gâteau ensemble",
+   "st": 0
+  },
+  {
+   "id": "h317_s_xiexin",
+   "h": "我给妈妈写信",
+   "p": "wo gei ma-ma xie xin",
+   "t": [
+    3,
+    3,
+    1,
+    0,
+    3,
+    4
+   ],
+   "fr": "J’écris une lettre à maman",
+   "st": 0,
+   "s": [
+    2,
+    3,
+    1,
+    0,
+    3,
+    4
+   ]
+  }
+ ],
+ "pairs": [
+  [
+   {
+    "h": "信",
+    "p": "xin",
+    "t": 4,
+    "fr": "lettre"
+   },
+   {
+    "h": "新",
+    "p": "xin",
+    "t": 1,
+    "fr": "nouveau"
+   }
+  ],
+  [
+   {
+    "h": "聊",
+    "p": "liao",
+    "t": 2,
+    "fr": "bavarder"
+   },
+   {
+    "h": "了",
+    "p": "liao",
+    "t": 3,
+    "fr": "comprendre (了解)"
+   }
+  ]
+ ],
+ "chars": [
+  {
+   "c": "婚",
+   "p": "hūn",
+   "m": "mariage",
+   "r": "女",
+   "rm": "femme"
+  },
+  {
+   "c": "礼",
+   "p": "lǐ",
+   "m": "politesse, cadeau",
+   "r": "礻",
+   "rm": "autel"
+  },
+  {
+   "c": "祝",
+   "p": "zhù",
+   "m": "souhaiter",
+   "r": "礻",
+   "rm": "autel"
+  },
+  {
+   "c": "愿",
+   "p": "yuàn",
+   "m": "souhait, vouloir",
+   "r": "心",
+   "rm": "cœur"
+  },
+  {
+   "c": "聊",
+   "p": "liáo",
+   "m": "bavarder",
+   "r": "耳",
+   "rm": "oreille"
+  },
+  {
+   "c": "帮",
+   "p": "bāng",
+   "m": "aider",
+   "r": "巾",
+   "rm": "tissu"
+  },
+  {
+   "c": "糕",
+   "p": "gāo",
+   "m": "gâteau",
+   "r": "米",
+   "rm": "riz"
+  },
+  {
+   "c": "顾",
+   "p": "gù",
+   "m": "s’occuper de",
+   "r": "页",
+   "rm": "page"
+  }
+ ],
+ "convs": [
+  {
+   "id": "hsk3-mariage",
+   "st": 0,
+   "title": "L’invitation au mariage",
+   "who": "小张",
+   "whoFr": "Collègue",
+   "intro": "Ton collègue chinois arrive tout souriant avec des bonbons.",
+   "start": "a",
+   "nodes": {
+    "a": {
+     "h": "{name}，我下个月结婚！",
+     "p": "{name}, wǒ xià ge yuè jiéhūn!",
+     "fr": "{name}, je me marie le mois prochain !",
+     "o": [
+      {
+       "h": "真的吗？祝你们幸福！",
+       "p": "Zhēn de ma? Zhù nǐmen xìngfú!",
+       "fr": "C’est vrai ? Tous mes vœux de bonheur !",
+       "ok": 1,
+       "n": "b"
+      },
+      {
+       "h": "真的吗？祝你生日快乐！",
+       "p": "Zhēn de ma? Zhù nǐ shēngrì kuàilè!",
+       "fr": "C’est vrai ? Joyeux anniversaire !",
+       "fix": "Ce n’est pas son anniversaire ! Pour un mariage : « 祝你们幸福！ »"
+      }
+     ]
+    },
+    "b": {
+     "h": "谢谢！我们是在洛美认识的。你愿意来参加我们的婚礼吗？",
+     "p": "Xièxie! Wǒmen shì zài Luòměi rènshi de. Nǐ yuànyì lái cānjiā wǒmen de hūnlǐ ma?",
+     "fr": "Merci ! On s’est rencontrés à Lomé. Tu veux bien venir à notre mariage ?",
+     "o": [
+      {
+       "h": "当然愿意！要带礼物吗？",
+       "p": "Dāngrán yuànyì! Yào dài lǐwù ma?",
+       "fr": "Bien sûr ! Il faut apporter un cadeau ?",
+       "ok": 1,
+       "n": "c"
+      },
+      {
+       "h": "当然愿意！我是来参加的。",
+       "p": "Dāngrán yuànyì! Wǒ shì lái cānjiā de.",
+       "fr": "(是…的 mal employé)",
+       "fix": "是…的 parle de ce qui est déjà fait. Pour une fête à venir, dis simplement : « 当然愿意！ »"
+      }
+     ]
+    },
+    "c": {
+     "h": "不用带礼物，你来就好！",
+     "p": "Búyòng dài lǐwù, nǐ lái jiù hǎo!",
+     "fr": "Pas besoin de cadeau, viens, c’est tout !",
+     "o": [
+      {
+       "h": "好的，需要我帮忙吗？",
+       "p": "Hǎo de, xūyào wǒ bāngmáng ma?",
+       "fr": "D’accord. Tu as besoin d’aide ?",
+       "ok": 1,
+       "n": "end"
+      },
+      {
+       "h": "好的，需要我帮忙你吗？",
+       "p": "Hǎo de, xūyào wǒ bāngmáng nǐ ma?",
+       "fr": "(un mot en trop)",
+       "fix": "帮忙 ne prend pas de complément. Dis « 需要我帮忙吗？ » ou « 我帮你 »."
+      }
+     ]
+    },
+    "end": {
+     "h": "太好了，那天见！",
+     "p": "Tài hǎo le, nà tiān jiàn!",
+     "fr": "Super, à ce jour-là !",
+     "end": 1
+    }
+   }
+  }
+ ]
+}

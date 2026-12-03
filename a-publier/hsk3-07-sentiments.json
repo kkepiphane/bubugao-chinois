@@ -184,16 +184,25 @@
    "st": 0
   },
   {
-   "id": "h307_s_biedanxin",
-   "h": "别担心",
-   "p": "bie dan-xin",
+   "id": "h307_s_danxinni",
+   "h": "我很担心你",
+   "p": "wo hen dan-xin ni",
    "t": [
-    2,
+    3,
+    3,
     1,
-    1
+    1,
+    3
    ],
-   "fr": "Ne t’inquiète pas",
-   "st": 0
+   "fr": "Je m’inquiète pour toi",
+   "st": 0,
+   "s": [
+    2,
+    3,
+    1,
+    1,
+    3
+   ]
   },
   {
    "id": "h307_s_biezhaoji",

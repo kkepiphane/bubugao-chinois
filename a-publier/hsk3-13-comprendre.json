@@ -1,0 +1,629 @@
+{
+ "branch": "hsk",
+ "level": 3,
+ "title": "HSK 3 · 13 — Comprendre et se faire comprendre",
+ "desc": "Dire que tu n’entends pas bien, demander de réexpliquer, donner ton avis, parler de la culture chinoise. 14 mots HSK 3 et 15 phrases.",
+ "grammar": {
+  "title": "听得懂 / 听不懂 : « arriver à… / ne pas arriver à… »",
+  "explain": "Entre le verbe et son résultat, 得 veut dire « on y arrive » et 不 « on n’y arrive pas » : 听得懂 = arriver à comprendre, 听不懂 = ne pas arriver à comprendre, 看不清楚 = ne pas voir clairement. Très utile pour dire ce qui bloque sans vexer personne.",
+  "examples": [
+   {
+    "h": "你听得懂吗？",
+    "p": "Nǐ tīng de dǒng ma?",
+    "fr": "Tu arrives à comprendre ?"
+   },
+   {
+    "h": "我听不清楚，声音大一点儿。",
+    "p": "Wǒ tīng bu qīngchu, shēngyīn dà yìdiǎnr.",
+    "fr": "Je n’entends pas bien, plus fort s’il te plaît."
+   },
+   {
+    "h": "太远了，我看不清楚。",
+    "p": "Tài yuǎn le, wǒ kàn bu qīngchu.",
+    "fr": "C’est trop loin, je ne vois pas bien."
+   },
+   {
+    "h": "这么多，今天做得完吗？",
+    "p": "Zhème duō, jīntiān zuò de wán ma?",
+    "fr": "Autant ! On arrivera à finir aujourd’hui ?"
+   }
+  ],
+  "tip": "以为 = croire à tort (on découvre qu’on s’est trompé) : 我以为你是中国人 = je croyais que tu étais chinois (mais non). 认为 = penser, donner son avis."
+ },
+ "items": [
+  {
+   "id": "h313_jiang",
+   "h": "讲",
+   "p": "jiang",
+   "t": [
+    3
+   ],
+   "fr": "Expliquer, raconter",
+   "st": 0
+  },
+  {
+   "id": "h313_jiao",
+   "h": "教",
+   "p": "jiao",
+   "t": [
+    1
+   ],
+   "fr": "Enseigner, apprendre à quelqu’un",
+   "st": 0
+  },
+  {
+   "id": "h313_mingbai",
+   "h": "明白",
+   "p": "ming-bai",
+   "t": [
+    2,
+    0
+   ],
+   "fr": "Comprendre ; clair",
+   "st": 0
+  },
+  {
+   "id": "h313_liaojie",
+   "h": "了解",
+   "p": "liao-jie",
+   "t": [
+    3,
+    3
+   ],
+   "fr": "Bien connaître, se renseigner",
+   "st": 0,
+   "s": [
+    2,
+    3
+   ]
+  },
+  {
+   "id": "h313_qingchu",
+   "h": "清楚",
+   "p": "qing-chu",
+   "t": [
+    1,
+    0
+   ],
+   "fr": "Clair, nettement",
+   "st": 0
+  },
+  {
+   "id": "h313_liuxue",
+   "h": "留学",
+   "p": "liu-xue",
+   "t": [
+    2,
+    2
+   ],
+   "fr": "Étudier à l’étranger",
+   "st": 0
+  },
+  {
+   "id": "h313_wenhua",
+   "h": "文化",
+   "p": "wen-hua",
+   "t": [
+    2,
+    4
+   ],
+   "fr": "Culture",
+   "st": 0
+  },
+  {
+   "id": "h313_xingqu",
+   "h": "兴趣",
+   "p": "xing-qu",
+   "t": [
+    4,
+    4
+   ],
+   "fr": "Intérêt (s’intéresser à)",
+   "st": 0
+  },
+  {
+   "id": "h313_shengyin",
+   "h": "声音",
+   "p": "sheng-yin",
+   "t": [
+    1,
+    1
+   ],
+   "fr": "Son, voix",
+   "st": 0
+  },
+  {
+   "id": "h313_jide",
+   "h": "记得",
+   "p": "ji-de",
+   "t": [
+    4,
+    0
+   ],
+   "fr": "Se souvenir",
+   "st": 0
+  },
+  {
+   "id": "h313_xiangxin",
+   "h": "相信",
+   "p": "xiang-xin",
+   "t": [
+    1,
+    4
+   ],
+   "fr": "Croire, avoir confiance",
+   "st": 0
+  },
+  {
+   "id": "h313_renwei",
+   "h": "认为",
+   "p": "ren-wei",
+   "t": [
+    4,
+    2
+   ],
+   "fr": "Penser, estimer",
+   "st": 0
+  },
+  {
+   "id": "h313_yiwei",
+   "h": "以为",
+   "p": "yi-wei",
+   "t": [
+    3,
+    2
+   ],
+   "fr": "Croire (à tort)",
+   "st": 0
+  },
+  {
+   "id": "h313_zidian",
+   "h": "字典",
+   "p": "zi-dian",
+   "t": [
+    4,
+    3
+   ],
+   "fr": "Dictionnaire",
+   "st": 0
+  },
+  {
+   "id": "h313_s_tingdedong",
+   "h": "你听得懂吗",
+   "p": "ni ting-de-dong ma",
+   "t": [
+    3,
+    1,
+    0,
+    3,
+    0
+   ],
+   "fr": "Tu arrives à comprendre ?",
+   "st": 0
+  },
+  {
+   "id": "h313_s_tingbuqingchu",
+   "h": "我听不清楚",
+   "p": "wo ting-bu-qing-chu",
+   "t": [
+    3,
+    1,
+    0,
+    1,
+    0
+   ],
+   "fr": "Je n’entends pas bien",
+   "st": 0
+  },
+  {
+   "id": "h313_s_kanbuqingchu",
+   "h": "太远了，我看不清楚",
+   "p": "tai yuan le wo kan-bu-qing-chu",
+   "t": [
+    4,
+    3,
+    0,
+    3,
+    4,
+    0,
+    1,
+    0
+   ],
+   "fr": "C’est trop loin, je ne vois pas bien",
+   "st": 0
+  },
+  {
+   "id": "h313_s_shengyin",
+   "h": "声音大一点儿",
+   "p": "sheng-yin da yi-dian-r",
+   "t": [
+    1,
+    1,
+    4,
+    4,
+    3,
+    0
+   ],
+   "fr": "Plus fort, s’il te plaît (la voix)",
+   "st": 0
+  },
+  {
+   "id": "h313_s_jiangyixia",
+   "h": "你能再讲一下吗",
+   "p": "ni neng zai jiang yi-xia ma",
+   "t": [
+    3,
+    2,
+    4,
+    3,
+    2,
+    4,
+    0
+   ],
+   "fr": "Tu peux réexpliquer ?",
+   "st": 0,
+   "m": "Quand ton chef explique trop vite, demande-lui : 你能再讲一下吗？"
+  },
+  {
+   "id": "h313_s_jiaowo",
+   "h": "你教我吧",
+   "p": "ni jiao wo ba",
+   "t": [
+    3,
+    1,
+    3,
+    0
+   ],
+   "fr": "Apprends-moi !",
+   "st": 0
+  },
+  {
+   "id": "h313_s_mingbai",
+   "h": "我明白你的意思",
+   "p": "wo ming-bai ni de yi-si",
+   "t": [
+    3,
+    2,
+    0,
+    3,
+    0,
+    4,
+    0
+   ],
+   "fr": "Je comprends ce que tu veux dire",
+   "st": 0
+  },
+  {
+   "id": "h313_s_jide",
+   "h": "你还记得我吗",
+   "p": "ni hai ji-de wo ma",
+   "t": [
+    3,
+    2,
+    4,
+    0,
+    3,
+    0
+   ],
+   "fr": "Tu te souviens de moi ?",
+   "st": 0
+  },
+  {
+   "id": "h313_s_xiangxin",
+   "h": "我相信你",
+   "p": "wo xiang-xin ni",
+   "t": [
+    3,
+    1,
+    4,
+    3
+   ],
+   "fr": "J’ai confiance en toi",
+   "st": 0
+  },
+  {
+   "id": "h313_s_renwei",
+   "h": "我认为这样不对",
+   "p": "wo ren-wei zhe-yang bu dui",
+   "t": [
+    3,
+    4,
+    2,
+    4,
+    4,
+    2,
+    4
+   ],
+   "fr": "Je pense que ce n’est pas correct",
+   "st": 0
+  },
+  {
+   "id": "h313_s_yiwei",
+   "h": "我以为你是中国人",
+   "p": "wo yi-wei ni shi zhong-guo-ren",
+   "t": [
+    3,
+    3,
+    2,
+    3,
+    4,
+    1,
+    2,
+    2
+   ],
+   "fr": "Je croyais que tu étais chinois",
+   "st": 0,
+   "s": [
+    2,
+    3,
+    2,
+    3,
+    4,
+    1,
+    2,
+    2
+   ]
+  },
+  {
+   "id": "h313_s_wenhua",
+   "h": "我对中国文化很有兴趣",
+   "p": "wo dui zhong-guo wen-hua hen you xing-qu",
+   "t": [
+    3,
+    4,
+    1,
+    2,
+    2,
+    4,
+    3,
+    3,
+    4,
+    4
+   ],
+   "fr": "La culture chinoise m’intéresse beaucoup",
+   "st": 0,
+   "s": [
+    3,
+    4,
+    1,
+    2,
+    2,
+    4,
+    2,
+    3,
+    4,
+    4
+   ]
+  },
+  {
+   "id": "h313_s_liuxue",
+   "h": "我想去中国留学",
+   "p": "wo xiang qu zhong-guo liu-xue",
+   "t": [
+    3,
+    3,
+    4,
+    1,
+    2,
+    2,
+    2
+   ],
+   "fr": "J’aimerais aller étudier en Chine",
+   "st": 0,
+   "s": [
+    2,
+    3,
+    4,
+    1,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "id": "h313_s_zidian",
+   "h": "我查一下字典",
+   "p": "wo cha yi-xia zi-dian",
+   "t": [
+    3,
+    2,
+    2,
+    4,
+    4,
+    3
+   ],
+   "fr": "Je regarde dans le dictionnaire",
+   "st": 0
+  },
+  {
+   "id": "h313_s_liaojie",
+   "h": "我想了解一下",
+   "p": "wo xiang liao-jie yi-xia",
+   "t": [
+    3,
+    3,
+    3,
+    3,
+    2,
+    4
+   ],
+   "fr": "Je voudrais me renseigner",
+   "st": 0,
+   "s": [
+    2,
+    2,
+    2,
+    3,
+    2,
+    4
+   ]
+  }
+ ],
+ "pairs": [
+  [
+   {
+    "h": "教",
+    "p": "jiao",
+    "t": 1,
+    "fr": "enseigner"
+   },
+   {
+    "h": "叫",
+    "p": "jiao",
+    "t": 4,
+    "fr": "appeler"
+   }
+  ],
+  [
+   {
+    "h": "记",
+    "p": "ji",
+    "t": 4,
+    "fr": "se souvenir"
+   },
+   {
+    "h": "几",
+    "p": "ji",
+    "t": 3,
+    "fr": "combien"
+   }
+  ]
+ ],
+ "chars": [
+  {
+   "c": "讲",
+   "p": "jiǎng",
+   "m": "expliquer",
+   "r": "讠",
+   "rm": "parole"
+  },
+  {
+   "c": "教",
+   "p": "jiāo",
+   "m": "enseigner",
+   "r": "攵",
+   "rm": "action"
+  },
+  {
+   "c": "解",
+   "p": "jiě",
+   "m": "défaire, comprendre",
+   "r": "角",
+   "rm": "corne"
+  },
+  {
+   "c": "清",
+   "p": "qīng",
+   "m": "clair",
+   "r": "氵",
+   "rm": "eau"
+  },
+  {
+   "c": "声",
+   "p": "shēng",
+   "m": "son, voix",
+   "r": "士",
+   "rm": "lettré"
+  },
+  {
+   "c": "趣",
+   "p": "qù",
+   "m": "intérêt",
+   "r": "走",
+   "rm": "marcher"
+  },
+  {
+   "c": "信",
+   "p": "xìn",
+   "m": "croire ; lettre",
+   "r": "亻",
+   "rm": "personne"
+  },
+  {
+   "c": "记",
+   "p": "jì",
+   "m": "se souvenir, noter",
+   "r": "讠",
+   "rm": "parole"
+  }
+ ],
+ "convs": [
+  {
+   "id": "hsk3-nouvelle-machine",
+   "st": 0,
+   "title": "La nouvelle machine",
+   "who": "技术员",
+   "whoFr": "Technicien",
+   "intro": "Un technicien chinois explique une nouvelle machine à coudre. Il y a beaucoup de bruit dans l’atelier.",
+   "start": "a",
+   "nodes": {
+    "a": {
+     "h": "先按这里，然后……",
+     "p": "Xiān àn zhèlǐ, ránhòu…",
+     "fr": "D’abord tu appuies ici, ensuite…",
+     "o": [
+      {
+       "h": "对不起，我听不清楚，声音大一点儿。",
+       "p": "Duìbuqǐ, wǒ tīng bu qīngchu, shēngyīn dà yìdiǎnr.",
+       "fr": "Pardon, je n’entends pas bien, plus fort s’il te plaît.",
+       "ok": 1,
+       "n": "b"
+      },
+      {
+       "h": "对不起，我不听清楚。",
+       "p": "Duìbuqǐ, wǒ bù tīng qīngchu.",
+       "fr": "(不 mal placé)",
+       "fix": "Le 不 se met au milieu : « 我听不清楚 » (je n’entends pas bien)."
+      }
+     ]
+    },
+    "b": {
+     "h": "先按这里，然后放鞋面。你听得懂吗？",
+     "p": "Xiān àn zhèlǐ, ránhòu fàng xiémiàn. Nǐ tīng de dǒng ma?",
+     "fr": "D’abord tu appuies ici, ensuite tu poses la tige. Tu comprends ?",
+     "o": [
+      {
+       "h": "听得懂。你能再讲一下最后一步吗？",
+       "p": "Tīng de dǒng. Nǐ néng zài jiǎng yíxià zuìhòu yí bù ma?",
+       "fr": "Je comprends. Tu peux réexpliquer la dernière étape ?",
+       "ok": 1,
+       "n": "c"
+      },
+      {
+       "h": "听懂得。",
+       "p": "Tīng dǒng de.",
+       "fr": "(mauvais ordre)",
+       "fix": "得 se met au milieu : « 听得懂 »."
+      }
+     ]
+    },
+    "c": {
+     "h": "没问题。我以为你用过这种机器。",
+     "p": "Méi wèntí. Wǒ yǐwéi nǐ yòng guo zhè zhǒng jīqì.",
+     "fr": "Pas de problème. Je croyais que tu avais déjà utilisé ce genre de machine.",
+     "o": [
+      {
+       "h": "没有，这是第一次。你教我吧！",
+       "p": "Méiyǒu, zhè shì dì yī cì. Nǐ jiāo wǒ ba!",
+       "fr": "Non, c’est la première fois. Apprends-moi !",
+       "ok": 1,
+       "n": "end"
+      },
+      {
+       "h": "没有，你叫我吧！",
+       "p": "Méiyǒu, nǐ jiào wǒ ba!",
+       "fr": "Non, appelle-moi !",
+       "fix": "Attention au ton : 叫 (jiào) = appeler ; 教 (jiāo) = enseigner : « 你教我吧！ »"
+      }
+     ]
+    },
+    "end": {
+     "h": "好，我相信你很快就会了。",
+     "p": "Hǎo, wǒ xiāngxìn nǐ hěn kuài jiù huì le.",
+     "fr": "D’accord, je suis sûr que tu sauras vite.",
+     "end": 1
+    }
+   }
+  }
+ ]
+}
