@@ -23,9 +23,9 @@
     "fr": "C’est trop loin, je ne vois pas bien."
    },
    {
-    "h": "这么多，今天做得完吗？",
-    "p": "Zhème duō, jīntiān zuò de wán ma?",
-    "fr": "Autant ! On arrivera à finir aujourd’hui ?"
+    "h": "这么多，今天做不完。",
+    "p": "Zhème duō, jīntiān zuò bu wán.",
+    "fr": "Autant ! On n’arrivera pas à finir aujourd’hui."
    }
   ],
   "tip": "以为 = croire à tort (on découvre qu’on s’est trompé) : 我以为你是中国人 = je croyais que tu étais chinois (mais non). 认为 = penser, donner son avis."
@@ -42,13 +42,14 @@
    "st": 0
   },
   {
-   "id": "h313_jiao",
-   "h": "教",
-   "p": "jiao",
+   "id": "h313_jiaoshu",
+   "h": "教书",
+   "p": "jiao-shu",
    "t": [
+    1,
     1
    ],
-   "fr": "Enseigner, apprendre à quelqu’un",
+   "fr": "Enseigner, faire la classe (教 = enseigner)",
    "st": 0
   },
   {
@@ -265,16 +266,16 @@
    "m": "Quand ton chef explique trop vite, demande-lui : 你能再讲一下吗？"
   },
   {
-   "id": "h313_s_jiaowo",
-   "h": "你教我吧",
-   "p": "ni jiao wo ba",
+   "id": "h313_s_jiaozhongwen",
+   "h": "她教中文",
+   "p": "ta jiao-zhong-wen",
    "t": [
-    3,
     1,
-    3,
-    0
+    1,
+    1,
+    2
    ],
-   "fr": "Apprends-moi !",
+   "fr": "Elle enseigne le chinois",
    "st": 0
   },
   {
@@ -462,16 +463,16 @@
  "pairs": [
   [
    {
-    "h": "教",
-    "p": "jiao",
-    "t": 1,
-    "fr": "enseigner"
+    "h": "讲",
+    "p": "jiang",
+    "t": 3,
+    "fr": "expliquer"
    },
    {
-    "h": "叫",
-    "p": "jiao",
-    "t": 4,
-    "fr": "appeler"
+    "h": "江",
+    "p": "jiang",
+    "t": 1,
+    "fr": "fleuve"
    }
   ],
   [
@@ -603,17 +604,17 @@
      "fr": "Pas de problème. Je croyais que tu avais déjà utilisé ce genre de machine.",
      "o": [
       {
-       "h": "没有，这是第一次。你教我吧！",
-       "p": "Méiyǒu, zhè shì dì yī cì. Nǐ jiāo wǒ ba!",
-       "fr": "Non, c’est la première fois. Apprends-moi !",
+       "h": "没有，这是第一次。我想学一下。",
+       "p": "Méiyǒu, zhè shì dì yī cì. Wǒ xiǎng xué yíxià.",
+       "fr": "Non, c’est la première fois. Je veux bien apprendre.",
        "ok": 1,
        "n": "end"
       },
       {
-       "h": "没有，你叫我吧！",
-       "p": "Méiyǒu, nǐ jiào wǒ ba!",
-       "fr": "Non, appelle-moi !",
-       "fix": "Attention au ton : 叫 (jiào) = appeler ; 教 (jiāo) = enseigner : « 你教我吧！ »"
+       "h": "没有，这是第一次。我想学一下吗。",
+       "p": "Méiyǒu, zhè shì dì yī cì. Wǒ xiǎng xué yíxià ma.",
+       "fr": "(un mot en trop)",
+       "fix": "Ce n’est pas une question, pas de 吗 : « 我想学一下 »."
       }
      ]
     },

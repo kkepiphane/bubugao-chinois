@@ -23,8 +23,8 @@
     "fr": "Ce plat est délicieux."
    },
    {
-    "h": "别着急，慢慢来。",
-    "p": "Bié zháojí, mànmàn lái.",
+    "h": "不要着急，慢慢来。",
+    "p": "Bú yào zháojí, mànmàn lái.",
     "fr": "Ne te presse pas, vas-y doucement."
    }
   ],
@@ -205,11 +205,12 @@
    ]
   },
   {
-   "id": "h307_s_biezhaoji",
-   "h": "别着急，慢慢来",
-   "p": "bie zhao-ji man-man lai",
+   "id": "h307_s_buyaozhaoji",
+   "h": "不要着急，慢慢来",
+   "p": "bu yao zhao-ji man-man lai",
    "t": [
     2,
+    4,
     2,
     2,
     4,
@@ -218,7 +219,7 @@
    ],
    "fr": "Ne te presse pas, vas-y doucement",
    "st": 0,
-   "m": "Quand une nouvelle collègue panique sur sa machine, dis-lui : 别着急，慢慢来。"
+   "m": "Quand une nouvelle collègue panique sur sa machine, dis-lui : 不要着急，慢慢来。"
   },
   {
    "id": "h307_s_fangxin",

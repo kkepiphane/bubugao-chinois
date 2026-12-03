@@ -23,9 +23,9 @@
     "fr": "Je travaille pour ma famille."
    },
    {
-    "h": "她认真地检查每一双鞋。",
-    "p": "Tā rènzhēn de jiǎnchá měi yì shuāng xié.",
-    "fr": "Elle contrôle chaque paire avec soin."
+    "h": "我们一步步地来。",
+    "p": "Wǒmen yíbùbù de lái.",
+    "fr": "Allons-y pas à pas."
    }
   ],
   "tip": "地 (de) se met entre un adjectif et un verbe : 认真地检查 = contrôler sérieusement, 慢慢地说 = parler lentement. 得 (de) se met après le verbe : 说得很好."
@@ -75,13 +75,16 @@
    "st": 0
   },
   {
-   "id": "h320_de",
-   "h": "地",
-   "p": "de",
+   "id": "h320_yibubude",
+   "h": "一步步地",
+   "p": "yi-bu-bu-de",
    "t": [
+    2,
+    4,
+    4,
     0
    ],
-   "fr": "(entre un adjectif et un verbe : 认真地检查)",
+   "fr": "Pas à pas (地 relie un mot au verbe qui suit)",
    "st": 0
   },
   {
@@ -214,18 +217,19 @@
    "st": 0
   },
   {
-   "id": "h320_s_renzhende",
-   "h": "请认真地检查",
-   "p": "qing ren-zhen de jian-cha",
+   "id": "h320_s_yibubude",
+   "h": "我们一步步地来",
+   "p": "wo-men yi-bu-bu-de lai",
    "t": [
     3,
-    4,
-    1,
     0,
-    3,
+    2,
+    4,
+    4,
+    0,
     2
    ],
-   "fr": "Contrôle avec soin, s’il te plaît",
+   "fr": "Allons-y pas à pas",
    "st": 0
   },
   {

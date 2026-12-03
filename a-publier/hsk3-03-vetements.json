@@ -18,9 +18,9 @@
     "fr": "Elle est aussi grande que moi."
    },
    {
-    "h": "这两只鞋不一样。",
-    "p": "Zhè liǎng zhī xié bù yíyàng.",
-    "fr": "Ces deux chaussures ne sont pas pareilles."
+    "h": "这双鞋左右不一样。",
+    "p": "Zhè shuāng xié zuǒyòu bù yíyàng.",
+    "fr": "Les deux chaussures de cette paire ne sont pas pareilles."
    },
    {
     "h": "今天跟昨天一样热。",
@@ -215,21 +215,22 @@
    "st": 0
   },
   {
-   "id": "h303_s_liangzhi",
-   "h": "这两只鞋不一样",
-   "p": "zhe liang zhi xie bu yi-yang",
+   "id": "h303_s_zuoyou",
+   "h": "这双鞋左右不一样",
+   "p": "zhe shuang xie zuo-you bu yi-yang",
    "t": [
     4,
-    3,
     1,
     2,
+    3,
+    4,
     4,
     2,
     4
    ],
-   "fr": "Ces deux chaussures ne sont pas pareilles",
+   "fr": "Les deux chaussures de cette paire ne sont pas pareilles",
    "st": 0,
-   "m": "À l’atelier, si les deux chaussures d’une paire sont différentes, montre-les : 这两只鞋不一样。"
+   "m": "À l’atelier, si les deux chaussures d’une paire sont différentes, montre-les : 这双鞋左右不一样。"
   },
   {
    "id": "h303_s_shiyixia",

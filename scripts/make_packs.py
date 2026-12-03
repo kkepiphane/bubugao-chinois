@@ -1382,7 +1382,7 @@ h302_s_xilian | 洗脸 | xi lian | 3 3 | 2 3 | Se laver le visage
   'c': node('我一般十二点睡觉。', 'Wǒ yìbān shí’èr diǎn shuìjiào.', 'D’habitude, je me couche à minuit.', [
      o('太晚了！你应该早一点儿睡觉。', 'Tài wǎn le! Nǐ yīnggāi zǎo yìdiǎnr shuìjiào.', 'C’est trop tard ! Tu devrais te coucher un peu plus tôt.', True, 'end'),
      o('太晚了！你一般应该睡觉。', 'Tài wǎn le! Nǐ yìbān yīnggāi shuìjiào.', '(phrase pas claire)', fix='Dis : « 你应该早一点儿睡觉 » (tu devrais te coucher un peu plus tôt).')]),
-  'end': node('你说得对，身体健康最重要！', 'Nǐ shuō de duì, shēntǐ jiànkāng zuì zhòngyào!', 'Tu as raison, la santé, c’est le plus important !', end=True)})],
+  'end': node('对，身体健康最重要！', 'Duì, shēntǐ jiànkāng zuì zhòngyào!', 'C’est vrai, la santé, c’est le plus important !', end=True)})],
  bonus=[{'h': '早睡早起身体好', 'p': 'zǎo shuì zǎo qǐ shēntǐ hǎo', 'fr': 'Se coucher tôt et se lever tôt, c’est bon pour la santé', 'note': 'Un conseil que les mamans chinoises répètent souvent.'}]))
 
 # ---------------- HSK 3 · 3 ----------------
@@ -1391,7 +1391,7 @@ PACKS.append(dict(id='hsk3-03', file='hsk3-03-vetements.json', branch='hsk', lev
  desc='Chemise, pantalon, robe, casquette : essayer, échanger, dire que c’est pareil ou pas. 16 mots HSK 3 et 12 phrases.',
  grammar={'title': 'A 跟 B 一样 : « A est comme B »',
   'explain': 'Pour dire que deux choses sont pareilles : A 跟 B 一样. Tu peux ajouter un adjectif après : 跟你一样高 = aussi grande que toi. Pour dire « pas pareil » : 不一样.',
-  'examples': [ex('我的鞋跟你的一样。', 'Wǒ de xié gēn nǐ de yíyàng.', 'Mes chaussures sont comme les tiennes.'), ex('她跟我一样高。', 'Tā gēn wǒ yíyàng gāo.', 'Elle est aussi grande que moi.'), ex('这两只鞋不一样。', 'Zhè liǎng zhī xié bù yíyàng.', 'Ces deux chaussures ne sont pas pareilles.'), ex('今天跟昨天一样热。', 'Jīntiān gēn zuótiān yíyàng rè.', 'Aujourd’hui, il fait aussi chaud qu’hier.')],
+  'examples': [ex('我的鞋跟你的一样。', 'Wǒ de xié gēn nǐ de yíyàng.', 'Mes chaussures sont comme les tiennes.'), ex('她跟我一样高。', 'Tā gēn wǒ yíyàng gāo.', 'Elle est aussi grande que moi.'), ex('这双鞋左右不一样。', 'Zhè shuāng xié zuǒyòu bù yíyàng.', 'Les deux chaussures de cette paire ne sont pas pareilles.'), ex('今天跟昨天一样热。', 'Jīntiān gēn zuótiān yíyàng rè.', 'Aujourd’hui, il fait aussi chaud qu’hier.')],
   'tip': '条 sert à compter les choses longues : 一条裤子, 一条裙子, 一条路. Pour une seule chaussure, on dit 一只鞋 ; pour la paire, 一双鞋.'},
  items=items('''
 h303_chenshan | 衬衫 | chen-shan | 4 1 | | Chemise
@@ -1411,7 +1411,7 @@ h303_xiang | 像 | xiang | 4 | | Ressembler à
 h303_yiyang | 一样 | yi-yang | 2 4 | | Pareil, identique
 h303_gen | 跟 | gen | 1 | | Avec ; comme (跟…一样)
 h303_s_genyiyang | 我的鞋跟你的一样 | wo de xie gen ni de yi-yang | 3 0 2 1 3 0 2 4 | | Mes chaussures sont comme les tiennes
-h303_s_liangzhi | 这两只鞋不一样 | zhe liang zhi xie bu yi-yang | 4 3 1 2 4 2 4 | | Ces deux chaussures ne sont pas pareilles | À l’atelier, si les deux chaussures d’une paire sont différentes, montre-les : 这两只鞋不一样。
+h303_s_zuoyou | 这双鞋左右不一样 | zhe shuang xie zuo-you bu yi-yang | 4 1 2 3 4 4 2 4 | | Les deux chaussures de cette paire ne sont pas pareilles | À l’atelier, si les deux chaussures d’une paire sont différentes, montre-les : 这双鞋左右不一样。
 h303_s_shiyixia | 我可以试一下吗 | wo ke-yi shi yi-xia ma | 3 3 3 4 2 4 0 | 2 2 3 4 2 4 0 | Je peux l’essayer ?
 h303_s_huanyishuang | 能换一双吗 | neng huan yi shuang ma | 2 4 4 1 0 | | On peut changer pour une autre paire ?
 h303_s_tiaokuzi | 这条裤子太短了 | zhe tiao ku-zi tai duan le | 4 2 4 0 4 3 0 | | Ce pantalon est trop court
@@ -1635,7 +1635,7 @@ PACKS.append(dict(id='hsk3-07', file='hsk3-07-sentiments.json', branch='hsk', le
  desc='Avoir peur, s’inquiéter, être triste ou satisfaite, et rassurer quelqu’un. 13 mots HSK 3 et 14 phrases.',
  grammar={'title': 'Adjectif + 极了 : « super… »',
   'explain': 'Pour dire « vraiment très », mets 极了 après l’adjectif : 好极了 = excellent, 累极了 = épuisée. C’est plus fort que 很, et on ne met pas 很 en plus.',
-  'examples': [ex('我高兴极了。', 'Wǒ gāoxìng jí le.', 'Je suis super contente.'), ex('今天热极了。', 'Jīntiān rè jí le.', 'Il fait une chaleur terrible aujourd’hui.'), ex('这个菜好吃极了。', 'Zhège cài hǎochī jí le.', 'Ce plat est délicieux.'), ex('别着急，慢慢来。', 'Bié zháojí, mànmàn lái.', 'Ne te presse pas, vas-y doucement.')],
+  'examples': [ex('我高兴极了。', 'Wǒ gāoxìng jí le.', 'Je suis super contente.'), ex('今天热极了。', 'Jīntiān rè jí le.', 'Il fait une chaleur terrible aujourd’hui.'), ex('这个菜好吃极了。', 'Zhège cài hǎochī jí le.', 'Ce plat est délicieux.'), ex('不要着急，慢慢来。', 'Bú yào zháojí, mànmàn lái.', 'Ne te presse pas, vas-y doucement.')],
   'tip': 'Pour rassurer quelqu’un, dis 别担心 (ne t’inquiète pas) ou 你放心吧 (compte sur moi). Les chefs chinois aiment beaucoup entendre 你放心吧.'},
  items=items('''
 h307_haipa | 害怕 | hai-pa | 4 4 | | Avoir peur
@@ -1653,7 +1653,7 @@ h307_ji | 极 | ji | 2 | | Extrêmement (…极了)
 h307_a | 啊 | a | 0 | | Ah ! (à la fin d’une phrase : donne de l’émotion)
 h307_s_biehaipa | 别害怕 | bie hai-pa | 2 4 4 | | N’aie pas peur
 h307_s_danxinni | 我很担心你 | wo hen dan-xin ni | 3 3 1 1 3 | 2 3 1 1 3 | Je m’inquiète pour toi
-h307_s_biezhaoji | 别着急，慢慢来 | bie zhao-ji man-man lai | 2 2 2 4 4 2 | | Ne te presse pas, vas-y doucement | Quand une nouvelle collègue panique sur sa machine, dis-lui : 别着急，慢慢来。
+h307_s_buyaozhaoji | 不要着急，慢慢来 | bu yao zhao-ji man-man lai | 2 4 2 2 4 4 2 | | Ne te presse pas, vas-y doucement | Quand une nouvelle collègue panique sur sa machine, dis-lui : 不要着急，慢慢来。
 h307_s_fangxin | 你放心吧 | ni fang-xin ba | 3 4 1 0 | | Compte sur moi, sois tranquille | Quand ton chef te confie une tâche, rassure-le : 你放心吧！
 h307_s_manyi | 经理很满意 | jing-li hen man-yi | 1 3 3 3 4 | 1 2 2 3 4 | Le directeur est très satisfait
 h307_s_gaoxing | 我高兴极了 | wo gao-xing ji le | 3 1 4 2 0 | | Je suis super contente
@@ -1717,7 +1717,7 @@ h308_s_yigong | 一共三百块 | yi-gong san bai kuai | 2 4 1 3 4 | | Trois cen
 h308_s_sankuaiwu | 三块五 | san kuai wu | 1 4 3 | | Trois yuans cinquante
 h308_s_zhiyou | 我只有一百块 | wo zhi-you yi bai kuai | 3 3 3 4 3 4 | 2 2 3 4 3 4 | Je n’ai que cent
 h308_s_jieqian | 你能借我一点儿钱吗 | ni neng jie wo yi-dian-r qian ma | 3 2 4 3 4 3 0 2 0 | | Tu peux me prêter un peu d’argent ?
-h308_s_huanqian | 我明天还你钱 | wo ming-tian huan ni qian | 3 2 1 2 3 2 | | Je te rends l’argent demain | Si tu empruntes à une collègue, rassure-la : 我明天还你钱。
+h308_s_huangei | 我明天还给你 | wo ming-tian huan gei ni | 3 2 1 2 3 3 | 3 2 1 2 2 3 | Je te le rends demain | Si tu empruntes de l’argent à une collègue, rassure-la : 我明天还给你。
 h308_s_cai | 我下个月才有钱 | wo xia ge yue cai you qian | 3 4 0 4 2 3 2 | | Je n’aurai de l’argent que le mois prochain
 h308_s_cha | 还差十块 | hai cha shi kuai | 2 4 2 4 | | Il manque encore dix
 h308_s_chawufen | 差五分八点 | cha wu fen ba dian | 4 3 1 1 3 | | Huit heures moins cinq
@@ -1743,7 +1743,7 @@ h308_s_xinxian | 这种水果很新鲜 | zhe zhong shui-guo hen xin-xian | 4 3 3
   'a': node('{name}，你能借我两百块吗？', '{name}, nǐ néng jiè wǒ liǎng bǎi kuài ma?', '{name}, tu peux me prêter deux cents ?', [
      o('我只有一百块，可以吗？', 'Wǒ zhǐ yǒu yì bǎi kuài, kěyǐ ma?', 'Je n’ai que cent, ça va ?', True, 'b'),
      o('我才有一百块。', 'Wǒ cái yǒu yì bǎi kuài.', '(mauvais mot)', fix='Ici, pour « seulement », c’est 只 : « 我只有一百块 ».')]),
-  'b': node('可以，谢谢！我下个星期还你。', 'Kěyǐ, xièxie! Wǒ xià ge xīngqī huán nǐ.', 'Oui, merci ! Je te rends ça la semaine prochaine.', [
+  'b': node('可以，谢谢！我下个星期还给你。', 'Kěyǐ, xièxie! Wǒ xià ge xīngqī huán gěi nǐ.', 'Oui, merci ! Je te rends ça la semaine prochaine.', [
      o('好的，不着急。', 'Hǎo de, bù zháojí.', 'D’accord, rien ne presse.', True, 'c'),
      o('好的，你借我。', 'Hǎo de, nǐ jiè wǒ.', 'D’accord, prête-moi.', fix='C’est lui qui va rendre l’argent. Dis : « 好的，不着急 » (rien ne presse).')]),
   'c': node('你真好！我请你喝饮料吧，你喝什么？', 'Nǐ zhēn hǎo! Wǒ qǐng nǐ hē yǐnliào ba, nǐ hē shénme?', 'Tu es gentille ! Je t’offre une boisson, tu prends quoi ?', [
@@ -1841,7 +1841,7 @@ h310_s_pashan | 周末我们去爬山吧 | zhou-mo wo-men qu pa shan ba | 1 4 3 
 h310_s_zhaopian | 我们照一张照片吧 | wo-men zhao yi zhang zhao-pian ba | 3 0 4 4 1 4 4 0 | | Prenons une photo !
 h310_s_kanzhaopian | 给你看我的照片 | gei ni kan wo de zhao-pian | 3 3 4 3 0 4 4 | 2 3 4 3 0 4 4 | Je te montre mes photos | Montre une photo de ta famille à une collègue chinoise : 给你看我的照片。
 h310_s_xiongmao | 熊猫很可爱 | xiong-mao hen ke-ai | 2 1 3 3 4 | 2 1 2 3 4 | Les pandas sont très mignons
-h310_s_niao | 树上有一只鸟 | shu-shang you yi zhi niao | 4 0 3 4 1 3 | | Il y a un oiseau dans l’arbre
+h310_s_niao | 树上有一只鸟 | shu-shang you yi-zhi niao | 4 0 3 4 1 3 | | Il y a un oiseau dans l’arbre
 h310_s_hua | 这些花真漂亮 | zhe-xie hua zhen piao-liang | 4 1 1 1 4 0 | | Ces fleurs sont vraiment belles
 h310_s_cao | 别在草上走 | bie zai cao-shang zou | 2 4 3 0 3 | | Ne marche pas sur l’herbe
 h310_s_he | 河里有鱼 | he li you yu | 2 3 3 2 | 2 2 3 2 | Il y a des poissons dans la rivière
@@ -1947,7 +1947,7 @@ h312_heiban | 黑板 | hei-ban | 1 3 | | Tableau (noir)
 h312_zuoye | 作业 | zuo-ye | 4 4 | | Devoirs
 h312_fuxi | 复习 | fu-xi | 4 2 | | Réviser
 h312_lianxi | 练习 | lian-xi | 4 2 | | S’exercer ; exercice
-h312_chengji | 成绩 | cheng-ji | 2 1 | | Résultats, notes
+h312_chengji | 成绩 | cheng-ji | 2 4 | | Résultats, notes
 h312_shuxue | 数学 | shu-xue | 4 2 | | Mathématiques
 h312_lishi | 历史 | li-shi | 4 3 | | Histoire (la matière)
 h312_tiyu | 体育 | ti-yu | 3 4 | | Sport (à l’école)
@@ -1962,7 +1962,7 @@ h312_s_xiecuo | 这个字我写错了 | zhe-ge zi wo xie-cuo le | 4 0 4 3 3 4 0 
 h312_s_xiganjing | 把手洗干净 | ba shou xi gan-jing | 3 3 3 1 4 | 2 2 3 1 4 | Lave-toi bien les mains | Après avoir travaillé avec la colle, rappelle à tes collègues : 把手洗干净。
 h312_s_fuxi | 我每天晚上复习 | wo mei-tian wan-shang fu-xi | 3 3 1 3 0 4 2 | 2 3 1 3 0 4 2 | Je révise tous les soirs
 h312_s_lianxi | 我们练习一下 | wo-men lian-xi yi-xia | 3 0 4 2 2 4 | | Exerçons-nous un peu
-h312_s_chengji | 我的成绩很好 | wo de cheng-ji hen hao | 3 0 2 1 3 3 | 3 0 2 1 2 3 | J’ai de bonnes notes
+h312_s_chengji | 我的成绩很好 | wo de cheng-ji hen hao | 3 0 2 4 3 3 | 3 0 2 4 2 3 | J’ai de bonnes notes
 h312_s_shuxue | 我女儿喜欢数学 | wo nv-er xi-huan shu-xue | 3 3 2 3 0 4 2 | 2 3 2 3 0 4 2 | Ma fille aime les maths
 h312_s_nianji | 她上三年级 | ta shang san nian-ji | 1 4 1 2 2 | | Elle est en 3e année (CE2)
 h312_s_heiban | 大家看黑板 | da-jia kan hei-ban | 4 1 4 1 3 | | Regardez tous le tableau
@@ -2000,11 +2000,11 @@ PACKS.append(dict(id='hsk3-13', file='hsk3-13-comprendre.json', branch='hsk', le
  desc='Dire que tu n’entends pas bien, demander de réexpliquer, donner ton avis, parler de la culture chinoise. 14 mots HSK 3 et 15 phrases.',
  grammar={'title': '听得懂 / 听不懂 : « arriver à… / ne pas arriver à… »',
   'explain': 'Entre le verbe et son résultat, 得 veut dire « on y arrive » et 不 « on n’y arrive pas » : 听得懂 = arriver à comprendre, 听不懂 = ne pas arriver à comprendre, 看不清楚 = ne pas voir clairement. Très utile pour dire ce qui bloque sans vexer personne.',
-  'examples': [ex('你听得懂吗？', 'Nǐ tīng de dǒng ma?', 'Tu arrives à comprendre ?'), ex('我听不清楚，声音大一点儿。', 'Wǒ tīng bu qīngchu, shēngyīn dà yìdiǎnr.', 'Je n’entends pas bien, plus fort s’il te plaît.'), ex('太远了，我看不清楚。', 'Tài yuǎn le, wǒ kàn bu qīngchu.', 'C’est trop loin, je ne vois pas bien.'), ex('这么多，今天做得完吗？', 'Zhème duō, jīntiān zuò de wán ma?', 'Autant ! On arrivera à finir aujourd’hui ?')],
+  'examples': [ex('你听得懂吗？', 'Nǐ tīng de dǒng ma?', 'Tu arrives à comprendre ?'), ex('我听不清楚，声音大一点儿。', 'Wǒ tīng bu qīngchu, shēngyīn dà yìdiǎnr.', 'Je n’entends pas bien, plus fort s’il te plaît.'), ex('太远了，我看不清楚。', 'Tài yuǎn le, wǒ kàn bu qīngchu.', 'C’est trop loin, je ne vois pas bien.'), ex('这么多，今天做不完。', 'Zhème duō, jīntiān zuò bu wán.', 'Autant ! On n’arrivera pas à finir aujourd’hui.')],
   'tip': '以为 = croire à tort (on découvre qu’on s’est trompé) : 我以为你是中国人 = je croyais que tu étais chinois (mais non). 认为 = penser, donner son avis.'},
  items=items('''
 h313_jiang | 讲 | jiang | 3 | | Expliquer, raconter
-h313_jiao | 教 | jiao | 1 | | Enseigner, apprendre à quelqu’un
+h313_jiaoshu | 教书 | jiao-shu | 1 1 | | Enseigner, faire la classe (教 = enseigner)
 h313_mingbai | 明白 | ming-bai | 2 0 | | Comprendre ; clair
 h313_liaojie | 了解 | liao-jie | 3 3 | 2 3 | Bien connaître, se renseigner
 h313_qingchu | 清楚 | qing-chu | 1 0 | | Clair, nettement
@@ -2022,7 +2022,7 @@ h313_s_tingbuqingchu | 我听不清楚 | wo ting-bu-qing-chu | 3 1 0 1 0 | | Je 
 h313_s_kanbuqingchu | 太远了，我看不清楚 | tai yuan le wo kan-bu-qing-chu | 4 3 0 3 4 0 1 0 | | C’est trop loin, je ne vois pas bien
 h313_s_shengyin | 声音大一点儿 | sheng-yin da yi-dian-r | 1 1 4 4 3 0 | | Plus fort, s’il te plaît (la voix)
 h313_s_jiangyixia | 你能再讲一下吗 | ni neng zai jiang yi-xia ma | 3 2 4 3 2 4 0 | | Tu peux réexpliquer ? | Quand ton chef explique trop vite, demande-lui : 你能再讲一下吗？
-h313_s_jiaowo | 你教我吧 | ni jiao wo ba | 3 1 3 0 | | Apprends-moi !
+h313_s_jiaozhongwen | 她教中文 | ta jiao-zhong-wen | 1 1 1 2 | | Elle enseigne le chinois
 h313_s_mingbai | 我明白你的意思 | wo ming-bai ni de yi-si | 3 2 0 3 0 4 0 | | Je comprends ce que tu veux dire
 h313_s_jide | 你还记得我吗 | ni hai ji-de wo ma | 3 2 4 0 3 0 | | Tu te souviens de moi ?
 h313_s_xiangxin | 我相信你 | wo xiang-xin ni | 3 1 4 3 | | J’ai confiance en toi
@@ -2033,7 +2033,7 @@ h313_s_liuxue | 我想去中国留学 | wo xiang qu zhong-guo liu-xue | 3 3 4 1 
 h313_s_zidian | 我查一下字典 | wo cha yi-xia zi-dian | 3 2 2 4 4 3 | | Je regarde dans le dictionnaire
 h313_s_liaojie | 我想了解一下 | wo xiang liao-jie yi-xia | 3 3 3 3 2 4 | 2 2 2 3 2 4 | Je voudrais me renseigner
 '''),
- pairs=[pair(('教', 'jiao', 1, 'enseigner'), ('叫', 'jiao', 4, 'appeler')), pair(('记', 'ji', 4, 'se souvenir'), ('几', 'ji', 3, 'combien'))],
+ pairs=[pair(('讲', 'jiang', 3, 'expliquer'), ('江', 'jiang', 1, 'fleuve')), pair(('记', 'ji', 4, 'se souvenir'), ('几', 'ji', 3, 'combien'))],
  chars=chars('''
 讲 | jiǎng | expliquer | 讠 | parole
 教 | jiāo | enseigner | 攵 | action
@@ -2052,8 +2052,8 @@ h313_s_liaojie | 我想了解一下 | wo xiang liao-jie yi-xia | 3 3 3 3 2 4 | 2
      o('听得懂。你能再讲一下最后一步吗？', 'Tīng de dǒng. Nǐ néng zài jiǎng yíxià zuìhòu yí bù ma?', 'Je comprends. Tu peux réexpliquer la dernière étape ?', True, 'c'),
      o('听懂得。', 'Tīng dǒng de.', '(mauvais ordre)', fix='得 se met au milieu : « 听得懂 ».')]),
   'c': node('没问题。我以为你用过这种机器。', 'Méi wèntí. Wǒ yǐwéi nǐ yòng guo zhè zhǒng jīqì.', 'Pas de problème. Je croyais que tu avais déjà utilisé ce genre de machine.', [
-     o('没有，这是第一次。你教我吧！', 'Méiyǒu, zhè shì dì yī cì. Nǐ jiāo wǒ ba!', 'Non, c’est la première fois. Apprends-moi !', True, 'end'),
-     o('没有，你叫我吧！', 'Méiyǒu, nǐ jiào wǒ ba!', 'Non, appelle-moi !', fix='Attention au ton : 叫 (jiào) = appeler ; 教 (jiāo) = enseigner : « 你教我吧！ »')]),
+     o('没有，这是第一次。我想学一下。', 'Méiyǒu, zhè shì dì yī cì. Wǒ xiǎng xué yíxià.', 'Non, c’est la première fois. Je veux bien apprendre.', True, 'end'),
+     o('没有，这是第一次。我想学一下吗。', 'Méiyǒu, zhè shì dì yī cì. Wǒ xiǎng xué yíxià ma.', '(un mot en trop)', fix='Ce n’est pas une question, pas de 吗 : « 我想学一下 ».')]),
   'end': node('好，我相信你很快就会了。', 'Hǎo, wǒ xiāngxìn nǐ hěn kuài jiù huì le.', 'D’accord, je suis sûr que tu sauras vite.', end=True)})]))
 
 # ---------------- HSK 3 · 14 ----------------
@@ -2212,7 +2212,7 @@ h316_s_yingxiang | 天气热会影响工作 | tian-qi re hui ying-xiang gong-zuo
 h316_s_huanjing | 这里的工作环境很好 | zhe-li de gong-zuo huan-jing hen hao | 4 3 0 1 4 2 4 3 3 | 4 3 0 1 4 2 4 2 3 | Ici, les conditions de travail sont bonnes
 h316_s_genju | 根据要求做 | gen-ju yao-qiu zuo | 1 4 1 2 4 | | Fais selon les consignes
 h316_s_zhuyao | 我主要做检查 | wo zhu-yao zuo jian-cha | 3 3 4 4 3 2 | 2 3 4 4 3 2 | Je fais surtout du contrôle
-h316_s_zuoyong | 这个机器有什么作用 | zhe-ge ji-qi you shen-me zuo-yong | 4 0 1 1 3 2 0 4 4 | | À quoi sert cette machine ?
+h316_s_zuoyong | 这个机器有什么作用 | zhe-ge ji-qi you shen-me zuo-yong | 4 0 1 4 3 2 0 4 4 | | À quoi sert cette machine ?
 '''),
  pairs=[pair(('注', 'zhu', 4, 'faire attention'), ('猪', 'zhu', 1, 'cochon')), pair(('境', 'jing', 4, 'environnement'), ('京', 'jing', 1, 'capitale (北京)'))],
  chars=chars('''
@@ -2321,7 +2321,7 @@ h318_jihu | 几乎 | ji-hu | 1 1 | | Presque
 h318_wangji | 忘记 | wang-ji | 4 4 | | Oublier
 h318_s_beitou | 我的手机被偷了 | wo de shou-ji bei tou le | 3 0 3 1 4 1 0 | | On m’a volé mon téléphone
 h318_s_beinazou | 我的伞被人拿走了 | wo de san bei ren na-zou le | 3 0 3 4 2 2 3 0 | | Quelqu’un a pris mon parapluie
-h318_s_nonghuai | 机器被他弄坏了 | ji-qi bei ta nong-huai le | 1 1 4 1 4 4 0 | | Il a cassé la machine
+h318_s_nonghuai | 机器被他弄坏了 | ji-qi bei ta nong-huai le | 1 4 4 1 4 4 0 | | Il a cassé la machine
 h318_s_turan | 突然停电了 | tu-ran ting dian le | 1 2 2 4 0 | | Tout à coup, le courant a été coupé
 h318_s_chuxian | 出现了一个问题 | chu-xian le yi ge wen-ti | 1 4 0 2 0 4 2 | | Un problème est apparu
 h318_s_faxian | 我发现少了一双 | wo fa-xian shao le yi shuang | 3 1 4 3 0 4 1 | | Je me suis aperçue qu’il manque une paire | Si tu vois qu’il manque une paire dans un carton, préviens ton chef : 我发现少了一双。
@@ -2346,13 +2346,13 @@ h318_s_zhaobudao | 我的钥匙不见了 | wo de yao-shi bu jian le | 3 0 4 0 2 
 忘 | wàng | oublier | 心 | cœur
 '''),
  convs=[conv('hsk3-telephone', 'Le téléphone disparu', '保安', 'Gardien', 'Fin de journée. Tu ne trouves plus ton téléphone. Tu vas voir le gardien chinois.', {
-  'a': node('怎么了？你看起来很着急。', 'Zěnme le? Nǐ kàn qilai hěn zháojí.', 'Qu’est-ce qui se passe ? Tu as l’air très inquiète.', [
+  'a': node('怎么了？你看起来很急。', 'Zěnme le? Nǐ kàn qilai hěn jí.', 'Qu’est-ce qui se passe ? Tu as l’air très inquiète.', [
      o('我的手机不见了，可能被人拿走了。', 'Wǒ de shǒujī bú jiàn le, kěnéng bèi rén ná zǒu le.', 'Mon téléphone a disparu, quelqu’un l’a peut-être pris.', True, 'b'),
      o('我的手机被拿走人了。', 'Wǒ de shǒujī bèi ná zǒu rén le.', '(mauvais ordre)', fix='被 + qui + action : « 被人拿走了 ».')]),
   'b': node('你是什么时候发现的？', 'Nǐ shì shénme shíhou fāxiàn de?', 'Tu t’en es aperçue quand ?', [
      o('刚才，下班的时候突然发现的。', 'Gāngcái, xià bān de shíhou tūrán fāxiàn de.', 'Tout à l’heure, en sortant du travail.', True, 'c'),
      o('刚才。我发现了下班。', 'Gāngcái. Wǒ fāxiàn le xià bān.', '(phrase pas claire)', fix='Dis : « 下班的时候发现的 » (je m’en suis aperçue à la sortie).')]),
-  'c': node('别着急。你先给你的手机打个电话。', 'Bié zháojí. Nǐ xiān gěi nǐ de shǒujī dǎ ge diànhuà.', 'Ne t’inquiète pas. Appelle d’abord ton téléphone.', [
+  'c': node('不要着急。你先给你的手机打个电话。', 'Bú yào zháojí. Nǐ xiān gěi nǐ de shǒujī dǎ ge diànhuà.', 'Ne t’inquiète pas. Appelle d’abord ton téléphone.', [
      o('好！你能借我你的手机吗？', 'Hǎo! Nǐ néng jiè wǒ nǐ de shǒujī ma?', 'D’accord ! Tu peux me prêter ton téléphone ?', True, 'end'),
      o('好！你能借你的手机我吗？', 'Hǎo! Nǐ néng jiè nǐ de shǒujī wǒ ma?', '(mauvais ordre)', fix='借 + moi + la chose : « 你能借我你的手机吗？ »')]),
   'end': node('当然可以。你听！其实没被偷，在桌子下面！', 'Dāngrán kěyǐ. Nǐ tīng! Qíshí méi bèi tōu, zài zhuōzi xiàmian!', 'Bien sûr. Écoute ! En fait, il n’a pas été volé : il est sous la table !', end=True)})]))
@@ -2423,14 +2423,14 @@ PACKS.append(dict(id='hsk3-20', file='hsk3-20-avenir.json', branch='hsk', level=
  desc='Faire des efforts, améliorer ton niveau, saisir ta chance, décider : parler de ton projet de devenir cheffe d’équipe. 11 mots HSK 3 et 16 phrases.',
  grammar={'title': '为了 + but : « pour… »',
   'explain': '为了 + but se met au début de la phrase : 为了升职，我努力学汉语 = pour avoir une promotion, j’apprends le chinois. 为 + personne = « pour quelqu’un » : 我为家人工作.',
-  'examples': [ex('为了升职，我努力学汉语。', 'Wèile shēngzhí, wǒ nǔlì xué Hànyǔ.', 'Pour avoir une promotion, j’apprends le chinois avec ardeur.'), ex('为了健康，我每天锻炼。', 'Wèile jiànkāng, wǒ měitiān duànliàn.', 'Pour ma santé, je fais du sport chaque jour.'), ex('我为我的家人工作。', 'Wǒ wèi wǒ de jiārén gōngzuò.', 'Je travaille pour ma famille.'), ex('她认真地检查每一双鞋。', 'Tā rènzhēn de jiǎnchá měi yì shuāng xié.', 'Elle contrôle chaque paire avec soin.')],
+  'examples': [ex('为了升职，我努力学汉语。', 'Wèile shēngzhí, wǒ nǔlì xué Hànyǔ.', 'Pour avoir une promotion, j’apprends le chinois avec ardeur.'), ex('为了健康，我每天锻炼。', 'Wèile jiànkāng, wǒ měitiān duànliàn.', 'Pour ma santé, je fais du sport chaque jour.'), ex('我为我的家人工作。', 'Wǒ wèi wǒ de jiārén gōngzuò.', 'Je travaille pour ma famille.'), ex('我们一步步地来。', 'Wǒmen yíbùbù de lái.', 'Allons-y pas à pas.')],
   'tip': '地 (de) se met entre un adjectif et un verbe : 认真地检查 = contrôler sérieusement, 慢慢地说 = parler lentement. 得 (de) se met après le verbe : 说得很好.'},
  items=items('''
 h320_weile | 为了 | wei-le | 4 0 | | Pour, afin de
 h320_wei | 为 | wei | 4 | | Pour (quelqu’un)
 h320_renzhen | 认真 | ren-zhen | 4 1 | | Sérieux, consciencieux
 h320_nuli | 努力 | nu-li | 3 4 | | Faire des efforts
-h320_de | 地 | de | 0 | | (entre un adjectif et un verbe : 认真地检查)
+h320_yibubude | 一步步地 | yi-bu-bu-de | 2 4 4 0 | | Pas à pas (地 relie un mot au verbe qui suit)
 h320_tigao | 提高 | ti-gao | 2 1 | | Améliorer, augmenter
 h320_shuiping | 水平 | shui-ping | 3 2 | | Niveau
 h320_jihui | 机会 | ji-hui | 1 4 | | Occasion, chance
@@ -2440,7 +2440,7 @@ h320_bixu | 必须 | bi-xu | 4 1 | | Devoir absolument
 h320_s_weile | 为了升职，我努力学汉语 | wei-le sheng-zhi wo nu-li xue Han-yu | 4 0 1 2 3 3 4 2 4 3 | 4 0 1 2 2 3 4 2 4 3 | Pour avoir une promotion, j’apprends le chinois
 h320_s_wei | 我为我的家人工作 | wo wei wo de jia-ren gong-zuo | 3 4 3 0 1 2 1 4 | | Je travaille pour ma famille
 h320_s_renzhen | 她工作很认真 | ta gong-zuo hen ren-zhen | 1 1 4 3 4 1 | | Elle travaille très sérieusement
-h320_s_renzhende | 请认真地检查 | qing ren-zhen de jian-cha | 3 4 1 0 3 2 | | Contrôle avec soin, s’il te plaît
+h320_s_yibubude | 我们一步步地来 | wo-men yi-bu-bu-de lai | 3 0 2 4 4 0 2 | | Allons-y pas à pas
 h320_s_nuli | 我会更努力 | wo hui geng nu-li | 3 4 4 3 4 | | Je vais faire encore plus d’efforts
 h320_s_tigao | 我想提高汉语水平 | wo xiang ti-gao Han-yu shui-ping | 3 3 2 1 4 3 3 2 | 2 3 2 1 4 2 3 2 | Je veux améliorer mon niveau de chinois
 h320_s_shuiping | 你的水平越来越高了 | ni de shui-ping yue lai yue gao le | 3 0 3 2 4 2 4 1 0 | | Ton niveau est de plus en plus élevé
@@ -3316,7 +3316,7 @@ HSK3 = '''阿姨 啊 矮 爱好 安静 把 班 搬 办法 办公室 半 帮忙 �
 HSK3_AILLEURS = ('办法', '饱', '菜单', '迟到', '饿', '发', '发烧', '感冒', '护照', '检查', '脚', '经理', '渴', '筷子', '面包', '请假',
                  '生气', '舒服', '双', '司机', '疼', '甜', '同事', '完成', '碗', '万', '香蕉', '小心', '站', '张', '自行车')
 # Mot HSK 3 enseigné dans un mot plus long, pour la bonne lecture ou pour la voix (还 huán, 长 zhǎng, 只 zhǐ…).
-HSK3_DANS = {'还': '还钱', '长': '长大', '只': '只有', '种': '这种', '花': '花钱'}
+HSK3_DANS = {'还': '还钱', '长': '长大', '只': '只有', '种': '这种', '花': '花钱', '教': '教书', '地': '一步步地'}
 
 if __name__ == '__main__':
     # Version dépôt : régénère les chapitres sans jamais toucher à packs/packs.json.

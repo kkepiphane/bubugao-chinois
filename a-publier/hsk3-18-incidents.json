@@ -188,7 +188,7 @@
    "p": "ji-qi bei ta nong-huai le",
    "t": [
     1,
-    1,
+    4,
     4,
     1,
     4,
@@ -475,8 +475,8 @@
    "start": "a",
    "nodes": {
     "a": {
-     "h": "怎么了？你看起来很着急。",
-     "p": "Zěnme le? Nǐ kàn qilai hěn zháojí.",
+     "h": "怎么了？你看起来很急。",
+     "p": "Zěnme le? Nǐ kàn qilai hěn jí.",
      "fr": "Qu’est-ce qui se passe ? Tu as l’air très inquiète.",
      "o": [
       {
@@ -515,8 +515,8 @@
      ]
     },
     "c": {
-     "h": "别着急。你先给你的手机打个电话。",
-     "p": "Bié zháojí. Nǐ xiān gěi nǐ de shǒujī dǎ ge diànhuà.",
+     "h": "不要着急。你先给你的手机打个电话。",
+     "p": "Bú yào zháojí. Nǐ xiān gěi nǐ de shǒujī dǎ ge diànhuà.",
      "fr": "Ne t’inquiète pas. Appelle d’abord ton téléphone.",
      "o": [
       {

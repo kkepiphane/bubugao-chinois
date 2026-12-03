@@ -263,20 +263,28 @@
    "st": 0
   },
   {
-   "id": "h308_s_huanqian",
-   "h": "我明天还你钱",
-   "p": "wo ming-tian huan ni qian",
+   "id": "h308_s_huangei",
+   "h": "我明天还给你",
+   "p": "wo ming-tian huan gei ni",
    "t": [
     3,
     2,
     1,
     2,
     3,
-    2
+    3
    ],
-   "fr": "Je te rends l’argent demain",
+   "fr": "Je te le rends demain",
    "st": 0,
-   "m": "Si tu empruntes à une collègue, rassure-la : 我明天还你钱。"
+   "s": [
+    3,
+    2,
+    1,
+    2,
+    2,
+    3
+   ],
+   "m": "Si tu empruntes de l’argent à une collègue, rassure-la : 我明天还给你。"
   },
   {
    "id": "h308_s_cai",
@@ -547,8 +555,8 @@
      ]
     },
     "b": {
-     "h": "可以，谢谢！我下个星期还你。",
-     "p": "Kěyǐ, xièxie! Wǒ xià ge xīngqī huán nǐ.",
+     "h": "可以，谢谢！我下个星期还给你。",
+     "p": "Kěyǐ, xièxie! Wǒ xià ge xīngqī huán gěi nǐ.",
      "fr": "Oui, merci ! Je te rends ça la semaine prochaine.",
      "o": [
       {
