@@ -259,6 +259,14 @@ svg.mys .inkin{animation:inkin .45s ease-out}
 .sp.on{background:var(--flame-soft);color:var(--flame)} .sp.on .icon{width:20px;height:20px}
 .sp.gel{background:var(--frost);color:var(--frost-ink)}
 .sp.auj{background:transparent;border:2px dashed var(--muted)}
+.dic-q{text-align:center;padding:18px;display:flex;flex-direction:column;align-items:center;gap:6px}
+.dic-q .zh{font-size:46px;line-height:1.15}
+.dic-in{width:100%;min-height:52px;border-radius:14px;border:2px solid var(--line);background:var(--surface);color:var(--ink);padding:0 14px;font:700 20px var(--f-body);text-align:center}
+.dic-in:focus{outline:none;border-color:var(--accent)}
+.dic-syl{display:flex;gap:6px;justify-content:center;flex-wrap:wrap}
+.dic-syl span{padding:4px 10px;border-radius:999px;font-weight:800;font-size:14px}
+.dic-syl .ok{background:var(--good-soft);color:var(--good)} .dic-syl .ton{background:var(--gold-soft);color:var(--gold)} .dic-syl .ko{background:var(--bad-soft);color:var(--bad)}
+.dic-chart{width:100%;height:120px;display:block}
 .cal i.gel{background:var(--frost)}
 .cal{display:grid;grid-template-rows:repeat(7,1fr);grid-auto-flow:column;grid-auto-columns:1fr;gap:3px}
 .cal i{aspect-ratio:1;border-radius:3px;background:var(--surface-2);position:relative}
@@ -371,7 +379,7 @@ function pyHTML(p){return esc(p).split(/(\s+)/).map(w=>/\s/.test(w)||!w?w:splitS
 let DATA=null,TRAITS=null;const BYC={};
 const KEY='zizi.v1';
 function fresh(){return{v:1,name:'',perDay:5,dur:10,chars:{},hist:[],xp:0,streak:0,best:0,lastDay:null,jokers:2,jokerMonth:today().slice(0,7),days:{},lastSessionDay:null,sessions:0,read:{},lastBackup:null,milestones:{},
-  games:{},q:null,qDays:0,stamps:{},exams:[],stats:{},mins:0,badges:{},seals:{},week:null,weeksWon:0};}
+  games:{},q:null,qDays:0,stamps:{},dictee:{},exams:[],stats:{},mins:0,badges:{},seals:{},week:null,weeksWon:0};}
 function load(){try{const r=localStorage.getItem(KEY);if(r){const o=JSON.parse(r);if(o&&o.v===1)return Object.assign(fresh(),o);}}catch(e){}return null;}
 function save(){try{localStorage.setItem(KEY,JSON.stringify(S));}catch(e){}}
 let S=load()||fresh();
@@ -501,6 +509,95 @@ function makeWriter(id,c,opts){
   writers[id]=w;return w;
 }
 
+/* DICTEE:DEBUT — compare le pinyin tapé à la bonne réponse. Fonction pure, identique dans Bùbùgāo et Zìzì,
+   testée par scripts/test_dictee.js. On accepte les accents (xièxie) ou les chiffres (xie4 xie5) ;
+   ü s'écrit ü, v ou u: ; le ton neutre s'écrit sans rien, 0 ou 5. */
+function lirePinyin(txt){
+  const M={'ā':'a1','á':'a2','ǎ':'a3','à':'a4','ē':'e1','é':'e2','ě':'e3','è':'e4','ī':'i1','í':'i2','ǐ':'i3','ì':'i4',
+    'ō':'o1','ó':'o2','ǒ':'o3','ò':'o4','ū':'u1','ú':'u2','ǔ':'u3','ù':'u4','ǖ':'v1','ǘ':'v2','ǚ':'v3','ǜ':'v4','ü':'v0'};
+  const out=[];
+  for(const c of String(txt||'').toLowerCase().normalize('NFC').replace(/u:/g,'v')){
+    if(M[c])out.push({l:M[c][0],t:+M[c][1]||null});
+    else if(/[a-z]/.test(c))out.push({l:c,t:null});
+    else if(/[0-5]/.test(c)&&out.length)out[out.length-1].d=+c;
+    else if(out.length)out[out.length-1].fin=true;          // espace, tiret, apostrophe : fin de syllabe
+  }
+  return out;
+}
+/* syllabes : ['xie','xie'] (lettres sans ton, ü écrit v) ; permis : tons acceptés par syllabe, ex. [[4],[0]] (0 = neutre).
+   → {ok, syl:[{lettres, ton}], extra} : pour chaque syllabe, lettres justes ? ton juste ? */
+function comparePinyin(tape,syllabes,permis){
+  const u=lirePinyin(tape),res=[];let i=0,perdu=false;
+  const groupes=[];let g=[];u.forEach(x=>{g.push(x);if(x.fin){groupes.push(g);g=[];}});if(g.length)groupes.push(g);
+  const parGroupe=groupes.length===syllabes.length&&syllabes.length>1;   // syllabes séparées par des espaces : on compare une à une
+  syllabes.forEach((s,k)=>{
+    const L=parGroupe?groupes[k]:u.slice(i,i+s.length);
+    const lettres=!perdu&&L.length===s.length&&L.every((x,j)=>x.l===s[j]);
+    let ton=null;L.forEach(x=>{if(x.t)ton=x.t;if(x.d!=null)ton=x.d;});
+    ton=ton==null||ton===5?0:ton;
+    if(!parGroupe){if(lettres)i+=s.length;else perdu=true;}
+    res.push({lettres,ton:lettres&&(permis[k]||[]).includes(ton)});
+  });
+  const extra=parGroupe?false:i<u.length;
+  return{ok:!extra&&res.every(r=>r.lettres&&r.ton),syl:res,extra};
+}
+/* DICTEE:FIN */
+function dicSemaines(){const D=S.dictee||{},L=D.log||[],out=[];
+  for(let w=7;w>=0;w--){const fin=jourIl(w*7),deb=jourIl(w*7+6),a=dkey(deb),b=dkey(fin),x=L.filter(e=>e.d>=a&&e.d<=b),s=k=>{const n=x.reduce((t,e)=>t+(e[k]?e[k][1]:0),0);return n?Math.round(100*x.reduce((t,e)=>t+(e[k]?e[k][0]:0),0)/n):null;};
+    out.push({py:s('py'),hz:s('hz'),lab:deb.getDate()+'/'+(deb.getMonth()+1)});}
+  return out;}
+function dicChartHTML(){const W=dicSemaines(),bw=14,gap=10,x0=6;let g='';
+  W.forEach((w,i)=>{const x=x0+i*(2*bw+gap+6);[['py','var(--accent)'],['hz','var(--gold)']].forEach(([k,c],j)=>{const v=w[k];
+      g+=v==null?`<rect x="${x+j*(bw+2)}" y="96" width="${bw}" height="2" fill="var(--line)"/>`:`<rect x="${x+j*(bw+2)}" y="${98-v*.9}" width="${bw}" height="${Math.max(2,v*.9)}" rx="3" fill="${c}"><title>${v} %</title></rect>`;});
+    g+=`<text x="${x+bw+1}" y="114" text-anchor="middle" font-size="9" fill="var(--muted)">${w.lab}</text>`;});
+  return `<svg class="dic-chart" viewBox="0 0 ${x0*2+8*(2*bw+gap+6)} 118" role="img" aria-label="Réussite de la dictée, semaine par semaine">${g}</svg>
+   <div class="row small" style="gap:14px"><span><b style="color:var(--accent)">■</b> pinyin → caractères</span><span><b style="color:var(--gold)">■</b> caractères → pinyin</span></div>`;}
+/* ---------- Atelier dictée 听写 : pinyin → caractère (écrit au doigt, de mémoire) et caractère → pinyin (clavier normal) ---------- */
+const dicD=()=>S.dictee||(S.dictee={});
+const dicLettres=x=>lirePinyin(x.p).map(o=>o.l).join('');
+function startDictee(){
+  const pool=known().filter(x=>TRAITS&&TRAITS[x.c]);if(pool.length<5){toast('Apprends d’abord au moins 5 caractères : la dictée se fait sur ce que tu connais.');return;}
+  const P=dicD().pieges||{},now=Date.now();
+  const pick=shuffle(pool.slice()).sort((a,b)=>(P[b.c]||0)-(P[a.c]||0)||retention(skState(a.c,'ecrit'),now)-retention(skState(b.c,'ecrit'),now)).slice(0,Math.min(18,pool.length));
+  ui.dic={qs:shuffle(pick).slice(0,10).map((x,i)=>({mode:i%2?'hz':'py',c:x.c})),i:0,stage:'q'};render();window.scrollTo(0,0);
+}
+function dicAnswer(ok){const D=ui.dic,q=D.qs[D.i],P=dicD().pieges=dicD().pieges||{};q.ok=ok;
+  if(ok){if(P[q.c])P[q.c]--;if(!P[q.c])delete P[q.c];}else P[q.c]=(P[q.c]||0)+1;
+  grade(q.c,q.mode==='py'?'ecrit':'son',ok);if(ok)addXP(q.mode==='py'?15:5);buzz(ok?18:[40,60,40]);say(BYC[q.c].a);save();render();}
+function dicEnd(){const D=ui.dic,c=m=>{const q=D.qs.filter(x=>x.mode===m);return[q.filter(x=>x.ok).length,q.length];},e={d:today(),py:c('py'),hz:c('hz')};
+  const d=dicD();(d.log=d.log||[]).push(e);if(d.log.length>400)d.log=d.log.slice(-400);(d.days=d.days||{})[e.d]=1;
+  D.score=e.py[0]+e.hz[0];if(D.score===D.qs.length)flags().dic10=1;markActive();save();D.stage='end';render();window.scrollTo(0,0);}
+function dicFeedback(q){const x=BYC[q.c];
+  return `<div class="feedback ${q.ok?'ok':'bad'}" role="status"><span class="verdict">${q.ok?rnd(['Exact !','Bravo !','对了！ Duì le !']):'Pas tout à fait'}</span>
+   ${q.mode==='hz'&&q.cmp?`<div class="dic-syl">${q.cmp.syl.map(s=>`<span class="${s.lettres&&s.ton?'ok':s.lettres?'ton':'ko'}">${s.lettres&&s.ton?'✓':s.lettres?'le ton est faux':'la syllabe est fausse'}</span>`).join('')}</div>`:''}
+   <div class="row" style="flex-wrap:nowrap"><div class="grow"><span class="zh" style="font-size:30px">${esc(q.c)}</span> <b>${pyHTML(x.p)}</b><br><span>${esc(x.m)}</span></div><button class="playmini" data-act="say" data-t="${esc(x.a)}" aria-label="Réécouter">${ICON.play}</button></div>
+   <button class="btn ${q.ok?'primary':''} block" data-act="dicnext">Continuer</button></div>`;}
+function renderDictee(){const D=ui.dic,n=D.qs.length;
+  const top=`<div class="topbar"><button class="xbtn" data-act="dicquit" aria-label="Quitter la dictée">${ICON.x}</button><div class="prog"><i style="width:${(D.stage==='end'?1:D.i/n)*100}%"></i></div><span class="small muted">${D.stage==='end'?n:D.i+1}/${n}</span></div>`;
+  if(D.stage==='end'){const p=D.qs.filter(x=>x.mode==='py'),h=D.qs.filter(x=>x.mode==='hz');
+    return `<main class="screen" style="padding-bottom:40px">${top}<div class="end-hero"><span class="zh">${D.score===n?'太棒了！':D.score>=n*.7?'很好！':'加油！'}</span><h1>Dictée : ${D.score} sur ${n}</h1><p class="muted">${D.score===n?'Dictée parfaite !':'Les caractères ratés reviendront dans tes prochaines dictées.'}</p></div>
+     <div class="kpis" style="grid-template-columns:1fr 1fr"><div class="stat"><b>${p.filter(x=>x.ok).length}/${p.length}</b><span>pinyin → caractère</span></div><div class="stat"><b>${h.filter(x=>x.ok).length}/${h.length}</b><span>caractère → pinyin</span></div></div>
+     <button class="btn primary block" data-act="dicprog">Voir mon évolution</button><button class="btn block" data-act="dicquit">Terminer</button></main>`;}
+  const q=D.qs[D.i],x=BYC[q.c];
+  if(q.mode==='py')return `<main class="lesson">${top}<span class="sec-tag">Dictée · pinyin → caractère</span><p class="q-title">Écris ce caractère de mémoire, au doigt.</p>
+   <div class="card dic-q"><span class="py" style="font-size:28px">${pyHTML(x.p)}</span><span class="small muted">${esc(x.m)}</span><button class="playmini" data-act="say" data-t="${esc(x.a)}" aria-label="Écouter">${ICON.play}</button></div>
+   ${boxHTML('hw-dic',writerSize())}<p class="small muted" id="wstat" style="text-align:center">${q.ok!=null?'':'Après 3 erreurs sur un trait, Zìzì te le montre.'}</p>
+   ${q.ok!=null?dicFeedback(q):`<button class="btn ghost block" data-act="dicnone">Je ne sais pas</button>`}</main>`;
+  return `<main class="lesson">${top}<span class="sec-tag">Dictée · caractère → pinyin</span><p class="q-title">Écris le pinyin de ce caractère, avec le ton.</p>
+   <div class="card dic-q"><span class="zh" style="font-size:64px">${esc(q.c)}</span></div>
+   <form id="dicform" class="stack sm" autocomplete="off"><input id="dicin" class="dic-in" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="ex. hao3" value="${esc(q.tape||'')}" ${q.ok!=null?'disabled':''} aria-label="Ton pinyin">
+    <p class="tiny muted" style="text-align:center">Ton en chiffre (hao3) ou avec l’accent (hǎo). « ü » : v.</p>${q.ok!=null?'':`<button class="btn primary block" type="submit">Vérifier</button>`}</form>
+   ${q.ok!=null?dicFeedback(q):''}</main>`;
+}
+function dicMount(){const D=ui.dic;if(!D||D.stage!=='q')return;const q=D.qs[D.i];
+  if(q.mode==='hz'){const f=document.getElementById('dicin');if(f&&!f.disabled)f.focus();return;}
+  if(q.ok!=null){makeWriter('hw-dic',q.c,{showCharacter:true,showOutline:false,strokeColor:q.ok?css('--good'):css('--bad')});return;}
+  const w=makeWriter('hw-dic',q.c,{showCharacter:false,showOutline:false,showHintAfterMisses:3,highlightOnComplete:true});
+  if(!w){dicAnswer(true);return;}
+  w.quiz({onMistake:()=>{const e=document.getElementById('wstat');if(e)e.textContent='Pas tout à fait : essaie encore.';},
+    onCorrectStroke:d=>{const e=document.getElementById('wstat');if(e)e.textContent=`Trait ${d.strokeNum+1} sur ${BYC[q.c].n_strokes} ✓`;},
+    onComplete:s=>{if(ui.dic&&ui.dic.qs[ui.dic.i]===q&&q.ok==null)setTimeout(()=>dicAnswer(s.totalMistakes<=3),500);}});
+}
 /* ============================================================
    LE ROULEAU 卷 : 20 caractères par page, écrits en colonnes de droite à gauche.
    Un caractère qu'on ne révise plus pâlit ; la séance le repasse à l'encre.
@@ -840,6 +937,8 @@ const SEALS=[
  {id:'main',fam:'Écriture',ch:'稳',c:'gold',nm:'Main sûre',court:'5 de suite',desc:'5 tracés parfaits de suite.',prog:()=>[stats().perfRun||0,5,'de suite'],test:()=>(stats().perfRunBest||0)>=5},
  ...Object.entries(GSEUILS).flatMap(([id,G])=>G.s.map((n,i)=>({id:'g_'+id+'_'+i,fam:'Défis chronométrés',ch:GAMES.find(x=>x.id===id).zh.slice(0,1),c:MCOL[i],nm:gT(id)+' · '+MEDAL[i],court:{eclair:'éclair',sprint:'sprint',mystere:'mystère',cles:'clés'}[id]+' '+MEDAL[i],
    desc:G.v==='t'?'Les 20 caractères du sprint en '+n+' secondes ou moins.':n+' '+G.u+' à « '+gT(id)+' ».',test:()=>gameMedal(id,gameVal(id))>i}))),
+ {id:'dic7',fam:'Défis chronométrés',ch:'听',c:'jade',nm:'Sept dictées',court:'7 dictées',desc:'Une dictée faite 7 jours différents.',test:()=>Object.keys(dicD().days||{}).length>=7},
+ {id:'dic10',fam:'Défis chronométrés',ch:'写',c:'gold',nm:'Dictée parfaite',court:'10 / 10',desc:'10 sur 10 à une dictée.',test:()=>!!flags().dic10},
  {id:'week',fam:'Défis chronométrés',ch:'星',c:'jade',nm:'Défi de la semaine',court:'semaine',desc:'Un défi de la semaine relevé.',test:()=>(S.weeksWon||0)>=1},
  {id:'week4',fam:'Défis chronométrés',ch:'恒',c:'gold',nm:'Quatre semaines relevées',court:'4 semaines',desc:'4 défis de la semaine relevés.',prog:()=>[S.weeksWon||0,4,'semaines'],test:()=>(S.weeksWon||0)>=4},
  ...[[1,'卷','r'],[5,'册','jade'],[11,'典','gold']].map(([n,ch,c])=>({id:'pg'+n,fam:'Rouleau et lectures',ch,c,nm:n===1?'Première page du rouleau':n===11?'Le rouleau complet':n+' pages du rouleau',court:n===11?'rouleau':n+' page'+(n>1?'s':''),desc:n===11?'Les 11 pages du rouleau écrites.':n+' page'+(n>1?'s':'')+' du rouleau terminée'+(n>1?'s':'')+'.',prog:()=>[pagesDone(),n,'pages'],test:()=>pagesDone()>=n})),
@@ -922,6 +1021,7 @@ function render(){
   if(!DATA){return;}
   if(ui.sess)return renderSession();
   if(ui.game){app.innerHTML=renderGame();return;}
+  if(ui.dic){app.innerHTML=renderDictee();dicMount();return;}
   if(ui.exam&&ui.exam.stage!=='intro'){app.innerHTML=renderExam();return;}
   // sceaux gagnés depuis la dernière fois : enregistrés avant de dessiner, fêtés juste après
   const nw=newBadges();if(nw.length)ui.sealQ=(ui.sealQ||[]).concat(nw);
@@ -947,6 +1047,7 @@ function renderHome(){
   <div class="hello"><div class="stack sm"><span class="zh muted">字字珠玑 · zìzì zhūjī</span><h1>${S.name?esc(S.name)+', un':'Un'} caractère après l’autre</h1></div>
    <div class="stack sm" style="align-items:flex-end"><span class="flame" title="Jours de suite">${ICON.flame}${streakAlive()}</span><button class="playmini" data-act="settings" aria-label="Réglages">${ICON.gear}</button></div></div>
   ${S.sessions?`<section class="card stack sm" aria-label="Ta série">${serieHTML()}</section>`:''}
+  ${knownCount()>=5?(()=>{const f=!!(dicD().days||{})[today()];return `<section class="card row" style="flex-wrap:nowrap"><div class="grow"><b>Dictée du jour 听写</b><br><span class="small muted">${f?'Faite aujourd’hui ✓ · tu peux en refaire une':'10 caractères : écrire de mémoire, et retrouver le pinyin'}</span></div><button class="btn sm ${f?'':'primary'}" data-act="dictee">${f?'Encore':'Commencer'}</button></section>`;})():''}
   <button class="card" data-act="tab" data-k="prog" style="text-align:left;cursor:pointer;width:100%">${rankBlock()}</button>
   ${!S.sessions?`<div class="welcome"><b>Bienvenue dans Zìzì 字字 !</b><ol><li>Choisis le temps que tu as : 5, 10 ou 15 minutes.</li><li>Chaque jour, de nouveaux caractères : tu regardes, tu traces au doigt, tu révises.</li><li>Un défi et 3 quêtes chaque jour pour gagner des points et monter de niveau.</li></ol></div>`:''}
   ${done?(()=>{const Q=planSession('plus'),nt=newToday();return `<div class="cta done"><span class="label">Séance du jour faite ${ICON.check}</span><h2>On continue ?</h2>
@@ -1086,6 +1187,9 @@ function renderProg(){
   <div class="kpis"><div class="stat"><b>${kn}</b><span>caractères appris</span></div><div class="stat"><b>${anch}</b><span>bien ancrés</span></div><div class="stat"><b>${h.length?pct(avg(h)):0}%</b><span>de réussite récente</span></div>
    <div class="stat"><b>${serie().best}</b><span>meilleure série de jours</span></div><div class="stat"><b>${S.mins||0}</b><span>minutes d’étude</span></div><div class="stat"><b>${stats().perfect||0}</b><span>tracés parfaits</span></div></div>
   <section class="card stack sm"><span class="label">Ta série</span>${serieHTML()}</section>
+  <section class="card stack sm" aria-label="Atelier dictée"><div class="row between"><span class="label">Atelier dictée 听写</span><button class="btn primary sm" data-act="dictee">Dictée</button></div>
+   ${(dicD().log||[]).length?dicChartHTML():'<p class="small muted">Fais ta première dictée : tu verras ici ta réussite semaine après semaine, dans les deux sens.</p>'}
+   ${(()=>{const P=dicD().pieges||{},L=Object.keys(P).filter(c=>BYC[c]).sort((a,b)=>P[b]-P[a]).slice(0,5);return L.length?`<span class="label">Tes pièges</span><div class="row">${L.map(c=>`<span class="badge"><span class="zh" style="font-size:18px">${esc(c)}</span> ${pyHTML(BYC[c].p)} · ${P[c]}×</span>`).join('')}</div>`:'';})()}</section>
   <section class="card stack sm"><div class="row between"><span class="label">12 dernières semaines</span><span class="tiny muted">● = 3 quêtes réussies</span></div>${calHTML()}
    <p class="small muted">${eta?`À ton rythme (${Math.round(perDay*7)} caractères par semaine), tu finiras le mur vers ${M[eta.getMonth()]} ${eta.getFullYear()}.`:kn>=N?'Tout le mur est appris !':'Fais quelques séances : on calculera quand tu finiras le mur.'}</p></section>
   ${carnetHTML()}
@@ -1252,6 +1356,11 @@ async function doBackup(){
 const ACT={
  installok:()=>{S.installHelp='non';save();render();},
  install:async()=>{if(!deferredInstall)return;try{deferredInstall.prompt();await deferredInstall.userChoice;}catch(e){}deferredInstall=null;render();},
+ dictee:()=>{closeSheet();startDictee();},
+ dicnone:()=>{const q=ui.dic.qs[ui.dic.i];if(q.ok==null)dicAnswer(false);},
+ dicnext:()=>{const D=ui.dic;if(D.i>=D.qs.length-1)return dicEnd();D.i++;render();window.scrollTo(0,0);const q=D.qs[D.i];if(q.mode==='py')say(BYC[q.c].a);},
+ dicquit:()=>{ui.dic=null;render();window.scrollTo(0,0);},
+ dicprog:()=>{ui.dic=null;ui.tab='prog';render();setTimeout(()=>{const e=document.querySelector('[aria-label="Atelier dictée"]');if(e)e.scrollIntoView();},50);},
  tab:d=>{ui.tab=d.k;ui.reader=null;if(ui.exam&&ui.exam.stage==='intro'&&d.k!=='hsk')ui.exam=null;render();window.scrollTo(0,0);},
  mur:d=>{ui.murMode=d.m;render();},
  page:d=>{ui.page=+d.p;render();},
@@ -1320,6 +1429,8 @@ document.addEventListener('input',e=>{
   if(e.target.id==='wq'){ui.wallQ=e.target.value;const pos=e.target.selectionStart;render();const n=document.getElementById('wq');if(n){n.focus();try{n.setSelectionRange(pos,pos);}catch(_){}}}
   if(e.target.id==='nm'){S.name=e.target.value.trim();save();}
 });
+document.addEventListener('submit',e=>{if(e.target.id!=='dicform')return;e.preventDefault();const D=ui.dic;if(!D)return;const q=D.qs[D.i],x=BYC[q.c],v=document.getElementById('dicin').value;
+  if(!v.trim()){toast('Écris ta réponse d’abord.');return;}q.tape=v;q.cmp=comparePinyin(v,[dicLettres(x)],[[x.t]]);dicAnswer(q.cmp.ok);});
 document.addEventListener('change',e=>{
   if(e.target.id==='restorefile'&&e.target.files&&e.target.files[0]){const r=new FileReader();r.onload=()=>{try{const o=JSON.parse(r.result);if(!o||o.app!=='zizi'||!o.state||o.state.v!==1)throw 0;ui.pendingRestore=o;openSettings();}catch(_){toast('Ce fichier n’est pas une sauvegarde Zìzì.');}};r.readAsText(e.target.files[0]);e.target.value='';}
 });

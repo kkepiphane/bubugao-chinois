@@ -162,6 +162,14 @@ input:focus,select:focus{outline:3px solid var(--accent-soft);border-color:var(-
 .sp.on{background:var(--flame-soft);color:var(--flame)} .sp.on .icon{width:20px;height:20px}
 .sp.gel{background:var(--frost);color:var(--frost-ink)}
 .sp.auj{background:transparent;border:2px dashed var(--muted)}
+.dic-q{text-align:center;padding:18px;display:flex;flex-direction:column;align-items:center;gap:6px}
+.dic-q .zh{font-size:46px;line-height:1.15}
+.dic-in{width:100%;min-height:52px;border-radius:14px;border:2px solid var(--line);background:var(--surface);color:var(--ink);padding:0 14px;font:700 20px var(--f-body);text-align:center}
+.dic-in:focus{outline:none;border-color:var(--accent)}
+.dic-syl{display:flex;gap:6px;justify-content:center;flex-wrap:wrap}
+.dic-syl span{padding:4px 10px;border-radius:999px;font-weight:800;font-size:14px}
+.dic-syl .ok{background:var(--good-soft);color:var(--good)} .dic-syl .ton{background:var(--gold-soft);color:var(--gold)} .dic-syl .ko{background:var(--bad-soft);color:var(--bad)}
+.dic-chart{width:100%;height:120px;display:block}
 .stair{width:100%;display:block}
 .stair .st{fill:none;stroke:var(--line);stroke-width:1}
 .stair .st.on{fill:var(--accent);stroke:none}
@@ -819,7 +827,7 @@ const KEY='bubugao.v1';
 function fresh(){return {v:1,name:'',goal:0,onboarded:false,created:Date.now(),
   profile:{ecoute:.5,tons:.5,vocab:.5,parole:.5},items:{},hist:[],xp:0,
   streak:0,best:0,lastDay:null,jokers:2,jokerMonth:today().slice(0,7),days:{},
-  lastSessionDay:null,sessions:0,mission:null,missionsDone:0,convDone:{},voice:{},demo:false,seenPacks:{},grammarSeen:{},focusPack:null,branch:'travail',chars:{},tests:[],lastBackup:null,duree:30,vibre:true,sosTel:'',exams:[],seals:{},defis:{},week:null,weeksWon:0,flags:{}};}
+  lastSessionDay:null,sessions:0,mission:null,missionsDone:0,convDone:{},voice:{},demo:false,seenPacks:{},grammarSeen:{},focusPack:null,branch:'travail',chars:{},tests:[],lastBackup:null,duree:30,vibre:true,sosTel:'',exams:[],seals:{},defis:{},week:null,weeksWon:0,flags:{},dictee:{}};}
 function load(){try{const r=localStorage.getItem(KEY);if(r){const o=JSON.parse(r);if(o&&o.v===1)return Object.assign(fresh(),o);}}catch(e){}return null;}
 function save(){try{localStorage.setItem(KEY,JSON.stringify(S));}catch(e){}}
 let S=load()||fresh();
@@ -1415,6 +1423,7 @@ function convPick(cs,i){
 function render(){
   if(ui.sos)return app.innerHTML=renderSOS();
   if(ui.defi)return app.innerHTML=renderDefi();
+  if(ui.dic){app.innerHTML=renderDictee();const f=document.getElementById('dicin');if(f&&!f.disabled)f.focus();return;}
   if(ui.exam)return app.innerHTML=renderExam(),examAfter();
   if(ui.sess)return renderSession();
   if(!S.onboarded)return renderOnboard();
@@ -1622,6 +1631,8 @@ const SEALS=[
  {id:'perfect',fam:'Rares',ch:'全',c:'r',nm:'Séance parfaite',court:'100 %',desc:'Une séance d’au moins 10 questions sans aucune erreur.',test:()=>!!(S.flags||{}).perfect},
  {id:'early',fam:'Rares',ch:'早',c:'gold',nm:'Lève-tôt',court:'avant 6 h',desc:'Une séance terminée avant 6 h du matin.',test:()=>!!(S.flags||{}).early},
  {id:'retour',fam:'Rares',ch:'回',c:'jade',nm:'Le retour',court:'retour',desc:'Revenir après au moins une semaine de pause. Bravo d’être revenue !',test:()=>!!(S.flags||{}).retour},
+ {id:'dic7',fam:'Rares',ch:'听',c:'jade',nm:'Sept dictées',court:'7 dictées',desc:'Une dictée faite 7 jours différents.',test:()=>Object.keys(dicD().days||{}).length>=7},
+ {id:'dic10',fam:'Rares',ch:'写',c:'gold',nm:'Dictée parfaite',court:'10 / 10',desc:'10 sur 10 à une dictée.',test:()=>!!(S.flags||{}).dic10},
  {id:'week',fam:'Rares',ch:'周',c:'r',nm:'Défi de la semaine',court:'semaine',desc:'Un défi de la semaine relevé.',test:()=>(S.weeksWon||0)>=1}
 ];
 const SEALBY=Object.fromEntries(SEALS.map(s=>[s.id,s]));
@@ -1683,6 +1694,98 @@ function renderDefi(){const D=ui.defi,d=DEFIS[D.k],rec=(S.defis[D.k]||{}).best||
    <div class="bar"><i id="dfB" style="width:${left/60*100}%;background:var(--bad)"></i></div>
    <div class="card defi-q">${q.ch?`<span class="zh">${esc(q.ch.c)}</span><p class="small muted">Que veut dire ce caractère ?</p>`:D.k==='tons'?`<button class="playbig" data-act="say" data-t="${esc(q.it.h)}" aria-label="Réécouter">${ICON.play}</button><p class="small muted">Quels tons entends-tu ?</p>`:`<span class="zh">${hzHTML(q.it)}</span><p class="small muted">${pyHTML(q.it)}</p>`}</div>
    <div class="opts">${q.opts.map((o,i)=>`<button class="opt ${D.k==='tons'?'center':''}" data-act="defians" data-i="${i}">${D.k==='tons'?`<span class="py">${pyStr(q.it,o.t)}</span>`:esc(o.fr)}</button>`).join('')}</div></main>`;}
+/* DICTEE:DEBUT — compare le pinyin tapé à la bonne réponse. Fonction pure, identique dans Bùbùgāo et Zìzì,
+   testée par scripts/test_dictee.js. On accepte les accents (xièxie) ou les chiffres (xie4 xie5) ;
+   ü s'écrit ü, v ou u: ; le ton neutre s'écrit sans rien, 0 ou 5. */
+function lirePinyin(txt){
+  const M={'ā':'a1','á':'a2','ǎ':'a3','à':'a4','ē':'e1','é':'e2','ě':'e3','è':'e4','ī':'i1','í':'i2','ǐ':'i3','ì':'i4',
+    'ō':'o1','ó':'o2','ǒ':'o3','ò':'o4','ū':'u1','ú':'u2','ǔ':'u3','ù':'u4','ǖ':'v1','ǘ':'v2','ǚ':'v3','ǜ':'v4','ü':'v0'};
+  const out=[];
+  for(const c of String(txt||'').toLowerCase().normalize('NFC').replace(/u:/g,'v')){
+    if(M[c])out.push({l:M[c][0],t:+M[c][1]||null});
+    else if(/[a-z]/.test(c))out.push({l:c,t:null});
+    else if(/[0-5]/.test(c)&&out.length)out[out.length-1].d=+c;
+    else if(out.length)out[out.length-1].fin=true;          // espace, tiret, apostrophe : fin de syllabe
+  }
+  return out;
+}
+/* syllabes : ['xie','xie'] (lettres sans ton, ü écrit v) ; permis : tons acceptés par syllabe, ex. [[4],[0]] (0 = neutre).
+   → {ok, syl:[{lettres, ton}], extra} : pour chaque syllabe, lettres justes ? ton juste ? */
+function comparePinyin(tape,syllabes,permis){
+  const u=lirePinyin(tape),res=[];let i=0,perdu=false;
+  const groupes=[];let g=[];u.forEach(x=>{g.push(x);if(x.fin){groupes.push(g);g=[];}});if(g.length)groupes.push(g);
+  const parGroupe=groupes.length===syllabes.length&&syllabes.length>1;   // syllabes séparées par des espaces : on compare une à une
+  syllabes.forEach((s,k)=>{
+    const L=parGroupe?groupes[k]:u.slice(i,i+s.length);
+    const lettres=!perdu&&L.length===s.length&&L.every((x,j)=>x.l===s[j]);
+    let ton=null;L.forEach(x=>{if(x.t)ton=x.t;if(x.d!=null)ton=x.d;});
+    ton=ton==null||ton===5?0:ton;
+    if(!parGroupe){if(lettres)i+=s.length;else perdu=true;}
+    res.push({lettres,ton:lettres&&(permis[k]||[]).includes(ton)});
+  });
+  const extra=parGroupe?false:i<u.length;
+  return{ok:!extra&&res.every(r=>r.lettres&&r.ton),syl:res,extra};
+}
+/* DICTEE:FIN */
+function dicSemaines(){const D=S.dictee||{},L=D.log||[],out=[];
+  for(let w=7;w>=0;w--){const fin=jourIl(w*7),deb=jourIl(w*7+6),a=dkey(deb),b=dkey(fin),x=L.filter(e=>e.d>=a&&e.d<=b),s=k=>{const n=x.reduce((t,e)=>t+(e[k]?e[k][1]:0),0);return n?Math.round(100*x.reduce((t,e)=>t+(e[k]?e[k][0]:0),0)/n):null;};
+    out.push({py:s('py'),hz:s('hz'),lab:deb.getDate()+'/'+(deb.getMonth()+1)});}
+  return out;}
+function dicChartHTML(){const W=dicSemaines(),bw=14,gap=10,x0=6;let g='';
+  W.forEach((w,i)=>{const x=x0+i*(2*bw+gap+6);[['py','var(--accent)'],['hz','var(--gold)']].forEach(([k,c],j)=>{const v=w[k];
+      g+=v==null?`<rect x="${x+j*(bw+2)}" y="96" width="${bw}" height="2" fill="var(--line)"/>`:`<rect x="${x+j*(bw+2)}" y="${98-v*.9}" width="${bw}" height="${Math.max(2,v*.9)}" rx="3" fill="${c}"><title>${v} %</title></rect>`;});
+    g+=`<text x="${x+bw+1}" y="114" text-anchor="middle" font-size="9" fill="var(--muted)">${w.lab}</text>`;});
+  return `<svg class="dic-chart" viewBox="0 0 ${x0*2+8*(2*bw+gap+6)} 118" role="img" aria-label="Réussite de la dictée, semaine par semaine">${g}</svg>
+   <div class="row small" style="gap:14px"><span><b style="color:var(--accent)">■</b> pinyin → caractères</span><span><b style="color:var(--gold)">■</b> caractères → pinyin</span></div>`;}
+/* ---------- Atelier dictée 听写 : pinyin → caractères (tuiles, pièges homophones) et caractères → pinyin (clavier normal) ---------- */
+const dicD=()=>S.dictee||(S.dictee={});
+function dicHomo(){const H={};ITEMS.forEach(it=>it.han.forEach((c,k)=>{const s=(it.syl[k]||'').toLowerCase();if(s)(H[s]=H[s]||new Set()).add(c);}));return H;}
+function dicPermis(it){return it.han.map((c,k)=>[...new Set([it.t[k],it.s[k],c==='一'?1:null,c==='不'?4:null].filter(x=>x!=null))]);}
+function dicPool(){return ITEMS.filter(it=>isIntro(it)&&it.han.length>=1&&it.han.length<=4&&it.syl.length===it.han.length);}
+function startDictee(){
+  const pool=dicPool();if(pool.length<5){toast('Apprends d’abord au moins 5 mots : la dictée se fait sur ce que tu connais.');return;}
+  const now=Date.now(),P=dicD().pieges||{};
+  const pick=shuffle(pool.slice()).sort((a,b)=>(P[b.id]||0)-(P[a.id]||0)||meanR(a,now)-meanR(b,now)).slice(0,Math.min(18,pool.length));
+  const ch=shuffle(pick).slice(0,10),H=dicHomo(),all=[...new Set(ITEMS.flatMap(x=>x.han))];
+  const qs=ch.map((it,i)=>{if(i%2)return{mode:'hz',it};
+    const n=it.han.length,leurres=[];it.han.forEach((c,k)=>shuffle([...(H[(it.syl[k]||'').toLowerCase()]||[])]).forEach(x=>{if(!it.han.includes(x)&&!leurres.includes(x)&&leurres.length<Math.max(2,n))leurres.push(x);}));
+    while(leurres.length<Math.max(2,n)){const x=rnd(all);if(!it.han.includes(x)&&!leurres.includes(x))leurres.push(x);}
+    return{mode:'py',it,tiles:shuffle([...it.han.map((h,k)=>({h,k:'a'+k})),...leurres.map((h,k)=>({h,k:'x'+k}))]),placed:[]};});
+  ui.dic={qs,i:0,stage:'q'};render();window.scrollTo(0,0);
+}
+function dicAnswer(ok){const D=ui.dic,q=D.qs[D.i],P=dicD().pieges=dicD().pieges||{};q.ok=ok;
+  if(ok){if(P[q.it.id])P[q.it.id]--;if(!P[q.it.id])delete P[q.it.id];}else P[q.it.id]=(P[q.it.id]||0)+1;
+  recordAnswer(q.it,q.mode==='py'?'prod':tonable(q.it)?'ton':'reco',ok);buzz(ok?18:[40,60,40]);say(q.it.h);render();}
+function dicEnd(){const D=ui.dic,c=m=>{const q=D.qs.filter(x=>x.mode===m);return[q.filter(x=>x.ok).length,q.length];},e={d:today(),py:c('py'),hz:c('hz')};
+  const d=dicD();(d.log=d.log||[]).push(e);if(d.log.length>400)d.log=d.log.slice(-400);(d.days=d.days||{})[e.d]=1;
+  D.score=e.py[0]+e.hz[0];if(D.score===D.qs.length)S.flags.dic10=1;addXP(D.score*3);markActive();save();checkSeals();D.stage='end';render();window.scrollTo(0,0);}
+function dicFeedback(q){const it=q.it;
+  return `<div class="feedback ${q.ok?'ok':'bad'}" role="status"><span class="verdict">${q.ok?rnd(['Exact !','Bravo !','对了！ Duì le !']):'Pas tout à fait'}</span>
+   ${q.mode==='hz'&&q.cmp?`<div class="dic-syl">${q.cmp.syl.map((s,k)=>`<span class="${s.lettres&&s.ton?'ok':s.lettres?'ton':'ko'}">${esc(it.syl[k])} · ${s.lettres&&s.ton?'✓':s.lettres?'ton':'syllabe'}</span>`).join('')}</div>`:''}
+   ${q.mode==='py'&&!q.ok?`<p class="small">Tu as écrit <span class="zh">${esc(q.placed.map(k=>q.tiles.find(x=>x.k===k).h).join(''))}</span>.</p>`:''}
+   <div class="row" style="flex-wrap:nowrap"><div class="grow"><span class="zh" style="font-size:26px">${esc(it.han.join(''))}</span> <b>${pyHTML(it)}</b><br><span>${esc(it.fr)}</span></div><button class="btn sm" data-act="say" data-t="${esc(it.h)}" aria-label="Réécouter">${ICON.play}</button></div>
+   <button class="btn ${q.ok?'primary':''} block" data-act="dicnext">Continuer</button></div>`;}
+function renderDictee(){const D=ui.dic,n=D.qs.length;
+  const top=`<div class="ex-top"><button class="xbtn" data-act="dicquit" aria-label="Quitter la dictée">${ICON.x}</button><div class="grow stack sm"><b>Atelier dictée 听写</b>${D.stage==='q'?`<span class="tiny muted">Question ${D.i+1} sur ${n}</span>`:''}</div><button class="sos-mini" data-act="sos" aria-label="SOS urgence">SOS</button></div>`;
+  if(D.stage==='end'){const p=D.qs.filter(x=>x.mode==='py'),h=D.qs.filter(x=>x.mode==='hz');
+    return `<main class="screen" style="padding-bottom:40px">${top}<div class="end-hero"><span class="zh">${D.score===n?'太棒了！':D.score>=n*.7?'很好！':'加油！'}</span><h1>${D.score} sur ${n}</h1><p class="muted">${D.score===n?'Dictée parfaite !':'Les mots ratés reviendront dans tes prochaines dictées.'}</p></div>
+     <div class="kpis"><div class="stat"><b>${p.filter(x=>x.ok).length}/${p.length}</b><span>pinyin → caractères</span></div><div class="stat"><b>${h.filter(x=>x.ok).length}/${h.length}</b><span>caractères → pinyin</span></div></div>
+     <button class="btn primary block" data-act="dicprog">Voir mon évolution</button><button class="btn block" data-act="dicquit">Terminer</button></main>`;}
+  const q=D.qs[D.i],it=q.it;
+  if(q.mode==='py'){const placed=q.placed.map(k=>q.tiles.find(x=>x.k===k));
+    return `<main class="lesson">${top}<span class="sec-tag">Pinyin → caractères</span><p class="q-title">Écris ce mot avec les caractères, dans l’ordre.</p>
+     <div class="card dic-q"><span class="py" style="font-size:26px">${pyHTML(it)}</span><span class="small muted">${esc(it.fr)}</span><button class="btn sm" data-act="say" data-t="${esc(it.h)}">${ICON.play} Écouter</button></div>
+     <div class="tiles answer" aria-label="Ta réponse">${placed.map(x=>`<button class="tile" data-act="dicuntile" data-k="${x.k}" ${q.ok!=null?'disabled':''}><span class="zh">${esc(x.h)}</span></button>`).join('')||'<span class="small muted">Touche les caractères ci-dessous.</span>'}</div>
+     <div class="tiles">${q.tiles.map(x=>`<button class="tile ${q.placed.includes(x.k)?'used':''}" data-act="dictile" data-k="${x.k}" ${q.ok!=null?'disabled':''}><span class="zh">${esc(x.h)}</span></button>`).join('')}</div>
+     <p class="tiny muted">Attention : certains caractères se prononcent pareil.</p>
+     ${q.ok!=null?dicFeedback(q):`<button class="btn primary block" data-act="diccheck" ${placed.length<it.han.length?'disabled':''}>Vérifier</button>`}</main>`;}
+  return `<main class="lesson">${top}<span class="sec-tag">Caractères → pinyin</span><p class="q-title">Écris le pinyin de ce mot, avec les tons.</p>
+   <div class="card dic-q"><span class="zh">${esc(it.han.join(''))}</span><span class="small muted">${esc(it.fr)}</span></div>
+   <form id="dicform" class="stack sm" autocomplete="off"><input id="dicin" class="dic-in" inputmode="text" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="ex. xie4 xie" value="${esc(q.tape||'')}" ${q.ok!=null?'disabled':''} aria-label="Ton pinyin">
+    <p class="tiny muted" style="text-align:center">Tons en chiffres (ni3 hao3) ou avec les accents (nǐ hǎo). Ton neutre : rien ou 5. « ü » : v.</p>
+    ${q.ok!=null?'':`<button class="btn primary block" type="submit">Vérifier</button>`}</form>
+   ${q.ok!=null?dicFeedback(q):''}</main>`;
+}
 /* ---------- l'escalier : un mot appris = une marche, un chapitre = un palier ---------- */
 const CANDO={'base':'Comprendre les consignes de base à l’atelier','hsk1-01':'Dire ton nom, d’où tu viens, et saluer','hsk1-02':'Compter et dire les nombres',
   'hsk1-03':'Parler de ta famille et de tes proches','hsk1-04':'Dire l’heure et la date à ton chef','hsk1-05':'Commander à manger et à boire',
@@ -1784,6 +1887,7 @@ function renderHome(){
     :S.mission&&S.mission.status==='done'&&S.mission.day===today()?`<div class="plan-row done"><span class="ck ok">✓</span><div class="grow"><b>Mission à l’usine</b></div></div>`
     :`<div class="plan-row"><span class="ck"></span><div class="grow"><b>Mission à l’usine</b><br><span class="small muted">Elle t’attend à la fin de ta séance.</span></div></div>`}
    <hr>${(()=>{const w=weekState(),W=WEEKS[w.i];return `<div class="plan-row ${w.done?'done':''}"><span class="ck ${w.done?'ok':'gold'}">${w.done?'✓':''}</span><div class="grow"><b>Défi de la semaine</b><br><span class="small ${w.done?'muted':''}">${esc(W.txt)} · ${Math.min(w.p,W.n)}/${W.n}</span><div class="wk" style="margin-top:6px"><i style="width:${pct(Math.min(1,w.p/W.n))}%"></i></div></div><span class="seal-st ${w.done?'r':'off'}" style="width:40px;height:40px;font-size:18px">周</span></div>`;})()}
+   ${dicPool().length>=5?(()=>{const f=!!(dicD().days||{})[today()];return `<hr><div class="plan-row ${f?'done':''}"><span class="ck ${f?'ok':'go'}">${f?'✓':''}</span><div class="grow"><b>Dictée du jour 听写</b><br><span class="small muted">10 mots : pinyin ↔ caractères</span></div><button class="btn sm ${f?'':'primary'}" data-act="dictee">${f?'Encore':'Commencer'}</button></div>`;})():''}
    ${testDue()?`<hr><div class="plan-row"><span class="ck gold"></span><div class="grow"><b>Test HSK blanc du mois</b><br><span class="small muted">20 questions, 6 minutes</span></div><button class="btn gold sm" data-act="test">Passer</button></div>`:''}
   </section>
   <section class="card stack" aria-label="Parcours HSK">
@@ -1911,6 +2015,9 @@ function renderProgres(){
   const weak=rows.slice().sort((a,b)=>P[a[0]]-P[b[0]])[0];
   return `<div class="stack sm"><span class="label">Progrès</span><h1>Ta montée</h1></div>
   ${carnetHTML()}
+  <section class="card stack sm" aria-label="Atelier dictée"><div class="row between"><h3>Atelier dictée 听写</h3><button class="btn primary sm" data-act="dictee">Dictée</button></div>
+   ${(dicD().log||[]).length?dicChartHTML():'<p class="small muted">Fais ta première dictée : tu verras ici ta réussite semaine après semaine, dans les deux sens.</p>'}
+   ${(()=>{const P=dicD().pieges||{},L=Object.keys(P).filter(id=>BY[id]).sort((a,b)=>P[b]-P[a]).slice(0,5);return L.length?`<span class="label">Tes pièges</span><div class="wordlist">${L.map(id=>`<div class="word"><span class="zh">${esc(BY[id].han.join(''))}</span><span class="grow small"><b>${pyHTML(BY[id])}</b> · ${esc(BY[id].fr)}</span><span class="badge">${P[id]}×</span></div>`).join('')}</div>`:'';})()}</section>
   <section class="card stack"><div class="row between"><h3>Ton profil</h3><span class="small muted">${S.xp} XP · record ${serie().best} j</span></div>
    <div class="bars">${rows.map(([k,n])=>`<div class="bar-row"><span>${n}</span><div class="bar"><i style="width:${pct(P[k])}%"></i></div><b>${pct(P[k])}</b></div>`).join('')}</div>
    <p class="small muted">Les séances donnent plus de temps à ta compétence la plus faible : <b>${weak[1].toLowerCase()}</b>.</p></section>
@@ -2208,6 +2315,13 @@ const ACT={
  defiagain:()=>{const k=ui.defi.k;ui.defi={k,stage:'ready',score:0,n:0};render();},
  defishare:()=>{const D=ui.defi,d=DEFIS[D.k],m=D.medal;shareImage({ch:d.zh,c:['r','r','jade','gold'][m],title:D.score+' bonnes réponses en 60 s',sub:d.t+(S.name?' · '+S.name:'')+(m?' · sceau '+MEDAL[m-1]:'')},'Défi éclair Bùbùgāo : '+D.score+' bonnes réponses en 60 secondes. Qui fait mieux ?');},
  defiquit:()=>{clearInterval(ui.defiT);try{if(curAudio)curAudio.pause();speechSynthesis.cancel();}catch(e){}ui.defi=null;render();window.scrollTo(0,0);},
+ dictee:()=>startDictee(),
+ dictile:d=>{const q=ui.dic.qs[ui.dic.i];if(q.ok==null&&!q.placed.includes(d.k)&&q.placed.length<q.it.han.length){q.placed.push(d.k);render();}},
+ dicuntile:d=>{const q=ui.dic.qs[ui.dic.i];if(q.ok==null){q.placed=q.placed.filter(k=>k!==d.k);render();}},
+ diccheck:()=>{const q=ui.dic.qs[ui.dic.i];dicAnswer(q.placed.map(k=>q.tiles.find(x=>x.k===k).h).join('')===q.it.han.join(''));},
+ dicnext:()=>{const D=ui.dic;if(D.i>=D.qs.length-1)return dicEnd();D.i++;render();window.scrollTo(0,0);const q=D.qs[D.i];if(q.mode==='py')say(q.it.h);},
+ dicquit:()=>{ui.dic=null;render();window.scrollTo(0,0);},
+ dicprog:()=>{ui.dic=null;ui.tab='progres';render();setTimeout(()=>{const e=document.querySelector('[aria-label="Atelier dictée"]');if(e)e.scrollIntoView();},50);},
  tab:d=>{if(ui.tab==='heard'&&d.k!=='heard'){heardRecStop();ui.heard=null;ui.heardText=null;}ui.tab=d.k;render();window.scrollTo(0,0);},
  hrec:()=>heardRecStart(),
  hstop:()=>heardRecStop(),
@@ -2270,6 +2384,8 @@ const ACT={
 };
 app.addEventListener('click',e=>{const b=e.target.closest('[data-act]');if(!b||b.disabled)return;const f=ACT[b.dataset.act];if(f)f(b.dataset,b);});
 app.addEventListener('toggle',e=>{if(e.target.id==='settings')ui.settingsOpen=e.target.open;},true);
+app.addEventListener('submit',e=>{if(e.target.id!=='dicform')return;e.preventDefault();const D=ui.dic;if(!D)return;const q=D.qs[D.i],v=document.getElementById('dicin').value;
+  if(!v.trim()){toast('Écris ta réponse d’abord.');return;}q.tape=v;q.cmp=comparePinyin(v,q.it.syl.map(s=>s.toLowerCase()),dicPermis(q.it));dicAnswer(q.cmp.ok);});
 app.addEventListener('change',e=>{
   if(e.target.id==='sostel'){S.sosTel=e.target.value.trim().slice(0,30);save();render();}
   if(e.target.id==='heardfile'&&e.target.files&&e.target.files[0]&&ui.heard){setHeardAudio(e.target.files[0]);e.target.value='';render();}

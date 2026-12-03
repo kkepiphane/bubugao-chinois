@@ -12,8 +12,8 @@ def serve():
     h = socketserver.TCPServer(('127.0.0.1', PORT), functools.partial(Q, directory=ROOT))
     threading.Thread(target=h.serve_forever, daemon=True).start()
 
-async def draw(pg, c):
-    box = await pg.locator('#hw-main svg').first.bounding_box()
+async def draw(pg, c, sel='#hw-main'):
+    box = await pg.locator(sel + ' svg').first.bounding_box()
     sc = (box['width'] - 28) / 1024
     for med in T[c]['medians']:
         pts = [(box['x'] + 14 + x * sc, box['y'] + 14 + (900 - y) * sc) for x, y in med]
@@ -143,6 +143,22 @@ async def main():
         check(taille > 50000, f'image à partager fabriquée ({taille // 1024} Ko)')
         await pg.evaluate("S.weeksWon=0;S.week=null;const w=weekState();for(let i=0;i<WEEKS[w.i].n;i++)weekBump(WEEKS[w.i].t)")
         check(await pg.evaluate('S.weeksWon === 1 && S.week.done'), 'défi de la semaine relevé (+80)')
+        await pg.evaluate("closeSheet(); ui.tab='home'; render()"); await fermer_sceaux(pg); await pg.evaluate("ui.levelUp=null; closeSheet()")
+        await pg.click('[data-act=dictee]'); await pg.wait_for_timeout(400)
+        bad = None
+        for i in range(10):
+            q = await pg.evaluate('(() => { const q = ui.dic.qs[ui.dic.i]; return [q.mode, q.c, dicLettres(BYC[q.c]), BYC[q.c].t]; })()')
+            if q[0] == 'py':
+                await draw(pg, q[1], '#hw-dic'); await pg.wait_for_timeout(900)
+            else:
+                faux = bad is None and q[3] > 0
+                await pg.fill('#dicin', q[2] + str((q[3] % 4) + 1 if faux else q[3])); await pg.click('#dicform [type=submit]'); await pg.wait_for_timeout(200)
+                if faux: bad = q[1]
+            await pg.click('[data-act=dicnext]'); await pg.wait_for_timeout(250)
+        r = await pg.evaluate(f"[ui.dic.stage, ui.dic.score, (S.dictee.log||[]).length, !!S.dictee.pieges[{json.dumps(bad)}]]")
+        check(r == ['end', 9, 1, True], f'atelier dictée : 5 caractères écrits au doigt + 5 pinyin, {r[1]}/10 (1 ton faux exprès → dans « Tes pièges »)')
+        await pg.click('[data-act=dicprog]'); await pg.wait_for_timeout(300)
+        check(await pg.locator('[aria-label="Atelier dictée"] .dic-chart').count() == 1, 'progrès : courbe de la dictée affichée')
         await pg.wait_for_timeout(1500); await ctx.set_offline(True); await pg.reload(); await pg.wait_for_timeout(1000)
         check(await pg.evaluate('!!(typeof DATA !== "undefined" && DATA && DATA.chars.length)'), 'réouverture hors-ligne')
         # installation : aide dans le navigateur, fenêtre de Bùbùgāo, appli Zìzì installée
