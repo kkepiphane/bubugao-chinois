@@ -1,0 +1,546 @@
+{
+ "branch": "hsk",
+ "level": 3,
+ "title": "HSK 3 · 18 — Petits incidents",
+ "desc": "Un téléphone disparu, une machine cassée, un oubli : raconter ce qui t’est arrivé avec 被. 11 mots HSK 3 et 15 phrases.",
+ "grammar": {
+  "title": "被 : ce qui t’est arrivé",
+  "explain": "Avec 被, la chose qui subit vient en premier, puis 被 + qui l’a fait (on peut l’omettre), puis l’action : 我的手机被偷了 = on m’a volé mon téléphone. 被 sert surtout pour les choses désagréables.",
+  "examples": [
+   {
+    "h": "我的手机被偷了。",
+    "p": "Wǒ de shǒujī bèi tōu le.",
+    "fr": "On m’a volé mon téléphone."
+   },
+   {
+    "h": "我的伞被人拿走了。",
+    "p": "Wǒ de sǎn bèi rén ná zǒu le.",
+    "fr": "Quelqu’un a pris mon parapluie."
+   },
+   {
+    "h": "机器被他弄坏了。",
+    "p": "Jīqì bèi tā nòng huài le.",
+    "fr": "Il a cassé la machine."
+   },
+   {
+    "h": "鞋被雨打湿了。",
+    "p": "Xié bèi yǔ dǎ shī le.",
+    "fr": "Les chaussures ont été mouillées par la pluie."
+   }
+  ],
+  "tip": "起来 après un verbe : 站起来 = se lever ; 看起来 = avoir l’air : 你看起来很累 = tu as l’air fatiguée."
+ },
+ "items": [
+  {
+   "id": "h318_bei",
+   "h": "被",
+   "p": "bei",
+   "t": [
+    4
+   ],
+   "fr": "(subir : 被 + qui l’a fait + action)",
+   "st": 0
+  },
+  {
+   "id": "h318_huai",
+   "h": "坏",
+   "p": "huai",
+   "t": [
+    4
+   ],
+   "fr": "Mauvais ; cassé, en panne",
+   "st": 0
+  },
+  {
+   "id": "h318_turan",
+   "h": "突然",
+   "p": "tu-ran",
+   "t": [
+    1,
+    2
+   ],
+   "fr": "Soudain, tout à coup",
+   "st": 0
+  },
+  {
+   "id": "h318_chuxian",
+   "h": "出现",
+   "p": "chu-xian",
+   "t": [
+    1,
+    4
+   ],
+   "fr": "Apparaître, se produire",
+   "st": 0
+  },
+  {
+   "id": "h318_faxian",
+   "h": "发现",
+   "p": "fa-xian",
+   "t": [
+    1,
+    4
+   ],
+   "fr": "Découvrir, s’apercevoir",
+   "st": 0
+  },
+  {
+   "id": "h318_qilai",
+   "h": "起来",
+   "p": "qi-lai",
+   "t": [
+    3,
+    2
+   ],
+   "fr": "Se lever ; (après un verbe : vers le haut, avoir l’air)",
+   "st": 0
+  },
+  {
+   "id": "h318_gan",
+   "h": "敢",
+   "p": "gan",
+   "t": [
+    3
+   ],
+   "fr": "Oser",
+   "st": 0
+  },
+  {
+   "id": "h318_qishi",
+   "h": "其实",
+   "p": "qi-shi",
+   "t": [
+    2,
+    2
+   ],
+   "fr": "En fait",
+   "st": 0
+  },
+  {
+   "id": "h318_dangran",
+   "h": "当然",
+   "p": "dang-ran",
+   "t": [
+    1,
+    2
+   ],
+   "fr": "Bien sûr",
+   "st": 0
+  },
+  {
+   "id": "h318_jihu",
+   "h": "几乎",
+   "p": "ji-hu",
+   "t": [
+    1,
+    1
+   ],
+   "fr": "Presque",
+   "st": 0
+  },
+  {
+   "id": "h318_wangji",
+   "h": "忘记",
+   "p": "wang-ji",
+   "t": [
+    4,
+    4
+   ],
+   "fr": "Oublier",
+   "st": 0
+  },
+  {
+   "id": "h318_s_beitou",
+   "h": "我的手机被偷了",
+   "p": "wo de shou-ji bei tou le",
+   "t": [
+    3,
+    0,
+    3,
+    1,
+    4,
+    1,
+    0
+   ],
+   "fr": "On m’a volé mon téléphone",
+   "st": 0
+  },
+  {
+   "id": "h318_s_beinazou",
+   "h": "我的伞被人拿走了",
+   "p": "wo de san bei ren na-zou le",
+   "t": [
+    3,
+    0,
+    3,
+    4,
+    2,
+    2,
+    3,
+    0
+   ],
+   "fr": "Quelqu’un a pris mon parapluie",
+   "st": 0
+  },
+  {
+   "id": "h318_s_nonghuai",
+   "h": "机器被他弄坏了",
+   "p": "ji-qi bei ta nong-huai le",
+   "t": [
+    1,
+    4,
+    4,
+    1,
+    4,
+    4,
+    0
+   ],
+   "fr": "Il a cassé la machine",
+   "st": 0
+  },
+  {
+   "id": "h318_s_turan",
+   "h": "突然停电了",
+   "p": "tu-ran ting dian le",
+   "t": [
+    1,
+    2,
+    2,
+    4,
+    0
+   ],
+   "fr": "Tout à coup, le courant a été coupé",
+   "st": 0
+  },
+  {
+   "id": "h318_s_chuxian",
+   "h": "出现了一个问题",
+   "p": "chu-xian le yi ge wen-ti",
+   "t": [
+    1,
+    4,
+    0,
+    2,
+    0,
+    4,
+    2
+   ],
+   "fr": "Un problème est apparu",
+   "st": 0
+  },
+  {
+   "id": "h318_s_faxian",
+   "h": "我发现少了一双",
+   "p": "wo fa-xian shao le yi shuang",
+   "t": [
+    3,
+    1,
+    4,
+    3,
+    0,
+    4,
+    1
+   ],
+   "fr": "Je me suis aperçue qu’il manque une paire",
+   "st": 0,
+   "m": "Si tu vois qu’il manque une paire dans un carton, préviens ton chef : 我发现少了一双。"
+  },
+  {
+   "id": "h318_s_zhanqilai",
+   "h": "大家站起来",
+   "p": "da-jia zhan qi-lai",
+   "t": [
+    4,
+    1,
+    4,
+    3,
+    0
+   ],
+   "fr": "Levez-vous, tout le monde",
+   "st": 0
+  },
+  {
+   "id": "h318_s_kanqilai",
+   "h": "你看起来很累",
+   "p": "ni kan-qi-lai hen lei",
+   "t": [
+    3,
+    4,
+    3,
+    0,
+    3,
+    4
+   ],
+   "fr": "Tu as l’air fatiguée",
+   "st": 0
+  },
+  {
+   "id": "h318_s_bugan",
+   "h": "我不敢说",
+   "p": "wo bu gan shuo",
+   "t": [
+    3,
+    4,
+    3,
+    1
+   ],
+   "fr": "Je n’ose pas le dire",
+   "st": 0
+  },
+  {
+   "id": "h318_s_qishi",
+   "h": "其实我不知道",
+   "p": "qi-shi wo bu zhi-dao",
+   "t": [
+    2,
+    2,
+    3,
+    4,
+    1,
+    4
+   ],
+   "fr": "En fait, je ne sais pas",
+   "st": 0
+  },
+  {
+   "id": "h318_s_dangran",
+   "h": "当然可以",
+   "p": "dang-ran ke-yi",
+   "t": [
+    1,
+    2,
+    3,
+    3
+   ],
+   "fr": "Bien sûr !",
+   "st": 0,
+   "s": [
+    1,
+    2,
+    2,
+    3
+   ]
+  },
+  {
+   "id": "h318_s_jihu",
+   "h": "我几乎每天加班",
+   "p": "wo ji-hu mei-tian jia ban",
+   "t": [
+    3,
+    1,
+    1,
+    3,
+    1,
+    1,
+    1
+   ],
+   "fr": "Je fais des heures sup presque tous les jours",
+   "st": 0
+  },
+  {
+   "id": "h318_s_wangji",
+   "h": "我忘记带饭卡了",
+   "p": "wo wang-ji dai fan ka le",
+   "t": [
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    0
+   ],
+   "fr": "J’ai oublié ma carte de cantine",
+   "st": 0
+  },
+  {
+   "id": "h318_s_huaile",
+   "h": "手机坏了",
+   "p": "shou-ji huai le",
+   "t": [
+    3,
+    1,
+    4,
+    0
+   ],
+   "fr": "Mon téléphone est cassé",
+   "st": 0
+  },
+  {
+   "id": "h318_s_zhaobudao",
+   "h": "我的钥匙不见了",
+   "p": "wo de yao-shi bu jian le",
+   "t": [
+    3,
+    0,
+    4,
+    0,
+    2,
+    4,
+    0
+   ],
+   "fr": "Je ne trouve plus mes clés",
+   "st": 0
+  }
+ ],
+ "pairs": [
+  [
+   {
+    "h": "被",
+    "p": "bei",
+    "t": 4,
+    "fr": "subir (被)"
+   },
+   {
+    "h": "杯",
+    "p": "bei",
+    "t": 1,
+    "fr": "verre, tasse"
+   }
+  ],
+  [
+   {
+    "h": "敢",
+    "p": "gan",
+    "t": 3,
+    "fr": "oser"
+   },
+   {
+    "h": "干",
+    "p": "gan",
+    "t": 4,
+    "fr": "faire (干活)"
+   }
+  ]
+ ],
+ "chars": [
+  {
+   "c": "被",
+   "p": "bèi",
+   "m": "subir ; couverture",
+   "r": "衤",
+   "rm": "vêtement"
+  },
+  {
+   "c": "坏",
+   "p": "huài",
+   "m": "mauvais, cassé",
+   "r": "土",
+   "rm": "terre"
+  },
+  {
+   "c": "突",
+   "p": "tū",
+   "m": "soudain",
+   "r": "穴",
+   "rm": "grotte"
+  },
+  {
+   "c": "现",
+   "p": "xiàn",
+   "m": "apparaître ; maintenant",
+   "r": "王",
+   "rm": "jade"
+  },
+  {
+   "c": "敢",
+   "p": "gǎn",
+   "m": "oser",
+   "r": "攵",
+   "rm": "action"
+  },
+  {
+   "c": "其",
+   "p": "qí",
+   "m": "son, ce",
+   "r": "八",
+   "rm": "huit"
+  },
+  {
+   "c": "忘",
+   "p": "wàng",
+   "m": "oublier",
+   "r": "心",
+   "rm": "cœur"
+  }
+ ],
+ "convs": [
+  {
+   "id": "hsk3-telephone",
+   "st": 0,
+   "title": "Le téléphone disparu",
+   "who": "保安",
+   "whoFr": "Gardien",
+   "intro": "Fin de journée. Tu ne trouves plus ton téléphone. Tu vas voir le gardien chinois.",
+   "start": "a",
+   "nodes": {
+    "a": {
+     "h": "怎么了？你看起来很急。",
+     "p": "Zěnme le? Nǐ kàn qilai hěn jí.",
+     "fr": "Qu’est-ce qui se passe ? Tu as l’air très inquiète.",
+     "o": [
+      {
+       "h": "我的手机不见了，可能被人拿走了。",
+       "p": "Wǒ de shǒujī bú jiàn le, kěnéng bèi rén ná zǒu le.",
+       "fr": "Mon téléphone a disparu, quelqu’un l’a peut-être pris.",
+       "ok": 1,
+       "n": "b"
+      },
+      {
+       "h": "我的手机被拿走人了。",
+       "p": "Wǒ de shǒujī bèi ná zǒu rén le.",
+       "fr": "(mauvais ordre)",
+       "fix": "被 + qui + action : « 被人拿走了 »."
+      }
+     ]
+    },
+    "b": {
+     "h": "你是什么时候发现的？",
+     "p": "Nǐ shì shénme shíhou fāxiàn de?",
+     "fr": "Tu t’en es aperçue quand ?",
+     "o": [
+      {
+       "h": "刚才，下班的时候突然发现的。",
+       "p": "Gāngcái, xià bān de shíhou tūrán fāxiàn de.",
+       "fr": "Tout à l’heure, en sortant du travail.",
+       "ok": 1,
+       "n": "c"
+      },
+      {
+       "h": "刚才。我发现了下班。",
+       "p": "Gāngcái. Wǒ fāxiàn le xià bān.",
+       "fr": "(phrase pas claire)",
+       "fix": "Dis : « 下班的时候发现的 » (je m’en suis aperçue à la sortie)."
+      }
+     ]
+    },
+    "c": {
+     "h": "不要着急。你先给你的手机打个电话。",
+     "p": "Bú yào zháojí. Nǐ xiān gěi nǐ de shǒujī dǎ ge diànhuà.",
+     "fr": "Ne t’inquiète pas. Appelle d’abord ton téléphone.",
+     "o": [
+      {
+       "h": "好！你能借我你的手机吗？",
+       "p": "Hǎo! Nǐ néng jiè wǒ nǐ de shǒujī ma?",
+       "fr": "D’accord ! Tu peux me prêter ton téléphone ?",
+       "ok": 1,
+       "n": "end"
+      },
+      {
+       "h": "好！你能借你的手机我吗？",
+       "p": "Hǎo! Nǐ néng jiè nǐ de shǒujī wǒ ma?",
+       "fr": "(mauvais ordre)",
+       "fix": "借 + moi + la chose : « 你能借我你的手机吗？ »"
+      }
+     ]
+    },
+    "end": {
+     "h": "当然可以。你听！其实没被偷，在桌子下面！",
+     "p": "Dāngrán kěyǐ. Nǐ tīng! Qíshí méi bèi tōu, zài zhuōzi xiàmian!",
+     "fr": "Bien sûr. Écoute ! En fait, il n’a pas été volé : il est sous la table !",
+     "end": 1
+    }
+   }
+  }
+ ]
+}

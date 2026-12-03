@@ -135,6 +135,106 @@
    "id": "hsk2-10",
    "file": "hsk2-10-examen.json",
    "title": "HSK 2 · 10 — Examen, raisons et avis"
+  },
+  {
+   "id": "hsk3-01",
+   "file": "hsk3-01-les-gens.json",
+   "title": "HSK 3 · 1 — Les gens autour de toi"
+  },
+  {
+   "id": "hsk3-02",
+   "file": "hsk3-02-corps.json",
+   "title": "HSK 3 · 2 — Prendre soin de ton corps"
+  },
+  {
+   "id": "hsk3-03",
+   "file": "hsk3-03-vetements.json",
+   "title": "HSK 3 · 3 — Vêtements : essayer et changer"
+  },
+  {
+   "id": "hsk3-04",
+   "file": "hsk3-04-ranger.json",
+   "title": "HSK 3 · 4 — Ranger et nettoyer"
+  },
+  {
+   "id": "hsk3-05",
+   "file": "hsk3-05-ville.json",
+   "title": "HSK 3 · 5 — En ville : se repérer"
+  },
+  {
+   "id": "hsk3-06",
+   "file": "hsk3-06-bureau.json",
+   "title": "HSK 3 · 6 — Au bureau : réunions et e-mails"
+  },
+  {
+   "id": "hsk3-07",
+   "file": "hsk3-07-sentiments.json",
+   "title": "HSK 3 · 7 — Ce que tu ressens"
+  },
+  {
+   "id": "hsk3-08",
+   "file": "hsk3-08-argent.json",
+   "title": "HSK 3 · 8 — L’argent : payer, prêter, rendre"
+  },
+  {
+   "id": "hsk3-09",
+   "file": "hsk3-09-saisons.json",
+   "title": "HSK 3 · 9 — Saisons, soleil et nuages"
+  },
+  {
+   "id": "hsk3-10",
+   "file": "hsk3-10-nature.json",
+   "title": "HSK 3 · 10 — Nature, animaux et sortie"
+  },
+  {
+   "id": "hsk3-11",
+   "file": "hsk3-11-temps.json",
+   "title": "HSK 3 · 11 — Avant, après, toujours, enfin"
+  },
+  {
+   "id": "hsk3-12",
+   "file": "hsk3-12-ecole.json",
+   "title": "HSK 3 · 12 — Cours du soir et devoirs"
+  },
+  {
+   "id": "hsk3-13",
+   "file": "hsk3-13-comprendre.json",
+   "title": "HSK 3 · 13 — Comprendre et se faire comprendre"
+  },
+  {
+   "id": "hsk3-14",
+   "file": "hsk3-14-loisirs.json",
+   "title": "HSK 3 · 14 — Loisirs, jeux et écrans"
+  },
+  {
+   "id": "hsk3-15",
+   "file": "hsk3-15-voyage.json",
+   "title": "HSK 3 · 15 — En voyage"
+  },
+  {
+   "id": "hsk3-16",
+   "file": "hsk3-16-exigences.json",
+   "title": "HSK 3 · 16 — Exigences et solutions"
+  },
+  {
+   "id": "hsk3-17",
+   "file": "hsk3-17-relations.json",
+   "title": "HSK 3 · 17 — Mariage, cadeaux et vœux"
+  },
+  {
+   "id": "hsk3-18",
+   "file": "hsk3-18-incidents.json",
+   "title": "HSK 3 · 18 — Petits incidents"
+  },
+  {
+   "id": "hsk3-19",
+   "file": "hsk3-19-choisir.json",
+   "title": "HSK 3 · 19 — Choisir et comparer"
+  },
+  {
+   "id": "hsk3-20",
+   "file": "hsk3-20-avenir.json",
+   "title": "HSK 3 · 20 — Ton avenir, ta promotion"
   }
  ]
 }

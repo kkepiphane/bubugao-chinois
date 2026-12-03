@@ -1,0 +1,629 @@
+{
+ "branch": "hsk",
+ "level": 3,
+ "title": "HSK 3 · 14 — Loisirs, jeux et écrans",
+ "desc": "Musique, jeux, Internet, émissions, matchs, et faire deux choses en même temps. 14 mots HSK 3 et 14 phrases.",
+ "grammar": {
+  "title": "一边… 一边… : « en même temps »",
+  "explain": "Pour deux actions faites en même temps, mets 一边 devant chacune : 一边做饭一边听音乐 = faire à manger en écoutant de la musique. Le sujet se met au début.",
+  "examples": [
+   {
+    "h": "我一边做饭一边听音乐。",
+    "p": "Wǒ yìbiān zuò fàn yìbiān tīng yīnyuè.",
+    "fr": "Je fais à manger en écoutant de la musique."
+   },
+   {
+    "h": "别一边吃饭一边看手机。",
+    "p": "Bié yìbiān chī fàn yìbiān kàn shǒujī.",
+    "fr": "Ne regarde pas ton téléphone en mangeant."
+   },
+   {
+    "h": "她一边工作一边唱歌。",
+    "p": "Tā yìbiān gōngzuò yìbiān chàng gē.",
+    "fr": "Elle chante en travaillant."
+   },
+   {
+    "h": "我们一边走一边说吧。",
+    "p": "Wǒmen yìbiān zǒu yìbiān shuō ba.",
+    "fr": "Parlons en marchant."
+   }
+  ],
+  "tip": "容易 = facile, 难 = difficile, 简单 = simple. Un proverbe : 说起来容易，做起来难 = facile à dire, difficile à faire !"
+ },
+ "items": [
+  {
+   "id": "h314_aihao",
+   "h": "爱好",
+   "p": "ai-hao",
+   "t": [
+    4,
+    4
+   ],
+   "fr": "Passe-temps, loisir",
+   "st": 0
+  },
+  {
+   "id": "h314_yinyue",
+   "h": "音乐",
+   "p": "yin-yue",
+   "t": [
+    1,
+    4
+   ],
+   "fr": "Musique",
+   "st": 0
+  },
+  {
+   "id": "h314_youxi",
+   "h": "游戏",
+   "p": "you-xi",
+   "t": [
+    2,
+    4
+   ],
+   "fr": "Jeu",
+   "st": 0
+  },
+  {
+   "id": "h314_shangwang",
+   "h": "上网",
+   "p": "shang wang",
+   "t": [
+    4,
+    3
+   ],
+   "fr": "Aller sur Internet",
+   "st": 0
+  },
+  {
+   "id": "h314_jiemu",
+   "h": "节目",
+   "p": "jie-mu",
+   "t": [
+    2,
+    4
+   ],
+   "fr": "Émission, programme",
+   "st": 0
+  },
+  {
+   "id": "h314_xinwen",
+   "h": "新闻",
+   "p": "xin-wen",
+   "t": [
+    1,
+    2
+   ],
+   "fr": "Les informations (les infos)",
+   "st": 0
+  },
+  {
+   "id": "h314_bisai",
+   "h": "比赛",
+   "p": "bi-sai",
+   "t": [
+    3,
+    4
+   ],
+   "fr": "Match, compétition",
+   "st": 0
+  },
+  {
+   "id": "h314_youming",
+   "h": "有名",
+   "p": "you-ming",
+   "t": [
+    3,
+    2
+   ],
+   "fr": "Célèbre",
+   "st": 0
+  },
+  {
+   "id": "h314_gushi",
+   "h": "故事",
+   "p": "gu-shi",
+   "t": [
+    4,
+    0
+   ],
+   "fr": "Histoire (un récit)",
+   "st": 0
+  },
+  {
+   "id": "h314_hua",
+   "h": "画",
+   "p": "hua",
+   "t": [
+    4
+   ],
+   "fr": "Dessiner ; dessin, tableau",
+   "st": 0
+  },
+  {
+   "id": "h314_yibian",
+   "h": "一边",
+   "p": "yi-bian",
+   "t": [
+    4,
+    1
+   ],
+   "fr": "En même temps (一边…一边…)",
+   "st": 0
+  },
+  {
+   "id": "h314_jiandan",
+   "h": "简单",
+   "p": "jian-dan",
+   "t": [
+    3,
+    1
+   ],
+   "fr": "Simple",
+   "st": 0
+  },
+  {
+   "id": "h314_rongyi",
+   "h": "容易",
+   "p": "rong-yi",
+   "t": [
+    2,
+    4
+   ],
+   "fr": "Facile",
+   "st": 0
+  },
+  {
+   "id": "h314_nan",
+   "h": "难",
+   "p": "nan",
+   "t": [
+    2
+   ],
+   "fr": "Difficile",
+   "st": 0
+  },
+  {
+   "id": "h314_s_yibian",
+   "h": "我一边做饭一边听音乐",
+   "p": "wo yi-bian zuo fan yi-bian ting yin-yue",
+   "t": [
+    3,
+    4,
+    1,
+    4,
+    4,
+    4,
+    1,
+    1,
+    1,
+    4
+   ],
+   "fr": "Je fais à manger en écoutant de la musique",
+   "st": 0
+  },
+  {
+   "id": "h314_s_shouji",
+   "h": "别一边吃饭一边看手机",
+   "p": "bie yi-bian chi fan yi-bian kan shou-ji",
+   "t": [
+    2,
+    4,
+    1,
+    1,
+    4,
+    4,
+    1,
+    4,
+    3,
+    1
+   ],
+   "fr": "Ne regarde pas ton téléphone en mangeant",
+   "st": 0
+  },
+  {
+   "id": "h314_s_aihao",
+   "h": "你的爱好是什么",
+   "p": "ni de ai-hao shi shen-me",
+   "t": [
+    3,
+    0,
+    4,
+    4,
+    4,
+    2,
+    0
+   ],
+   "fr": "Quel est ton passe-temps ?",
+   "st": 0
+  },
+  {
+   "id": "h314_s_shangwang",
+   "h": "我晚上上网",
+   "p": "wo wan-shang shang wang",
+   "t": [
+    3,
+    3,
+    0,
+    4,
+    3
+   ],
+   "fr": "Le soir, je vais sur Internet",
+   "st": 0,
+   "s": [
+    2,
+    3,
+    0,
+    4,
+    3
+   ]
+  },
+  {
+   "id": "h314_s_youxi",
+   "h": "我们玩游戏吧",
+   "p": "wo-men wan you-xi ba",
+   "t": [
+    3,
+    0,
+    2,
+    2,
+    4,
+    0
+   ],
+   "fr": "Jouons à un jeu !",
+   "st": 0
+  },
+  {
+   "id": "h314_s_jiemu",
+   "h": "这个节目很有意思",
+   "p": "zhe-ge jie-mu hen you yi-si",
+   "t": [
+    4,
+    0,
+    2,
+    4,
+    3,
+    3,
+    4,
+    0
+   ],
+   "fr": "Cette émission est très intéressante",
+   "st": 0,
+   "s": [
+    4,
+    0,
+    2,
+    4,
+    2,
+    3,
+    4,
+    0
+   ]
+  },
+  {
+   "id": "h314_s_xinwen",
+   "h": "你看新闻了吗",
+   "p": "ni kan xin-wen le ma",
+   "t": [
+    3,
+    4,
+    1,
+    2,
+    0,
+    0
+   ],
+   "fr": "Tu as vu les infos ?",
+   "st": 0
+  },
+  {
+   "id": "h314_s_bisai",
+   "h": "今天晚上有足球比赛",
+   "p": "jin-tian wan-shang you zu-qiu bi-sai",
+   "t": [
+    1,
+    1,
+    3,
+    0,
+    3,
+    2,
+    2,
+    3,
+    4
+   ],
+   "fr": "Ce soir, il y a un match de foot",
+   "st": 0,
+   "m": "Le lundi, demande à un collègue chinois : 你看足球比赛了吗？"
+  },
+  {
+   "id": "h314_s_youming",
+   "h": "他是很有名的歌手",
+   "p": "ta shi hen you-ming de ge-shou",
+   "t": [
+    1,
+    4,
+    3,
+    3,
+    2,
+    0,
+    1,
+    3
+   ],
+   "fr": "C’est un chanteur très célèbre",
+   "st": 0,
+   "s": [
+    1,
+    4,
+    2,
+    3,
+    2,
+    0,
+    1,
+    3
+   ]
+  },
+  {
+   "id": "h314_s_gushi",
+   "h": "给我讲个故事",
+   "p": "gei wo jiang ge gu-shi",
+   "t": [
+    3,
+    3,
+    3,
+    0,
+    4,
+    0
+   ],
+   "fr": "Raconte-moi une histoire",
+   "st": 0,
+   "s": [
+    2,
+    2,
+    3,
+    0,
+    4,
+    0
+   ]
+  },
+  {
+   "id": "h314_s_hua",
+   "h": "我女儿很会画画儿",
+   "p": "wo nv-er hen hui hua hua-r",
+   "t": [
+    3,
+    3,
+    2,
+    3,
+    4,
+    4,
+    4,
+    0
+   ],
+   "fr": "Ma fille dessine très bien",
+   "st": 0,
+   "s": [
+    2,
+    3,
+    2,
+    3,
+    4,
+    4,
+    4,
+    0
+   ]
+  },
+  {
+   "id": "h314_s_jiandan",
+   "h": "很简单",
+   "p": "hen jian-dan",
+   "t": [
+    3,
+    3,
+    1
+   ],
+   "fr": "C’est très simple",
+   "st": 0,
+   "s": [
+    2,
+    3,
+    1
+   ]
+  },
+  {
+   "id": "h314_s_butainan",
+   "h": "汉语不太难",
+   "p": "Han-yu bu tai nan",
+   "t": [
+    4,
+    3,
+    2,
+    4,
+    2
+   ],
+   "fr": "Le chinois, ce n’est pas si difficile",
+   "st": 0
+  },
+  {
+   "id": "h314_s_rongyi",
+   "h": "这个游戏很容易",
+   "p": "zhe-ge you-xi hen rong-yi",
+   "t": [
+    4,
+    0,
+    2,
+    4,
+    3,
+    2,
+    4
+   ],
+   "fr": "Ce jeu est très facile",
+   "st": 0
+  }
+ ],
+ "pairs": [
+  [
+   {
+    "h": "网",
+    "p": "wang",
+    "t": 3,
+    "fr": "filet, Internet"
+   },
+   {
+    "h": "忘",
+    "p": "wang",
+    "t": 4,
+    "fr": "oublier"
+   }
+  ],
+  [
+   {
+    "h": "音",
+    "p": "yin",
+    "t": 1,
+    "fr": "son"
+   },
+   {
+    "h": "银",
+    "p": "yin",
+    "t": 2,
+    "fr": "argent (métal)"
+   }
+  ]
+ ],
+ "chars": [
+  {
+   "c": "爱",
+   "p": "ài",
+   "m": "aimer",
+   "r": "爫",
+   "rm": "griffe"
+  },
+  {
+   "c": "乐",
+   "p": "yuè",
+   "m": "musique ; lè : joyeux",
+   "r": "丿",
+   "rm": "trait oblique"
+  },
+  {
+   "c": "戏",
+   "p": "xì",
+   "m": "jeu, théâtre",
+   "r": "戈",
+   "rm": "hallebarde"
+  },
+  {
+   "c": "闻",
+   "p": "wén",
+   "m": "entendre, sentir",
+   "r": "门",
+   "rm": "porte"
+  },
+  {
+   "c": "赛",
+   "p": "sài",
+   "m": "compétition",
+   "r": "贝",
+   "rm": "coquillage"
+  },
+  {
+   "c": "故",
+   "p": "gù",
+   "m": "ancien ; histoire",
+   "r": "攵",
+   "rm": "action"
+  },
+  {
+   "c": "简",
+   "p": "jiǎn",
+   "m": "simple",
+   "r": "⺮",
+   "rm": "bambou"
+  },
+  {
+   "c": "易",
+   "p": "yì",
+   "m": "facile",
+   "r": "日",
+   "rm": "soleil"
+  }
+ ],
+ "convs": [
+  {
+   "id": "hsk3-pause",
+   "st": 0,
+   "title": "Pendant la pause",
+   "who": "小刘",
+   "whoFr": "Collègue",
+   "intro": "Pause de midi. Ton collègue chinois regarde son téléphone en mangeant.",
+   "start": "a",
+   "nodes": {
+    "a": {
+     "h": "你看，这个节目很有意思！",
+     "p": "Nǐ kàn, zhège jiémù hěn yǒu yìsi!",
+     "fr": "Regarde, cette émission est super intéressante !",
+     "o": [
+      {
+       "h": "别一边吃饭一边看手机！",
+       "p": "Bié yìbiān chī fàn yìbiān kàn shǒujī!",
+       "fr": "Ne regarde pas ton téléphone en mangeant !",
+       "ok": 1,
+       "n": "b"
+      },
+      {
+       "h": "别吃饭一边看手机。",
+       "p": "Bié chī fàn yìbiān kàn shǒujī.",
+       "fr": "(il manque un mot)",
+       "fix": "一边 va par deux : « 别一边吃饭一边看手机 »."
+      }
+     ]
+    },
+    "b": {
+     "h": "哈哈，好。你有什么爱好？",
+     "p": "Hāhā, hǎo. Nǐ yǒu shénme àihào?",
+     "fr": "Haha, d’accord. Tu as quoi comme passe-temps ?",
+     "o": [
+      {
+       "h": "我喜欢音乐，我经常一边工作一边唱歌。",
+       "p": "Wǒ xǐhuan yīnyuè, wǒ jīngcháng yìbiān gōngzuò yìbiān chàng gē.",
+       "fr": "J’aime la musique, je chante souvent en travaillant.",
+       "ok": 1,
+       "n": "c"
+      },
+      {
+       "h": "我爱好音乐很。",
+       "p": "Wǒ àihào yīnyuè hěn.",
+       "fr": "(phrase mal construite)",
+       "fix": "Dis : « 我喜欢音乐 » ou « 我的爱好是音乐 »."
+      }
+     ]
+    },
+    "c": {
+     "h": "今天晚上有足球比赛，一起看吧？",
+     "p": "Jīntiān wǎnshang yǒu zúqiú bǐsài, yìqǐ kàn ba?",
+     "fr": "Ce soir il y a un match de foot, on le regarde ensemble ?",
+     "o": [
+      {
+       "h": "好啊，在哪儿看？",
+       "p": "Hǎo a, zài nǎr kàn?",
+       "fr": "Avec plaisir, on regarde où ?",
+       "ok": 1,
+       "n": "end"
+      },
+      {
+       "h": "好啊，在哪儿比赛看？",
+       "p": "Hǎo a, zài nǎr bǐsài kàn?",
+       "fr": "(un mot en trop)",
+       "fix": "Dis simplement : « 在哪儿看？ » (on regarde où ?)."
+      }
+     ]
+    },
+    "end": {
+     "h": "在食堂，我们一边吃一边看！",
+     "p": "Zài shítáng, wǒmen yìbiān chī yìbiān kàn!",
+     "fr": "À la cantine : on mangera en regardant !",
+     "end": 1
+    }
+   }
+  }
+ ]
+}

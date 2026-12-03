@@ -1,0 +1,650 @@
+{
+ "branch": "hsk",
+ "level": 3,
+ "title": "HSK 3 · 19 — Choisir et comparer",
+ "desc": "« Ou », « à part », « non seulement… mais aussi », « plutôt », « surtout » : choisir à la cantine et donner des détails. 10 mots HSK 3 et 17 phrases.",
+ "grammar": {
+  "title": "除了… 以外 : « à part… / en plus de… »",
+  "explain": "除了… 以外 a deux sens. Avec 还 ou 也 : « en plus de » : 除了米饭以外，我还要一个汤. Avec 都 : « sauf » : 除了我，大家都去了 = tout le monde y est allé, sauf moi. 以外 peut s’omettre.",
+  "examples": [
+   {
+    "h": "除了米饭以外，我还要一个汤。",
+    "p": "Chúle mǐfàn yǐwài, wǒ hái yào yí ge tāng.",
+    "fr": "En plus du riz, je voudrais une soupe."
+   },
+   {
+    "h": "除了我，大家都去了。",
+    "p": "Chúle wǒ, dàjiā dōu qù le.",
+    "fr": "Tout le monde y est allé, sauf moi."
+   },
+   {
+    "h": "她不但聪明，而且很努力。",
+    "p": "Tā búdàn cōngmíng, érqiě hěn nǔlì.",
+    "fr": "Elle est non seulement intelligente, mais aussi travailleuse."
+   },
+   {
+    "h": "你喝茶还是咖啡？",
+    "p": "Nǐ hē chá háishi kāfēi?",
+    "fr": "Tu bois du thé ou du café ?"
+   }
+  ],
+  "tip": "« Ou » se dit 还是 dans une question (茶还是咖啡？) et 或者 dans une phrase normale (星期六或者星期天都可以)."
+ },
+ "items": [
+  {
+   "id": "h319_chule",
+   "h": "除了",
+   "p": "chu-le",
+   "t": [
+    2,
+    0
+   ],
+   "fr": "À part, en plus de",
+   "st": 0
+  },
+  {
+   "id": "h319_budan",
+   "h": "不但",
+   "p": "bu-dan",
+   "t": [
+    2,
+    4
+   ],
+   "fr": "Non seulement",
+   "st": 0
+  },
+  {
+   "id": "h319_erqie",
+   "h": "而且",
+   "p": "er-qie",
+   "t": [
+    2,
+    3
+   ],
+   "fr": "Et en plus, de plus",
+   "st": 0
+  },
+  {
+   "id": "h319_huozhe",
+   "h": "或者",
+   "p": "huo-zhe",
+   "t": [
+    4,
+    3
+   ],
+   "fr": "Ou (bien) (dans une phrase normale)",
+   "st": 0
+  },
+  {
+   "id": "h319_haishi",
+   "h": "还是",
+   "p": "hai-shi",
+   "t": [
+    2,
+    0
+   ],
+   "fr": "Ou (dans une question) ; plutôt",
+   "st": 0
+  },
+  {
+   "id": "h319_qita",
+   "h": "其他",
+   "p": "qi-ta",
+   "t": [
+    2,
+    1
+   ],
+   "fr": "Autre(s)",
+   "st": 0
+  },
+  {
+   "id": "h319_bijiao",
+   "h": "比较",
+   "p": "bi-jiao",
+   "t": [
+    3,
+    4
+   ],
+   "fr": "Assez, plutôt ; comparer",
+   "st": 0
+  },
+  {
+   "id": "h319_tebie",
+   "h": "特别",
+   "p": "te-bie",
+   "t": [
+    4,
+    2
+   ],
+   "fr": "Particulièrement ; spécial",
+   "st": 0
+  },
+  {
+   "id": "h319_xuanze",
+   "h": "选择",
+   "p": "xuan-ze",
+   "t": [
+    3,
+    2
+   ],
+   "fr": "Choisir ; choix",
+   "st": 0
+  },
+  {
+   "id": "h319_duome",
+   "h": "多么",
+   "p": "duo-me",
+   "t": [
+    1,
+    0
+   ],
+   "fr": "Comme… ! (exclamation)",
+   "st": 0
+  },
+  {
+   "id": "h319_s_chule",
+   "h": "除了米饭以外，我还要一个汤",
+   "p": "chu-le mi-fan yi-wai wo hai yao yi ge tang",
+   "t": [
+    2,
+    0,
+    3,
+    4,
+    3,
+    4,
+    3,
+    2,
+    4,
+    2,
+    0,
+    1
+   ],
+   "fr": "En plus du riz, je voudrais une soupe",
+   "st": 0
+  },
+  {
+   "id": "h319_s_chuledou",
+   "h": "除了我，大家都去了",
+   "p": "chu-le wo da-jia dou qu le",
+   "t": [
+    2,
+    0,
+    3,
+    4,
+    1,
+    1,
+    4,
+    0
+   ],
+   "fr": "Tout le monde y est allé, sauf moi",
+   "st": 0
+  },
+  {
+   "id": "h319_s_chuleshangban",
+   "h": "除了上班以外，我还学汉语",
+   "p": "chu-le shang-ban yi-wai wo hai xue Han-yu",
+   "t": [
+    2,
+    0,
+    4,
+    1,
+    3,
+    4,
+    3,
+    2,
+    2,
+    4,
+    3
+   ],
+   "fr": "En plus du travail, j’apprends le chinois",
+   "st": 0,
+   "m": "Quand on te demande ce que tu fais, dis : 除了上班以外，我还学汉语。"
+  },
+  {
+   "id": "h319_s_budan",
+   "h": "她不但聪明，而且很努力",
+   "p": "ta bu-dan cong-ming er-qie hen nu-li",
+   "t": [
+    1,
+    2,
+    4,
+    1,
+    2,
+    2,
+    3,
+    3,
+    3,
+    4
+   ],
+   "fr": "Elle est intelligente, et en plus travailleuse",
+   "st": 0,
+   "s": [
+    1,
+    2,
+    4,
+    1,
+    2,
+    2,
+    2,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "id": "h319_s_budanpianyi",
+   "h": "这双鞋不但便宜，而且好看",
+   "p": "zhe shuang xie bu-dan pian-yi er-qie hao-kan",
+   "t": [
+    4,
+    1,
+    2,
+    2,
+    4,
+    2,
+    0,
+    2,
+    3,
+    3,
+    4
+   ],
+   "fr": "Ces chaussures sont pas chères, et en plus jolies",
+   "st": 0,
+   "s": [
+    4,
+    1,
+    2,
+    2,
+    4,
+    2,
+    0,
+    2,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "id": "h319_s_huozhe",
+   "h": "星期六或者星期天都可以",
+   "p": "xing-qi-liu huo-zhe xing-qi-tian dou ke-yi",
+   "t": [
+    1,
+    1,
+    4,
+    4,
+    3,
+    1,
+    1,
+    1,
+    1,
+    3,
+    3
+   ],
+   "fr": "Samedi ou dimanche, ça me va",
+   "st": 0,
+   "s": [
+    1,
+    1,
+    4,
+    4,
+    3,
+    1,
+    1,
+    1,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "id": "h319_s_niwo",
+   "h": "你或者我都可以",
+   "p": "ni huo-zhe wo dou ke-yi",
+   "t": [
+    3,
+    4,
+    3,
+    3,
+    1,
+    3,
+    3
+   ],
+   "fr": "Toi ou moi, peu importe",
+   "st": 0,
+   "s": [
+    3,
+    4,
+    2,
+    3,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "id": "h319_s_haishi",
+   "h": "你喝茶还是咖啡",
+   "p": "ni he cha hai-shi ka-fei",
+   "t": [
+    3,
+    1,
+    2,
+    2,
+    0,
+    1,
+    1
+   ],
+   "fr": "Tu bois du thé ou du café ?",
+   "st": 0
+  },
+  {
+   "id": "h319_s_haishixiuxi",
+   "h": "你还是休息吧",
+   "p": "ni hai-shi xiu-xi ba",
+   "t": [
+    3,
+    2,
+    0,
+    1,
+    0,
+    0
+   ],
+   "fr": "Tu ferais mieux de te reposer",
+   "st": 0
+  },
+  {
+   "id": "h319_s_qitaren",
+   "h": "其他人呢",
+   "p": "qi-ta ren ne",
+   "t": [
+    2,
+    1,
+    2,
+    0
+   ],
+   "fr": "Et les autres ?",
+   "st": 0
+  },
+  {
+   "id": "h319_s_qitayanse",
+   "h": "还有其他颜色吗",
+   "p": "hai you qi-ta yan-se ma",
+   "t": [
+    2,
+    3,
+    2,
+    1,
+    2,
+    4,
+    0
+   ],
+   "fr": "Il y a d’autres couleurs ?",
+   "st": 0
+  },
+  {
+   "id": "h319_s_bijiao",
+   "h": "今天比较忙",
+   "p": "jin-tian bi-jiao mang",
+   "t": [
+    1,
+    1,
+    3,
+    4,
+    2
+   ],
+   "fr": "Aujourd’hui, c’est plutôt chargé",
+   "st": 0
+  },
+  {
+   "id": "h319_s_bijiaoyixia",
+   "h": "我们比较一下",
+   "p": "wo-men bi-jiao yi-xia",
+   "t": [
+    3,
+    0,
+    3,
+    4,
+    2,
+    4
+   ],
+   "fr": "Comparons un peu",
+   "st": 0
+  },
+  {
+   "id": "h319_s_tebie",
+   "h": "这个菜特别好吃",
+   "p": "zhe-ge cai te-bie hao-chi",
+   "t": [
+    4,
+    0,
+    4,
+    4,
+    2,
+    3,
+    1
+   ],
+   "fr": "Ce plat est particulièrement bon",
+   "st": 0
+  },
+  {
+   "id": "h319_s_tebiederizi",
+   "h": "今天是特别的日子",
+   "p": "jin-tian shi te-bie de ri-zi",
+   "t": [
+    1,
+    1,
+    4,
+    4,
+    2,
+    0,
+    4,
+    0
+   ],
+   "fr": "Aujourd’hui est un jour spécial",
+   "st": 0
+  },
+  {
+   "id": "h319_s_xuanze",
+   "h": "你选择哪个",
+   "p": "ni xuan-ze na-ge",
+   "t": [
+    3,
+    3,
+    2,
+    3,
+    0
+   ],
+   "fr": "Tu choisis lequel ?",
+   "st": 0,
+   "s": [
+    2,
+    3,
+    2,
+    3,
+    0
+   ]
+  },
+  {
+   "id": "h319_s_duome",
+   "h": "多么漂亮啊",
+   "p": "duo-me piao-liang a",
+   "t": [
+    1,
+    0,
+    4,
+    0,
+    0
+   ],
+   "fr": "Comme c’est beau !",
+   "st": 0
+  }
+ ],
+ "pairs": [
+  [
+   {
+    "h": "除",
+    "p": "chu",
+    "t": 2,
+    "fr": "à part"
+   },
+   {
+    "h": "出",
+    "p": "chu",
+    "t": 1,
+    "fr": "sortir"
+   }
+  ],
+  [
+   {
+    "h": "而",
+    "p": "er",
+    "t": 2,
+    "fr": "et (而且)"
+   },
+   {
+    "h": "二",
+    "p": "er",
+    "t": 4,
+    "fr": "deux"
+   }
+  ]
+ ],
+ "chars": [
+  {
+   "c": "除",
+   "p": "chú",
+   "m": "enlever, à part",
+   "r": "阝",
+   "rm": "colline"
+  },
+  {
+   "c": "而",
+   "p": "ér",
+   "m": "et, mais",
+   "r": "而",
+   "rm": "barbe"
+  },
+  {
+   "c": "且",
+   "p": "qiě",
+   "m": "de plus",
+   "r": "一",
+   "rm": "un"
+  },
+  {
+   "c": "或",
+   "p": "huò",
+   "m": "ou",
+   "r": "戈",
+   "rm": "hallebarde"
+  },
+  {
+   "c": "较",
+   "p": "jiào",
+   "m": "comparer",
+   "r": "车",
+   "rm": "véhicule"
+  },
+  {
+   "c": "特",
+   "p": "tè",
+   "m": "spécial",
+   "r": "牛",
+   "rm": "bœuf"
+  },
+  {
+   "c": "选",
+   "p": "xuǎn",
+   "m": "choisir",
+   "r": "辶",
+   "rm": "marche"
+  },
+  {
+   "c": "择",
+   "p": "zé",
+   "m": "choisir",
+   "r": "扌",
+   "rm": "main"
+  }
+ ],
+ "convs": [
+  {
+   "id": "hsk3-cantine",
+   "st": 0,
+   "title": "À la cantine, on choisit",
+   "who": "食堂阿姨",
+   "whoFr": "Dame de la cantine",
+   "intro": "Midi, à la cantine de l’usine. La dame de la cantine te sert.",
+   "start": "a",
+   "nodes": {
+    "a": {
+     "h": "你要米饭还是面条？",
+     "p": "Nǐ yào mǐfàn háishi miàntiáo?",
+     "fr": "Tu veux du riz ou des nouilles ?",
+     "o": [
+      {
+       "h": "米饭。除了米饭以外，我还要一个汤。",
+       "p": "Mǐfàn. Chúle mǐfàn yǐwài, wǒ hái yào yí ge tāng.",
+       "fr": "Du riz. Et en plus du riz, je voudrais une soupe.",
+       "ok": 1,
+       "n": "b"
+      },
+      {
+       "h": "我要米饭还是汤。",
+       "p": "Wǒ yào mǐfàn háishi tāng.",
+       "fr": "(还是 mal employé)",
+       "fix": "还是 sert à poser une question. Ici, dis : « 我要米饭，还要一个汤 »."
+      }
+     ]
+    },
+    "b": {
+     "h": "今天的鱼特别好吃，不但新鲜，而且不贵。",
+     "p": "Jīntiān de yú tèbié hǎochī, búdàn xīnxiān, érqiě bú guì.",
+     "fr": "Le poisson est particulièrement bon aujourd’hui : frais, et en plus pas cher.",
+     "o": [
+      {
+       "h": "那我要鱼！",
+       "p": "Nà wǒ yào yú!",
+       "fr": "Alors je prends du poisson !",
+       "ok": 1,
+       "n": "c"
+      },
+      {
+       "h": "那我不但要鱼。",
+       "p": "Nà wǒ búdàn yào yú.",
+       "fr": "(phrase pas finie)",
+       "fix": "不但 va avec 而且. Ici, dis simplement : « 那我要鱼！ »"
+      }
+     ]
+    },
+    "c": {
+     "h": "其他人呢？你的同事要什么？",
+     "p": "Qítā rén ne? Nǐ de tóngshì yào shénme?",
+     "fr": "Et les autres ? Ta collègue veut quoi ?",
+     "o": [
+      {
+       "h": "她吃米饭或者面条都可以。",
+       "p": "Tā chī mǐfàn huòzhě miàntiáo dōu kěyǐ.",
+       "fr": "Du riz ou des nouilles, ça lui va.",
+       "ok": 1,
+       "n": "end"
+      },
+      {
+       "h": "她米饭或者面条吃都可以。",
+       "p": "Tā mǐfàn huòzhě miàntiáo chī dōu kěyǐ.",
+       "fr": "(mauvais ordre)",
+       "fix": "Le verbe vient avant : « 她吃米饭或者面条都可以 »."
+      }
+     ]
+    },
+    "end": {
+     "h": "好，给你们，多吃点儿！",
+     "p": "Hǎo, gěi nǐmen, duō chī diǎnr!",
+     "fr": "Voilà pour vous, mangez bien !",
+     "end": 1
+    }
+   }
+  }
+ ]
+}

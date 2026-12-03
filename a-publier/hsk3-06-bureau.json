@@ -1,0 +1,614 @@
+{
+ "branch": "hsk",
+ "level": 3,
+ "title": "HSK 3 · 6 — Au bureau : réunions et e-mails",
+ "desc": "Monter au bureau, participer à une réunion, répondre au téléphone, dire les étapes dans l’ordre. 16 mots HSK 3 et 13 phrases.",
+ "grammar": {
+  "title": "先… 然后… 最后… : « d’abord, ensuite, enfin »",
+  "explain": "Pour donner les étapes dans l’ordre : 先 (d’abord), 然后 (ensuite), 最后 (enfin). 先 se met juste devant le verbe : 我先走了 = je pars avant vous.",
+  "examples": [
+   {
+    "h": "先洗手，然后吃饭。",
+    "p": "Xiān xǐ shǒu, ránhòu chī fàn.",
+    "fr": "D’abord on se lave les mains, ensuite on mange."
+   },
+   {
+    "h": "你先看一下，然后告诉我。",
+    "p": "Nǐ xiān kàn yíxià, ránhòu gàosu wǒ.",
+    "fr": "Regarde d’abord, puis dis-moi."
+   },
+   {
+    "h": "先检查，然后装箱，最后写数字。",
+    "p": "Xiān jiǎnchá, ránhòu zhuāng xiāng, zuìhòu xiě shùzì.",
+    "fr": "D’abord on contrôle, puis on met en carton, enfin on note le nombre."
+   },
+   {
+    "h": "我先走了。",
+    "p": "Wǒ xiān zǒu le.",
+    "fr": "Je pars (avant vous)."
+   }
+  ],
+  "tip": "En Chine, le rez-de-chaussée s’appelle 一楼. Donc 三楼 = notre 2e étage ! 层 sert à compter les étages : 这个楼有五层."
+ },
+ "items": [
+  {
+   "id": "h306_bangongshi",
+   "h": "办公室",
+   "p": "ban-gong-shi",
+   "t": [
+    4,
+    1,
+    4
+   ],
+   "fr": "Bureau (la pièce)",
+   "st": 0
+  },
+  {
+   "id": "h306_huiyi",
+   "h": "会议",
+   "p": "hui-yi",
+   "t": [
+    4,
+    4
+   ],
+   "fr": "Réunion",
+   "st": 0
+  },
+  {
+   "id": "h306_canjia",
+   "h": "参加",
+   "p": "can-jia",
+   "t": [
+    1,
+    1
+   ],
+   "fr": "Participer",
+   "st": 0
+  },
+  {
+   "id": "h306_jieshu",
+   "h": "结束",
+   "p": "jie-shu",
+   "t": [
+    2,
+    4
+   ],
+   "fr": "Finir, se terminer",
+   "st": 0
+  },
+  {
+   "id": "h306_lou",
+   "h": "楼",
+   "p": "lou",
+   "t": [
+    2
+   ],
+   "fr": "Bâtiment ; étage",
+   "st": 0
+  },
+  {
+   "id": "h306_ceng",
+   "h": "层",
+   "p": "ceng",
+   "t": [
+    2
+   ],
+   "fr": "Étage (pour compter)",
+   "st": 0
+  },
+  {
+   "id": "h306_dianti",
+   "h": "电梯",
+   "p": "dian-ti",
+   "t": [
+    4,
+    1
+   ],
+   "fr": "Ascenseur",
+   "st": 0
+  },
+  {
+   "id": "h306_xian",
+   "h": "先",
+   "p": "xian",
+   "t": [
+    1
+   ],
+   "fr": "D’abord",
+   "st": 0
+  },
+  {
+   "id": "h306_ranhou",
+   "h": "然后",
+   "p": "ran-hou",
+   "t": [
+    2,
+    4
+   ],
+   "fr": "Ensuite",
+   "st": 0
+  },
+  {
+   "id": "h306_zuihou",
+   "h": "最后",
+   "p": "zui-hou",
+   "t": [
+    4,
+    4
+   ],
+   "fr": "Enfin, en dernier",
+   "st": 0
+  },
+  {
+   "id": "h306_mashang",
+   "h": "马上",
+   "p": "ma-shang",
+   "t": [
+    3,
+    4
+   ],
+   "fr": "Tout de suite",
+   "st": 0
+  },
+  {
+   "id": "h306_gangcai",
+   "h": "刚才",
+   "p": "gang-cai",
+   "t": [
+    1,
+    2
+   ],
+   "fr": "Tout à l’heure (il y a un instant)",
+   "st": 0
+  },
+  {
+   "id": "h306_youjian",
+   "h": "电子邮件",
+   "p": "dian-zi you-jian",
+   "t": [
+    4,
+    3,
+    2,
+    4
+   ],
+   "fr": "E-mail",
+   "st": 0
+  },
+  {
+   "id": "h306_guanyu",
+   "h": "关于",
+   "p": "guan-yu",
+   "t": [
+    1,
+    2
+   ],
+   "fr": "Au sujet de, à propos de",
+   "st": 0
+  },
+  {
+   "id": "h306_ban",
+   "h": "班",
+   "p": "ban",
+   "t": [
+    1
+   ],
+   "fr": "Équipe, poste (de travail) ; classe",
+   "st": 0
+  },
+  {
+   "id": "h306_jie",
+   "h": "接",
+   "p": "jie",
+   "t": [
+    1
+   ],
+   "fr": "Répondre (au téléphone) ; aller chercher",
+   "st": 0
+  },
+  {
+   "id": "h306_s_bangongshi",
+   "h": "经理在办公室",
+   "p": "jing-li zai ban-gong-shi",
+   "t": [
+    1,
+    3,
+    4,
+    4,
+    1,
+    4
+   ],
+   "fr": "Le directeur est dans son bureau",
+   "st": 0
+  },
+  {
+   "id": "h306_s_sanlou",
+   "h": "办公室在三楼",
+   "p": "ban-gong-shi zai san lou",
+   "t": [
+    4,
+    1,
+    4,
+    4,
+    1,
+    2
+   ],
+   "fr": "Le bureau est au 2e étage (三楼)",
+   "st": 0
+  },
+  {
+   "id": "h306_s_kaihui",
+   "h": "下午三点开会",
+   "p": "xia-wu san dian kai hui",
+   "t": [
+    4,
+    3,
+    1,
+    3,
+    1,
+    4
+   ],
+   "fr": "Réunion à 15 h",
+   "st": 0
+  },
+  {
+   "id": "h306_s_canjia",
+   "h": "我也参加会议吗",
+   "p": "wo ye can-jia hui-yi ma",
+   "t": [
+    3,
+    3,
+    1,
+    1,
+    4,
+    4,
+    0
+   ],
+   "fr": "Je participe aussi à la réunion ?",
+   "st": 0,
+   "s": [
+    2,
+    3,
+    1,
+    1,
+    4,
+    4,
+    0
+   ]
+  },
+  {
+   "id": "h306_s_jieshu",
+   "h": "会议几点结束",
+   "p": "hui-yi ji dian jie-shu",
+   "t": [
+    4,
+    4,
+    3,
+    3,
+    2,
+    4
+   ],
+   "fr": "La réunion finit à quelle heure ?",
+   "st": 0,
+   "s": [
+    4,
+    4,
+    2,
+    3,
+    2,
+    4
+   ]
+  },
+  {
+   "id": "h306_s_mashang",
+   "h": "我马上来",
+   "p": "wo ma-shang lai",
+   "t": [
+    3,
+    3,
+    4,
+    2
+   ],
+   "fr": "J’arrive tout de suite",
+   "st": 0,
+   "s": [
+    2,
+    3,
+    4,
+    2
+   ],
+   "m": "Quand ton chef t’appelle, réponds : 我马上来！"
+  },
+  {
+   "id": "h306_s_gangcai",
+   "h": "刚才谁打电话了",
+   "p": "gang-cai shei da dian-hua le",
+   "t": [
+    1,
+    2,
+    2,
+    3,
+    4,
+    4,
+    0
+   ],
+   "fr": "Qui a appelé tout à l’heure ?",
+   "st": 0
+  },
+  {
+   "id": "h306_s_jiedianhua",
+   "h": "我去接电话",
+   "p": "wo qu jie dian-hua",
+   "t": [
+    3,
+    4,
+    1,
+    4,
+    4
+   ],
+   "fr": "Je vais répondre au téléphone",
+   "st": 0
+  },
+  {
+   "id": "h306_s_xianranhou",
+   "h": "先洗手，然后吃饭",
+   "p": "xian xi shou ran-hou chi fan",
+   "t": [
+    1,
+    3,
+    3,
+    2,
+    4,
+    1,
+    4
+   ],
+   "fr": "D’abord on se lave les mains, ensuite on mange",
+   "st": 0,
+   "s": [
+    1,
+    2,
+    3,
+    2,
+    4,
+    1,
+    4
+   ]
+  },
+  {
+   "id": "h306_s_youjian",
+   "h": "我给你发电子邮件",
+   "p": "wo gei ni fa dian-zi you-jian",
+   "t": [
+    3,
+    3,
+    3,
+    1,
+    4,
+    3,
+    2,
+    4
+   ],
+   "fr": "Je t’envoie un e-mail",
+   "st": 0,
+   "s": [
+    2,
+    2,
+    3,
+    1,
+    4,
+    3,
+    2,
+    4
+   ]
+  },
+  {
+   "id": "h306_s_guanyu",
+   "h": "关于加班的事",
+   "p": "guan-yu jia ban de shi",
+   "t": [
+    1,
+    2,
+    1,
+    1,
+    0,
+    4
+   ],
+   "fr": "Au sujet des heures supplémentaires",
+   "st": 0
+  },
+  {
+   "id": "h306_s_wanban",
+   "h": "我上晚班",
+   "p": "wo shang wan ban",
+   "t": [
+    3,
+    4,
+    3,
+    1
+   ],
+   "fr": "Je suis dans l’équipe du soir",
+   "st": 0
+  },
+  {
+   "id": "h306_s_dianti",
+   "h": "我们坐电梯吧",
+   "p": "wo-men zuo dian-ti ba",
+   "t": [
+    3,
+    0,
+    4,
+    4,
+    1,
+    0
+   ],
+   "fr": "Prenons l’ascenseur",
+   "st": 0
+  }
+ ],
+ "pairs": [
+  [
+   {
+    "h": "接",
+    "p": "jie",
+    "t": 1,
+    "fr": "répondre, aller chercher"
+   },
+   {
+    "h": "姐",
+    "p": "jie",
+    "t": 3,
+    "fr": "grande sœur"
+   }
+  ],
+  [
+   {
+    "h": "先",
+    "p": "xian",
+    "t": 1,
+    "fr": "d’abord"
+   },
+   {
+    "h": "线",
+    "p": "xian",
+    "t": 4,
+    "fr": "fil"
+   }
+  ]
+ ],
+ "chars": [
+  {
+   "c": "办",
+   "p": "bàn",
+   "m": "faire, s’occuper de",
+   "r": "力",
+   "rm": "force"
+  },
+  {
+   "c": "室",
+   "p": "shì",
+   "m": "pièce",
+   "r": "宀",
+   "rm": "toit"
+  },
+  {
+   "c": "楼",
+   "p": "lóu",
+   "m": "bâtiment, étage",
+   "r": "木",
+   "rm": "bois"
+  },
+  {
+   "c": "层",
+   "p": "céng",
+   "m": "étage",
+   "r": "尸",
+   "rm": "abri"
+  },
+  {
+   "c": "梯",
+   "p": "tī",
+   "m": "échelle, escalier",
+   "r": "木",
+   "rm": "bois"
+  },
+  {
+   "c": "刚",
+   "p": "gāng",
+   "m": "à l’instant",
+   "r": "刂",
+   "rm": "couteau"
+  },
+  {
+   "c": "然",
+   "p": "rán",
+   "m": "ainsi",
+   "r": "灬",
+   "rm": "feu"
+  },
+  {
+   "c": "结",
+   "p": "jié",
+   "m": "nouer, finir",
+   "r": "纟",
+   "rm": "soie"
+  }
+ ],
+ "convs": [
+  {
+   "id": "hsk3-reunion",
+   "st": 0,
+   "title": "Une réunion avec le directeur",
+   "who": "秘书",
+   "whoFr": "Secrétaire",
+   "intro": "La secrétaire du directeur vient te voir à l’atelier.",
+   "start": "a",
+   "nodes": {
+    "a": {
+     "h": "{name}，下午三点在办公室开会，你也参加。",
+     "p": "{name}, xiàwǔ sān diǎn zài bàngōngshì kāi huì, nǐ yě cānjiā.",
+     "fr": "{name}, réunion à 15 h au bureau, tu y participes aussi.",
+     "o": [
+      {
+       "h": "好的。办公室在几楼？",
+       "p": "Hǎo de. Bàngōngshì zài jǐ lóu?",
+       "fr": "D’accord. Le bureau est à quel étage ?",
+       "ok": 1,
+       "n": "b"
+      },
+      {
+       "h": "好的。办公室在几楼吗？",
+       "p": "Hǎo de. Bàngōngshì zài jǐ lóu ma?",
+       "fr": "(un mot en trop)",
+       "fix": "Avec 几, pas de 吗 : « 办公室在几楼？ »"
+      }
+     ]
+    },
+    "b": {
+     "h": "在三楼。你可以坐电梯。",
+     "p": "Zài sān lóu. Nǐ kěyǐ zuò diàntī.",
+     "fr": "Au 2e étage (三楼). Tu peux prendre l’ascenseur.",
+     "o": [
+      {
+       "h": "会议是关于什么的？",
+       "p": "Huìyì shì guānyú shénme de?",
+       "fr": "La réunion, c’est à propos de quoi ?",
+       "ok": 1,
+       "n": "c"
+      },
+      {
+       "h": "会议关于是什么？",
+       "p": "Huìyì guānyú shì shénme?",
+       "fr": "(mauvais ordre)",
+       "fix": "Dis : « 会议是关于什么的？ »"
+      }
+     ]
+    },
+    "c": {
+     "h": "关于新的工作时间。先开会，然后一起吃饭。",
+     "p": "Guānyú xīn de gōngzuò shíjiān. Xiān kāi huì, ránhòu yìqǐ chī fàn.",
+     "fr": "Des nouveaux horaires. D’abord la réunion, ensuite on mange ensemble.",
+     "o": [
+      {
+       "h": "好的，我三点以前到。",
+       "p": "Hǎo de, wǒ sān diǎn yǐqián dào.",
+       "fr": "D’accord, j’arrive avant 15 h.",
+       "ok": 1,
+       "n": "end"
+      },
+      {
+       "h": "好的，我然后到。",
+       "p": "Hǎo de, wǒ ránhòu dào.",
+       "fr": "(phrase pas claire)",
+       "fix": "Dis simplement l’heure : « 好的，我三点以前到 »."
+      }
+     ]
+    },
+    "end": {
+     "h": "好，一会儿见！",
+     "p": "Hǎo, yíhuìr jiàn!",
+     "fr": "Bien, à tout à l’heure !",
+     "end": 1
+    }
+   }
+  }
+ ]
+}

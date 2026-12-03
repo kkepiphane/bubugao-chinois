@@ -1,0 +1,639 @@
+{
+ "branch": "hsk",
+ "level": 3,
+ "title": "HSK 3 · 20 — Ton avenir, ta promotion",
+ "desc": "Faire des efforts, améliorer ton niveau, saisir ta chance, décider : parler de ton projet de devenir cheffe d’équipe. 11 mots HSK 3 et 16 phrases.",
+ "grammar": {
+  "title": "为了 + but : « pour… »",
+  "explain": "为了 + but se met au début de la phrase : 为了升职，我努力学汉语 = pour avoir une promotion, j’apprends le chinois. 为 + personne = « pour quelqu’un » : 我为家人工作.",
+  "examples": [
+   {
+    "h": "为了升职，我努力学汉语。",
+    "p": "Wèile shēngzhí, wǒ nǔlì xué Hànyǔ.",
+    "fr": "Pour avoir une promotion, j’apprends le chinois avec ardeur."
+   },
+   {
+    "h": "为了健康，我每天锻炼。",
+    "p": "Wèile jiànkāng, wǒ měitiān duànliàn.",
+    "fr": "Pour ma santé, je fais du sport chaque jour."
+   },
+   {
+    "h": "我为我的家人工作。",
+    "p": "Wǒ wèi wǒ de jiārén gōngzuò.",
+    "fr": "Je travaille pour ma famille."
+   },
+   {
+    "h": "我们一步步地来。",
+    "p": "Wǒmen yíbùbù de lái.",
+    "fr": "Allons-y pas à pas."
+   }
+  ],
+  "tip": "地 (de) se met entre un adjectif et un verbe : 认真地检查 = contrôler sérieusement, 慢慢地说 = parler lentement. 得 (de) se met après le verbe : 说得很好."
+ },
+ "items": [
+  {
+   "id": "h320_weile",
+   "h": "为了",
+   "p": "wei-le",
+   "t": [
+    4,
+    0
+   ],
+   "fr": "Pour, afin de",
+   "st": 0
+  },
+  {
+   "id": "h320_wei",
+   "h": "为",
+   "p": "wei",
+   "t": [
+    4
+   ],
+   "fr": "Pour (quelqu’un)",
+   "st": 0
+  },
+  {
+   "id": "h320_renzhen",
+   "h": "认真",
+   "p": "ren-zhen",
+   "t": [
+    4,
+    1
+   ],
+   "fr": "Sérieux, consciencieux",
+   "st": 0
+  },
+  {
+   "id": "h320_nuli",
+   "h": "努力",
+   "p": "nu-li",
+   "t": [
+    3,
+    4
+   ],
+   "fr": "Faire des efforts",
+   "st": 0
+  },
+  {
+   "id": "h320_yibubude",
+   "h": "一步步地",
+   "p": "yi-bu-bu-de",
+   "t": [
+    2,
+    4,
+    4,
+    0
+   ],
+   "fr": "Pas à pas (地 relie un mot au verbe qui suit)",
+   "st": 0
+  },
+  {
+   "id": "h320_tigao",
+   "h": "提高",
+   "p": "ti-gao",
+   "t": [
+    2,
+    1
+   ],
+   "fr": "Améliorer, augmenter",
+   "st": 0
+  },
+  {
+   "id": "h320_shuiping",
+   "h": "水平",
+   "p": "shui-ping",
+   "t": [
+    3,
+    2
+   ],
+   "fr": "Niveau",
+   "st": 0
+  },
+  {
+   "id": "h320_jihui",
+   "h": "机会",
+   "p": "ji-hui",
+   "t": [
+    1,
+    4
+   ],
+   "fr": "Occasion, chance",
+   "st": 0
+  },
+  {
+   "id": "h320_jueding",
+   "h": "决定",
+   "p": "jue-ding",
+   "t": [
+    2,
+    4
+   ],
+   "fr": "Décider ; décision",
+   "st": 0
+  },
+  {
+   "id": "h320_dasuan",
+   "h": "打算",
+   "p": "da-suan",
+   "t": [
+    3,
+    4
+   ],
+   "fr": "Compter (faire), avoir l’intention",
+   "st": 0
+  },
+  {
+   "id": "h320_bixu",
+   "h": "必须",
+   "p": "bi-xu",
+   "t": [
+    4,
+    1
+   ],
+   "fr": "Devoir absolument",
+   "st": 0
+  },
+  {
+   "id": "h320_s_weile",
+   "h": "为了升职，我努力学汉语",
+   "p": "wei-le sheng-zhi wo nu-li xue Han-yu",
+   "t": [
+    4,
+    0,
+    1,
+    2,
+    3,
+    3,
+    4,
+    2,
+    4,
+    3
+   ],
+   "fr": "Pour avoir une promotion, j’apprends le chinois",
+   "st": 0,
+   "s": [
+    4,
+    0,
+    1,
+    2,
+    2,
+    3,
+    4,
+    2,
+    4,
+    3
+   ]
+  },
+  {
+   "id": "h320_s_wei",
+   "h": "我为我的家人工作",
+   "p": "wo wei wo de jia-ren gong-zuo",
+   "t": [
+    3,
+    4,
+    3,
+    0,
+    1,
+    2,
+    1,
+    4
+   ],
+   "fr": "Je travaille pour ma famille",
+   "st": 0
+  },
+  {
+   "id": "h320_s_renzhen",
+   "h": "她工作很认真",
+   "p": "ta gong-zuo hen ren-zhen",
+   "t": [
+    1,
+    1,
+    4,
+    3,
+    4,
+    1
+   ],
+   "fr": "Elle travaille très sérieusement",
+   "st": 0
+  },
+  {
+   "id": "h320_s_yibubude",
+   "h": "我们一步步地来",
+   "p": "wo-men yi-bu-bu-de lai",
+   "t": [
+    3,
+    0,
+    2,
+    4,
+    4,
+    0,
+    2
+   ],
+   "fr": "Allons-y pas à pas",
+   "st": 0
+  },
+  {
+   "id": "h320_s_nuli",
+   "h": "我会更努力",
+   "p": "wo hui geng nu-li",
+   "t": [
+    3,
+    4,
+    4,
+    3,
+    4
+   ],
+   "fr": "Je vais faire encore plus d’efforts",
+   "st": 0
+  },
+  {
+   "id": "h320_s_tigao",
+   "h": "我想提高汉语水平",
+   "p": "wo xiang ti-gao Han-yu shui-ping",
+   "t": [
+    3,
+    3,
+    2,
+    1,
+    4,
+    3,
+    3,
+    2
+   ],
+   "fr": "Je veux améliorer mon niveau de chinois",
+   "st": 0,
+   "s": [
+    2,
+    3,
+    2,
+    1,
+    4,
+    2,
+    3,
+    2
+   ]
+  },
+  {
+   "id": "h320_s_shuiping",
+   "h": "你的水平越来越高了",
+   "p": "ni de shui-ping yue lai yue gao le",
+   "t": [
+    3,
+    0,
+    3,
+    2,
+    4,
+    2,
+    4,
+    1,
+    0
+   ],
+   "fr": "Ton niveau est de plus en plus élevé",
+   "st": 0
+  },
+  {
+   "id": "h320_s_jihui",
+   "h": "这是一个好机会",
+   "p": "zhe shi yi ge hao ji-hui",
+   "t": [
+    4,
+    4,
+    2,
+    0,
+    3,
+    1,
+    4
+   ],
+   "fr": "C’est une belle occasion",
+   "st": 0
+  },
+  {
+   "id": "h320_s_xiexiejihui",
+   "h": "谢谢你给我这个机会",
+   "p": "xie-xie ni gei wo zhe-ge ji-hui",
+   "t": [
+    4,
+    0,
+    3,
+    3,
+    3,
+    4,
+    0,
+    1,
+    4
+   ],
+   "fr": "Merci de me donner cette chance",
+   "st": 0,
+   "s": [
+    4,
+    0,
+    2,
+    2,
+    3,
+    4,
+    0,
+    1,
+    4
+   ]
+  },
+  {
+   "id": "h320_s_jueding",
+   "h": "我决定了",
+   "p": "wo jue-ding le",
+   "t": [
+    3,
+    2,
+    4,
+    0
+   ],
+   "fr": "J’ai pris ma décision",
+   "st": 0
+  },
+  {
+   "id": "h320_s_dasuan",
+   "h": "你打算做什么",
+   "p": "ni da-suan zuo shen-me",
+   "t": [
+    3,
+    3,
+    4,
+    4,
+    2,
+    0
+   ],
+   "fr": "Qu’est-ce que tu comptes faire ?",
+   "st": 0,
+   "s": [
+    2,
+    3,
+    4,
+    4,
+    2,
+    0
+   ]
+  },
+  {
+   "id": "h320_s_kaoshi",
+   "h": "我打算明年参加考试",
+   "p": "wo da-suan ming-nian can-jia kao-shi",
+   "t": [
+    3,
+    3,
+    4,
+    2,
+    2,
+    1,
+    1,
+    3,
+    4
+   ],
+   "fr": "Je compte passer l’examen l’année prochaine",
+   "st": 0,
+   "s": [
+    2,
+    3,
+    4,
+    2,
+    2,
+    1,
+    1,
+    3,
+    4
+   ]
+  },
+  {
+   "id": "h320_s_bixu",
+   "h": "我们必须准时",
+   "p": "wo-men bi-xu zhun-shi",
+   "t": [
+    3,
+    0,
+    4,
+    1,
+    3,
+    2
+   ],
+   "fr": "Nous devons absolument être à l’heure",
+   "st": 0
+  },
+  {
+   "id": "h320_s_zuzhang",
+   "h": "我想当组长",
+   "p": "wo xiang dang zu-zhang",
+   "t": [
+    3,
+    3,
+    1,
+    3,
+    3
+   ],
+   "fr": "Je veux devenir cheffe d’équipe",
+   "st": 0,
+   "s": [
+    2,
+    3,
+    1,
+    2,
+    3
+   ],
+   "m": "Quand ton chef te demande tes projets, ose lui dire : 我想当组长。"
+  },
+  {
+   "id": "h320_s_yiding",
+   "h": "我一定能做到",
+   "p": "wo yi-ding neng zuo-dao",
+   "t": [
+    3,
+    2,
+    4,
+    2,
+    4,
+    4
+   ],
+   "fr": "J’y arriverai, c’est sûr",
+   "st": 0
+  },
+  {
+   "id": "h320_s_jiayou",
+   "h": "为自己加油",
+   "p": "wei zi-ji jia-you",
+   "t": [
+    4,
+    4,
+    3,
+    1,
+    2
+   ],
+   "fr": "Encourage-toi toi-même !",
+   "st": 0
+  }
+ ],
+ "pairs": [
+  [
+   {
+    "h": "必",
+    "p": "bi",
+    "t": 4,
+    "fr": "devoir (必须)"
+   },
+   {
+    "h": "鼻",
+    "p": "bi",
+    "t": 2,
+    "fr": "nez (鼻子)"
+   }
+  ],
+  [
+   {
+    "h": "机",
+    "p": "ji",
+    "t": 1,
+    "fr": "machine, occasion"
+   },
+   {
+    "h": "几",
+    "p": "ji",
+    "t": 3,
+    "fr": "combien"
+   }
+  ]
+ ],
+ "chars": [
+  {
+   "c": "认",
+   "p": "rèn",
+   "m": "reconnaître",
+   "r": "讠",
+   "rm": "parole"
+  },
+  {
+   "c": "努",
+   "p": "nǔ",
+   "m": "faire effort",
+   "r": "力",
+   "rm": "force"
+  },
+  {
+   "c": "提",
+   "p": "tí",
+   "m": "soulever",
+   "r": "扌",
+   "rm": "main"
+  },
+  {
+   "c": "机",
+   "p": "jī",
+   "m": "machine ; occasion",
+   "r": "木",
+   "rm": "bois"
+  },
+  {
+   "c": "定",
+   "p": "dìng",
+   "m": "fixer, décider",
+   "r": "宀",
+   "rm": "toit"
+  },
+  {
+   "c": "算",
+   "p": "suàn",
+   "m": "compter, calculer",
+   "r": "⺮",
+   "rm": "bambou"
+  },
+  {
+   "c": "必",
+   "p": "bì",
+   "m": "forcément",
+   "r": "心",
+   "rm": "cœur"
+  }
+ ],
+ "convs": [
+  {
+   "id": "hsk3-promotion",
+   "st": 0,
+   "title": "L’entretien pour devenir cheffe d’équipe",
+   "who": "陈经理",
+   "whoFr": "Directeur",
+   "intro": "Le directeur cherche une nouvelle cheffe d’équipe. Il te reçoit dans son bureau.",
+   "start": "a",
+   "nodes": {
+    "a": {
+     "h": "{name}，你为什么想当组长？",
+     "p": "{name}, nǐ wèishénme xiǎng dāng zǔzhǎng?",
+     "fr": "{name}, pourquoi veux-tu devenir cheffe d’équipe ?",
+     "o": [
+      {
+       "h": "因为我工作很认真，而且我想提高自己。",
+       "p": "Yīnwèi wǒ gōngzuò hěn rènzhēn, érqiě wǒ xiǎng tígāo zìjǐ.",
+       "fr": "Parce que je travaille sérieusement, et je veux progresser.",
+       "ok": 1,
+       "n": "b"
+      },
+      {
+       "h": "因为组长的钱多。",
+       "p": "Yīnwèi zǔzhǎng de qián duō.",
+       "fr": "Parce que les chefs gagnent plus.",
+       "fix": "C’est peut-être vrai, mais parle plutôt de tes qualités : « 因为我工作很认真，而且我想提高自己 »."
+      }
+     ]
+    },
+    "b": {
+     "h": "你的汉语水平怎么样？",
+     "p": "Nǐ de Hànyǔ shuǐpíng zěnmeyàng?",
+     "fr": "Et ton niveau de chinois ?",
+     "o": [
+      {
+       "h": "为了这个工作，我每天学汉语。",
+       "p": "Wèile zhège gōngzuò, wǒ měitiān xué Hànyǔ.",
+       "fr": "Pour ce poste, j’apprends le chinois tous les jours.",
+       "ok": 1,
+       "n": "c"
+      },
+      {
+       "h": "我学汉语为了这个工作。",
+       "p": "Wǒ xué Hànyǔ wèile zhège gōngzuò.",
+       "fr": "(为了 mal placé)",
+       "fix": "为了 + but se met au début : « 为了这个工作，我每天学汉语 »."
+      }
+     ]
+    },
+    "c": {
+     "h": "很好。如果你当了组长，你打算怎么做？",
+     "p": "Hěn hǎo. Rúguǒ nǐ dāng le zǔzhǎng, nǐ dǎsuàn zěnme zuò?",
+     "fr": "Très bien. Si tu deviens cheffe d’équipe, comment comptes-tu faire ?",
+     "o": [
+      {
+       "h": "我打算先了解大家的问题，然后一起解决。",
+       "p": "Wǒ dǎsuàn xiān liǎojiě dàjiā de wèntí, ránhòu yìqǐ jiějué.",
+       "fr": "Je compte d’abord écouter les problèmes de chacun, puis les résoudre ensemble.",
+       "ok": 1,
+       "n": "end"
+      },
+      {
+       "h": "我打算一个人做所有的工作。",
+       "p": "Wǒ dǎsuàn yí ge rén zuò suǒyǒu de gōngzuò.",
+       "fr": "Je compte faire tout le travail toute seule.",
+       "fix": "Une cheffe d’équipe travaille avec son équipe ! Dis : « 我打算先了解大家的问题，然后一起解决 »."
+      }
+     ]
+    },
+    "end": {
+     "h": "我决定了：你来当组长。恭喜你！",
+     "p": "Wǒ juédìng le: nǐ lái dāng zǔzhǎng. Gōngxǐ nǐ!",
+     "fr": "C’est décidé : tu seras cheffe d’équipe. Félicitations !",
+     "end": 1
+    }
+   }
+  }
+ ],
+ "bonus": [
+  {
+   "h": "功夫不负有心人",
+   "p": "gōngfu bú fù yǒuxīnrén",
+   "fr": "Les efforts finissent toujours par payer",
+   "note": "Tu as fini le parcours HSK 3. 恭喜！"
+  }
+ ]
+}

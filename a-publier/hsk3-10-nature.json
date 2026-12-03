@@ -1,0 +1,588 @@
+{
+ "branch": "hsk",
+ "level": 3,
+ "title": "HSK 3 · 10 — Nature, animaux et sortie",
+ "desc": "Arbres, fleurs, animaux, randonnée, vélo et photos, et dire « encore plus… que ». 13 mots HSK 3 et 14 phrases.",
+ "grammar": {
+  "title": "A 比 B 更 + adjectif : « encore plus… que »",
+  "explain": "Tu connais déjà 比. Avec 更, tu dis « encore plus » : 北京比洛美更冷 = Pékin est encore plus froid que Lomé. 更 se met juste devant l’adjectif. Attention : jamais 很 avec 比.",
+  "examples": [
+   {
+    "h": "北京比洛美更冷。",
+    "p": "Běijīng bǐ Luòměi gèng lěng.",
+    "fr": "Pékin est encore plus froid que Lomé."
+   },
+   {
+    "h": "这双鞋更便宜。",
+    "p": "Zhè shuāng xié gèng piányi.",
+    "fr": "Cette paire est encore moins chère."
+   },
+   {
+    "h": "骑摩托车比走路更快。",
+    "p": "Qí mótuōchē bǐ zǒu lù gèng kuài.",
+    "fr": "À moto, c’est encore plus rapide qu’à pied."
+   },
+   {
+    "h": "我更喜欢熊猫。",
+    "p": "Wǒ gèng xǐhuan xióngmāo.",
+    "fr": "Je préfère les pandas."
+   }
+  ],
+  "tip": "骑 = monter à califourchon : 骑马 (cheval), 骑自行车 (vélo), 骑摩托车 (moto). Pour la voiture ou le bus, on dit 坐."
+ },
+ "items": [
+  {
+   "id": "h310_cao",
+   "h": "草",
+   "p": "cao",
+   "t": [
+    3
+   ],
+   "fr": "Herbe",
+   "st": 0
+  },
+  {
+   "id": "h310_shu",
+   "h": "树",
+   "p": "shu",
+   "t": [
+    4
+   ],
+   "fr": "Arbre",
+   "st": 0
+  },
+  {
+   "id": "h310_hua",
+   "h": "花",
+   "p": "hua",
+   "t": [
+    1
+   ],
+   "fr": "Fleur",
+   "st": 0
+  },
+  {
+   "id": "h310_dongwu",
+   "h": "动物",
+   "p": "dong-wu",
+   "t": [
+    4,
+    4
+   ],
+   "fr": "Animal",
+   "st": 0
+  },
+  {
+   "id": "h310_xiongmao",
+   "h": "熊猫",
+   "p": "xiong-mao",
+   "t": [
+    2,
+    1
+   ],
+   "fr": "Panda",
+   "st": 0
+  },
+  {
+   "id": "h310_niao",
+   "h": "鸟",
+   "p": "niao",
+   "t": [
+    3
+   ],
+   "fr": "Oiseau",
+   "st": 0
+  },
+  {
+   "id": "h310_ma",
+   "h": "马",
+   "p": "ma",
+   "t": [
+    3
+   ],
+   "fr": "Cheval",
+   "st": 0
+  },
+  {
+   "id": "h310_he",
+   "h": "河",
+   "p": "he",
+   "t": [
+    2
+   ],
+   "fr": "Rivière, fleuve",
+   "st": 0
+  },
+  {
+   "id": "h310_pashan",
+   "h": "爬山",
+   "p": "pa shan",
+   "t": [
+    2,
+    1
+   ],
+   "fr": "Faire de la montagne, randonner",
+   "st": 0
+  },
+  {
+   "id": "h310_qi",
+   "h": "骑",
+   "p": "qi",
+   "t": [
+    2
+   ],
+   "fr": "Monter (à vélo, à moto, à cheval)",
+   "st": 0
+  },
+  {
+   "id": "h310_zhaopian",
+   "h": "照片",
+   "p": "zhao-pian",
+   "t": [
+    4,
+    4
+   ],
+   "fr": "Photo",
+   "st": 0
+  },
+  {
+   "id": "h310_zhaoxiangji",
+   "h": "照相机",
+   "p": "zhao-xiang-ji",
+   "t": [
+    4,
+    4,
+    1
+   ],
+   "fr": "Appareil photo",
+   "st": 0
+  },
+  {
+   "id": "h310_geng",
+   "h": "更",
+   "p": "geng",
+   "t": [
+    4
+   ],
+   "fr": "Encore plus",
+   "st": 0
+  },
+  {
+   "id": "h310_s_bigeng",
+   "h": "北京比洛美更冷",
+   "p": "Bei-jing bi Luo-mei geng leng",
+   "t": [
+    3,
+    1,
+    3,
+    4,
+    3,
+    4,
+    3
+   ],
+   "fr": "Pékin est encore plus froid que Lomé",
+   "st": 0
+  },
+  {
+   "id": "h310_s_genghao",
+   "h": "这个更好",
+   "p": "zhe-ge geng hao",
+   "t": [
+    4,
+    0,
+    4,
+    3
+   ],
+   "fr": "Celui-ci est encore mieux",
+   "st": 0
+  },
+  {
+   "id": "h310_s_qimotuo",
+   "h": "我骑摩托车上班",
+   "p": "wo qi mo-tuo-che shang-ban",
+   "t": [
+    3,
+    2,
+    2,
+    1,
+    1,
+    4,
+    1
+   ],
+   "fr": "Je vais au travail à moto",
+   "st": 0
+  },
+  {
+   "id": "h310_s_zixingche",
+   "h": "你会骑自行车吗",
+   "p": "ni hui qi zi-xing-che ma",
+   "t": [
+    3,
+    4,
+    2,
+    4,
+    2,
+    1,
+    0
+   ],
+   "fr": "Tu sais faire du vélo ?",
+   "st": 0
+  },
+  {
+   "id": "h310_s_ma",
+   "h": "他骑马",
+   "p": "ta qi ma",
+   "t": [
+    1,
+    2,
+    3
+   ],
+   "fr": "Il monte à cheval",
+   "st": 0
+  },
+  {
+   "id": "h310_s_pashan",
+   "h": "周末我们去爬山吧",
+   "p": "zhou-mo wo-men qu pa shan ba",
+   "t": [
+    1,
+    4,
+    3,
+    0,
+    4,
+    2,
+    1,
+    0
+   ],
+   "fr": "Ce week-end, allons faire une randonnée",
+   "st": 0
+  },
+  {
+   "id": "h310_s_zhaopian",
+   "h": "我们照一张照片吧",
+   "p": "wo-men zhao yi zhang zhao-pian ba",
+   "t": [
+    3,
+    0,
+    4,
+    4,
+    1,
+    4,
+    4,
+    0
+   ],
+   "fr": "Prenons une photo !",
+   "st": 0
+  },
+  {
+   "id": "h310_s_kanzhaopian",
+   "h": "给你看我的照片",
+   "p": "gei ni kan wo de zhao-pian",
+   "t": [
+    3,
+    3,
+    4,
+    3,
+    0,
+    4,
+    4
+   ],
+   "fr": "Je te montre mes photos",
+   "st": 0,
+   "s": [
+    2,
+    3,
+    4,
+    3,
+    0,
+    4,
+    4
+   ],
+   "m": "Montre une photo de ta famille à une collègue chinoise : 给你看我的照片。"
+  },
+  {
+   "id": "h310_s_xiongmao",
+   "h": "熊猫很可爱",
+   "p": "xiong-mao hen ke-ai",
+   "t": [
+    2,
+    1,
+    3,
+    3,
+    4
+   ],
+   "fr": "Les pandas sont très mignons",
+   "st": 0,
+   "s": [
+    2,
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "id": "h310_s_niao",
+   "h": "树上有一只鸟",
+   "p": "shu-shang you yi-zhi niao",
+   "t": [
+    4,
+    0,
+    3,
+    4,
+    1,
+    3
+   ],
+   "fr": "Il y a un oiseau dans l’arbre",
+   "st": 0
+  },
+  {
+   "id": "h310_s_hua",
+   "h": "这些花真漂亮",
+   "p": "zhe-xie hua zhen piao-liang",
+   "t": [
+    4,
+    1,
+    1,
+    1,
+    4,
+    0
+   ],
+   "fr": "Ces fleurs sont vraiment belles",
+   "st": 0
+  },
+  {
+   "id": "h310_s_cao",
+   "h": "别在草上走",
+   "p": "bie zai cao-shang zou",
+   "t": [
+    2,
+    4,
+    3,
+    0,
+    3
+   ],
+   "fr": "Ne marche pas sur l’herbe",
+   "st": 0
+  },
+  {
+   "id": "h310_s_he",
+   "h": "河里有鱼",
+   "p": "he li you yu",
+   "t": [
+    2,
+    3,
+    3,
+    2
+   ],
+   "fr": "Il y a des poissons dans la rivière",
+   "st": 0,
+   "s": [
+    2,
+    2,
+    3,
+    2
+   ]
+  },
+  {
+   "id": "h310_s_dongwu",
+   "h": "你喜欢什么动物",
+   "p": "ni xi-huan shen-me dong-wu",
+   "t": [
+    3,
+    3,
+    0,
+    2,
+    0,
+    4,
+    4
+   ],
+   "fr": "Quel animal aimes-tu ?",
+   "st": 0,
+   "s": [
+    2,
+    3,
+    0,
+    2,
+    0,
+    4,
+    4
+   ]
+  }
+ ],
+ "pairs": [
+  [
+   {
+    "h": "马",
+    "p": "ma",
+    "t": 3,
+    "fr": "cheval"
+   },
+   {
+    "h": "妈",
+    "p": "ma",
+    "t": 1,
+    "fr": "maman"
+   }
+  ],
+  [
+   {
+    "h": "花",
+    "p": "hua",
+    "t": 1,
+    "fr": "fleur"
+   },
+   {
+    "h": "话",
+    "p": "hua",
+    "t": 4,
+    "fr": "parole"
+   }
+  ]
+ ],
+ "chars": [
+  {
+   "c": "草",
+   "p": "cǎo",
+   "m": "herbe",
+   "r": "艹",
+   "rm": "herbe"
+  },
+  {
+   "c": "树",
+   "p": "shù",
+   "m": "arbre",
+   "r": "木",
+   "rm": "bois"
+  },
+  {
+   "c": "花",
+   "p": "huā",
+   "m": "fleur ; dépenser",
+   "r": "艹",
+   "rm": "herbe"
+  },
+  {
+   "c": "物",
+   "p": "wù",
+   "m": "chose, être vivant",
+   "r": "牛",
+   "rm": "bœuf"
+  },
+  {
+   "c": "熊",
+   "p": "xióng",
+   "m": "ours",
+   "r": "灬",
+   "rm": "feu"
+  },
+  {
+   "c": "猫",
+   "p": "māo",
+   "m": "chat",
+   "r": "犭",
+   "rm": "animal"
+  },
+  {
+   "c": "鸟",
+   "p": "niǎo",
+   "m": "oiseau",
+   "r": "鸟",
+   "rm": "oiseau"
+  },
+  {
+   "c": "骑",
+   "p": "qí",
+   "m": "monter à cheval, à vélo",
+   "r": "马",
+   "rm": "cheval"
+  }
+ ],
+ "convs": [
+  {
+   "id": "hsk3-dimanche",
+   "st": 0,
+   "title": "Une sortie le dimanche",
+   "who": "小王",
+   "whoFr": "Collègue",
+   "intro": "Un collègue chinois veut découvrir les environs de Lomé.",
+   "start": "a",
+   "nodes": {
+    "a": {
+     "h": "周末你想去哪儿玩？",
+     "p": "Zhōumò nǐ xiǎng qù nǎr wán?",
+     "fr": "Ce week-end, tu veux aller où ?",
+     "o": [
+      {
+       "h": "我们去爬山吧！",
+       "p": "Wǒmen qù pá shān ba!",
+       "fr": "Allons faire une randonnée en montagne !",
+       "ok": 1,
+       "n": "b"
+      },
+      {
+       "h": "我们去骑山吧！",
+       "p": "Wǒmen qù qí shān ba!",
+       "fr": "(mauvais verbe)",
+       "fix": "Pour la montagne, on dit 爬山 (grimper) : « 我们去爬山吧！ »"
+      }
+     ]
+    },
+    "b": {
+     "h": "好啊！坐车还是骑摩托车？",
+     "p": "Hǎo a! Zuò chē háishi qí mótuōchē?",
+     "fr": "Bonne idée ! En voiture ou à moto ?",
+     "o": [
+      {
+       "h": "坐车吧，坐车比骑摩托车更舒服。",
+       "p": "Zuò chē ba, zuò chē bǐ qí mótuōchē gèng shūfu.",
+       "fr": "En voiture, c’est plus confortable qu’à moto.",
+       "ok": 1,
+       "n": "c"
+      },
+      {
+       "h": "坐车比骑摩托车很舒服。",
+       "p": "Zuò chē bǐ qí mótuōchē hěn shūfu.",
+       "fr": "(很 interdit avec 比)",
+       "fix": "Avec 比, pas de 很 : mets 更 : « 坐车比骑摩托车更舒服 »."
+      }
+     ]
+    },
+    "c": {
+     "h": "别忘了带照相机！",
+     "p": "Bié wàng le dài zhàoxiàngjī!",
+     "fr": "N’oublie pas l’appareil photo !",
+     "o": [
+      {
+       "h": "好，我们照很多照片！",
+       "p": "Hǎo, wǒmen zhào hěn duō zhàopiàn!",
+       "fr": "Oui, on va prendre plein de photos !",
+       "ok": 1,
+       "n": "end"
+      },
+      {
+       "h": "好，我们照很多照相机！",
+       "p": "Hǎo, wǒmen zhào hěn duō zhàoxiàngjī!",
+       "fr": "(mauvais mot)",
+       "fix": "照相机 = l’appareil ; ce qu’on prend, ce sont des 照片 : « 我们照很多照片！ »"
+      }
+     ]
+    },
+    "end": {
+     "h": "太好了！星期天见！",
+     "p": "Tài hǎo le! Xīngqītiān jiàn!",
+     "fr": "Super ! À dimanche !",
+     "end": 1
+    }
+   }
+  }
+ ],
+ "bonus": [
+  {
+   "h": "车到山前必有路",
+   "p": "chē dào shān qián bì yǒu lù",
+   "fr": "Il y a toujours une solution",
+   "note": "Mot à mot « quand la voiture arrive devant la montagne, il y a forcément une route »."
+  }
+ ]
+}

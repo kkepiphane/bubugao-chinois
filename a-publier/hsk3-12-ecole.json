@@ -1,0 +1,638 @@
+{
+ "branch": "hsk",
+ "level": 3,
+ "title": "HSK 3 · 12 — Cours du soir et devoirs",
+ "desc": "Le tableau, les devoirs, réviser, les notes, les matières de l’école, et dire le résultat d’une action : fini, compris, écrit faux. 13 mots HSK 3 et 15 phrases.",
+ "grammar": {
+  "title": "Verbe + résultat : 做完, 听懂, 写错",
+  "explain": "En chinois, on ajoute souvent après le verbe un petit mot qui dit le résultat : 做完 = faire jusqu’au bout (finir), 听懂 = écouter et comprendre, 写错 = écrire faux, 洗干净 = laver jusqu’à ce que ce soit propre. Négation avec 没 : 我没听懂 = je n’ai pas compris.",
+  "examples": [
+   {
+    "h": "我做完作业了。",
+    "p": "Wǒ zuò wán zuòyè le.",
+    "fr": "J’ai fini mes devoirs."
+   },
+   {
+    "h": "你听懂了吗？",
+    "p": "Nǐ tīng dǒng le ma?",
+    "fr": "Tu as compris ?"
+   },
+   {
+    "h": "我没听懂。",
+    "p": "Wǒ méi tīng dǒng.",
+    "fr": "Je n’ai pas compris."
+   },
+   {
+    "h": "这个字我写错了。",
+    "p": "Zhège zì wǒ xiě cuò le.",
+    "fr": "J’ai mal écrit ce caractère."
+   }
+  ],
+  "tip": "笔记本 veut dire « cahier », mais aussi « ordinateur portable » (笔记本电脑)."
+ },
+ "items": [
+  {
+   "id": "h312_nianji",
+   "h": "年级",
+   "p": "nian-ji",
+   "t": [
+    2,
+    2
+   ],
+   "fr": "Année (de classe) : 三年级 = 3e année",
+   "st": 0
+  },
+  {
+   "id": "h312_heiban",
+   "h": "黑板",
+   "p": "hei-ban",
+   "t": [
+    1,
+    3
+   ],
+   "fr": "Tableau (noir)",
+   "st": 0
+  },
+  {
+   "id": "h312_zuoye",
+   "h": "作业",
+   "p": "zuo-ye",
+   "t": [
+    4,
+    4
+   ],
+   "fr": "Devoirs",
+   "st": 0
+  },
+  {
+   "id": "h312_fuxi",
+   "h": "复习",
+   "p": "fu-xi",
+   "t": [
+    4,
+    2
+   ],
+   "fr": "Réviser",
+   "st": 0
+  },
+  {
+   "id": "h312_lianxi",
+   "h": "练习",
+   "p": "lian-xi",
+   "t": [
+    4,
+    2
+   ],
+   "fr": "S’exercer ; exercice",
+   "st": 0
+  },
+  {
+   "id": "h312_chengji",
+   "h": "成绩",
+   "p": "cheng-ji",
+   "t": [
+    2,
+    4
+   ],
+   "fr": "Résultats, notes",
+   "st": 0
+  },
+  {
+   "id": "h312_shuxue",
+   "h": "数学",
+   "p": "shu-xue",
+   "t": [
+    4,
+    2
+   ],
+   "fr": "Mathématiques",
+   "st": 0
+  },
+  {
+   "id": "h312_lishi",
+   "h": "历史",
+   "p": "li-shi",
+   "t": [
+    4,
+    3
+   ],
+   "fr": "Histoire (la matière)",
+   "st": 0
+  },
+  {
+   "id": "h312_tiyu",
+   "h": "体育",
+   "p": "ti-yu",
+   "t": [
+    3,
+    4
+   ],
+   "fr": "Sport (à l’école)",
+   "st": 0
+  },
+  {
+   "id": "h312_xiaozhang",
+   "h": "校长",
+   "p": "xiao-zhang",
+   "t": [
+    4,
+    3
+   ],
+   "fr": "Directeur, directrice d’école",
+   "st": 0
+  },
+  {
+   "id": "h312_juzi",
+   "h": "句子",
+   "p": "ju-zi",
+   "t": [
+    4,
+    0
+   ],
+   "fr": "Phrase",
+   "st": 0
+  },
+  {
+   "id": "h312_ciyu",
+   "h": "词语",
+   "p": "ci-yu",
+   "t": [
+    2,
+    3
+   ],
+   "fr": "Mots, expressions",
+   "st": 0
+  },
+  {
+   "id": "h312_bijiben",
+   "h": "笔记本",
+   "p": "bi-ji-ben",
+   "t": [
+    3,
+    4,
+    3
+   ],
+   "fr": "Cahier ; ordinateur portable",
+   "st": 0
+  },
+  {
+   "id": "h312_s_zuowan",
+   "h": "我做完作业了",
+   "p": "wo zuo-wan zuo-ye le",
+   "t": [
+    3,
+    4,
+    2,
+    4,
+    4,
+    0
+   ],
+   "fr": "J’ai fini mes devoirs",
+   "st": 0
+  },
+  {
+   "id": "h312_s_tingdong",
+   "h": "你听懂了吗",
+   "p": "ni ting-dong le ma",
+   "t": [
+    3,
+    1,
+    3,
+    0,
+    0
+   ],
+   "fr": "Tu as compris ?",
+   "st": 0,
+   "m": "Après avoir expliqué une consigne à une nouvelle collègue chinoise, demande-lui : 你听懂了吗？"
+  },
+  {
+   "id": "h312_s_meitingdong",
+   "h": "我没听懂",
+   "p": "wo mei ting-dong",
+   "t": [
+    3,
+    2,
+    1,
+    3
+   ],
+   "fr": "Je n’ai pas compris",
+   "st": 0
+  },
+  {
+   "id": "h312_s_xiecuo",
+   "h": "这个字我写错了",
+   "p": "zhe-ge zi wo xie-cuo le",
+   "t": [
+    4,
+    0,
+    4,
+    3,
+    3,
+    4,
+    0
+   ],
+   "fr": "J’ai mal écrit ce caractère",
+   "st": 0,
+   "s": [
+    4,
+    0,
+    4,
+    2,
+    3,
+    4,
+    0
+   ]
+  },
+  {
+   "id": "h312_s_xiganjing",
+   "h": "把手洗干净",
+   "p": "ba shou xi gan-jing",
+   "t": [
+    3,
+    3,
+    3,
+    1,
+    4
+   ],
+   "fr": "Lave-toi bien les mains",
+   "st": 0,
+   "s": [
+    2,
+    2,
+    3,
+    1,
+    4
+   ],
+   "m": "Après avoir travaillé avec la colle, rappelle à tes collègues : 把手洗干净。"
+  },
+  {
+   "id": "h312_s_fuxi",
+   "h": "我每天晚上复习",
+   "p": "wo mei-tian wan-shang fu-xi",
+   "t": [
+    3,
+    3,
+    1,
+    3,
+    0,
+    4,
+    2
+   ],
+   "fr": "Je révise tous les soirs",
+   "st": 0,
+   "s": [
+    2,
+    3,
+    1,
+    3,
+    0,
+    4,
+    2
+   ]
+  },
+  {
+   "id": "h312_s_lianxi",
+   "h": "我们练习一下",
+   "p": "wo-men lian-xi yi-xia",
+   "t": [
+    3,
+    0,
+    4,
+    2,
+    2,
+    4
+   ],
+   "fr": "Exerçons-nous un peu",
+   "st": 0
+  },
+  {
+   "id": "h312_s_chengji",
+   "h": "我的成绩很好",
+   "p": "wo de cheng-ji hen hao",
+   "t": [
+    3,
+    0,
+    2,
+    4,
+    3,
+    3
+   ],
+   "fr": "J’ai de bonnes notes",
+   "st": 0,
+   "s": [
+    3,
+    0,
+    2,
+    4,
+    2,
+    3
+   ]
+  },
+  {
+   "id": "h312_s_shuxue",
+   "h": "我女儿喜欢数学",
+   "p": "wo nv-er xi-huan shu-xue",
+   "t": [
+    3,
+    3,
+    2,
+    3,
+    0,
+    4,
+    2
+   ],
+   "fr": "Ma fille aime les maths",
+   "st": 0,
+   "s": [
+    2,
+    3,
+    2,
+    3,
+    0,
+    4,
+    2
+   ]
+  },
+  {
+   "id": "h312_s_nianji",
+   "h": "她上三年级",
+   "p": "ta shang san nian-ji",
+   "t": [
+    1,
+    4,
+    1,
+    2,
+    2
+   ],
+   "fr": "Elle est en 3e année (CE2)",
+   "st": 0
+  },
+  {
+   "id": "h312_s_heiban",
+   "h": "大家看黑板",
+   "p": "da-jia kan hei-ban",
+   "t": [
+    4,
+    1,
+    4,
+    1,
+    3
+   ],
+   "fr": "Regardez tous le tableau",
+   "st": 0
+  },
+  {
+   "id": "h312_s_juzi",
+   "h": "这个句子是什么意思",
+   "p": "zhe-ge ju-zi shi shen-me yi-si",
+   "t": [
+    4,
+    0,
+    4,
+    0,
+    4,
+    2,
+    0,
+    4,
+    0
+   ],
+   "fr": "Que veut dire cette phrase ?",
+   "st": 0
+  },
+  {
+   "id": "h312_s_bijiben",
+   "h": "我把词语写在笔记本上",
+   "p": "wo ba ci-yu xie zai bi-ji-ben shang",
+   "t": [
+    3,
+    3,
+    2,
+    3,
+    3,
+    4,
+    3,
+    4,
+    3,
+    0
+   ],
+   "fr": "J’écris les mots dans mon cahier",
+   "st": 0,
+   "s": [
+    2,
+    3,
+    2,
+    2,
+    3,
+    4,
+    3,
+    4,
+    3,
+    0
+   ]
+  },
+  {
+   "id": "h312_s_lishi",
+   "h": "我喜欢中国历史",
+   "p": "wo xi-huan zhong-guo li-shi",
+   "t": [
+    3,
+    3,
+    0,
+    1,
+    2,
+    4,
+    3
+   ],
+   "fr": "J’aime l’histoire de la Chine",
+   "st": 0,
+   "s": [
+    2,
+    3,
+    0,
+    1,
+    2,
+    4,
+    3
+   ]
+  },
+  {
+   "id": "h312_s_tiyuke",
+   "h": "体育课",
+   "p": "ti-yu ke",
+   "t": [
+    3,
+    4,
+    4
+   ],
+   "fr": "Cours de sport",
+   "st": 0
+  }
+ ],
+ "pairs": [
+  [
+   {
+    "h": "史",
+    "p": "shi",
+    "t": 3,
+    "fr": "histoire"
+   },
+   {
+    "h": "是",
+    "p": "shi",
+    "t": 4,
+    "fr": "être"
+   }
+  ],
+  [
+   {
+    "h": "习",
+    "p": "xi",
+    "t": 2,
+    "fr": "étudier (学习)"
+   },
+   {
+    "h": "洗",
+    "p": "xi",
+    "t": 3,
+    "fr": "laver"
+   }
+  ]
+ ],
+ "chars": [
+  {
+   "c": "级",
+   "p": "jí",
+   "m": "niveau, classe",
+   "r": "纟",
+   "rm": "soie"
+  },
+  {
+   "c": "板",
+   "p": "bǎn",
+   "m": "planche",
+   "r": "木",
+   "rm": "bois"
+  },
+  {
+   "c": "复",
+   "p": "fù",
+   "m": "répéter",
+   "r": "夂",
+   "rm": "pas lent"
+  },
+  {
+   "c": "练",
+   "p": "liàn",
+   "m": "s’exercer",
+   "r": "纟",
+   "rm": "soie"
+  },
+  {
+   "c": "绩",
+   "p": "jì",
+   "m": "résultat",
+   "r": "纟",
+   "rm": "soie"
+  },
+  {
+   "c": "数",
+   "p": "shù",
+   "m": "nombre ; shǔ : compter",
+   "r": "攵",
+   "rm": "action"
+  },
+  {
+   "c": "句",
+   "p": "jù",
+   "m": "phrase",
+   "r": "口",
+   "rm": "bouche"
+  },
+  {
+   "c": "词",
+   "p": "cí",
+   "m": "mot",
+   "r": "讠",
+   "rm": "parole"
+  }
+ ],
+ "convs": [
+  {
+   "id": "hsk3-cours-du-soir",
+   "st": 0,
+   "title": "Le cours du soir",
+   "who": "刘老师",
+   "whoFr": "Professeure",
+   "intro": "Tu suis un cours de chinois le soir, près de l’usine. La professeure pose une question.",
+   "start": "a",
+   "nodes": {
+    "a": {
+     "h": "大家看黑板。这个句子，你们听懂了吗？",
+     "p": "Dàjiā kàn hēibǎn. Zhège jùzi, nǐmen tīng dǒng le ma?",
+     "fr": "Regardez le tableau. Cette phrase, vous l’avez comprise ?",
+     "o": [
+      {
+       "h": "老师，我没听懂，您能再说一遍吗？",
+       "p": "Lǎoshī, wǒ méi tīng dǒng, nín néng zài shuō yí biàn ma?",
+       "fr": "Madame, je n’ai pas compris, vous pouvez répéter ?",
+       "ok": 1,
+       "n": "b"
+      },
+      {
+       "h": "老师，我不听懂。",
+       "p": "Lǎoshī, wǒ bù tīng dǒng.",
+       "fr": "(mauvaise négation)",
+       "fix": "Pour « je n’ai pas compris », on dit 没 : « 我没听懂 »."
+      }
+     ]
+    },
+    "b": {
+     "h": "好，我们再练习一下。作业做完了吗？",
+     "p": "Hǎo, wǒmen zài liànxí yíxià. Zuòyè zuò wán le ma?",
+     "fr": "Bien, on s’exerce encore un peu. Les devoirs, c’est fini ?",
+     "o": [
+      {
+       "h": "做完了，但是有一个字我写错了。",
+       "p": "Zuò wán le, dànshì yǒu yí ge zì wǒ xiě cuò le.",
+       "fr": "Oui, mais j’ai mal écrit un caractère.",
+       "ok": 1,
+       "n": "c"
+      },
+      {
+       "h": "我做作业完了。",
+       "p": "Wǒ zuò zuòyè wán le.",
+       "fr": "(mauvais ordre)",
+       "fix": "完 se colle au verbe : « 我做完作业了 »."
+      }
+     ]
+    },
+    "c": {
+     "h": "没关系，回家以后好好复习。",
+     "p": "Méi guānxi, huí jiā yǐhòu hǎohǎo fùxí.",
+     "fr": "Ce n’est pas grave, révise bien en rentrant.",
+     "o": [
+      {
+       "h": "好的，我每天晚上复习。",
+       "p": "Hǎo de, wǒ měitiān wǎnshang fùxí.",
+       "fr": "D’accord, je révise tous les soirs.",
+       "ok": 1,
+       "n": "end"
+      },
+      {
+       "h": "好的，我复习每天晚上。",
+       "p": "Hǎo de, wǒ fùxí měitiān wǎnshang.",
+       "fr": "(mauvais ordre)",
+       "fix": "Le moment se met avant le verbe : « 我每天晚上复习 »."
+      }
+     ]
+    },
+    "end": {
+     "h": "很好！你的成绩会越来越好。",
+     "p": "Hěn hǎo! Nǐ de chéngjì huì yuè lái yuè hǎo.",
+     "fr": "Très bien ! Tes notes vont s’améliorer de plus en plus.",
+     "end": 1
+    }
+   }
+  }
+ ]
+}

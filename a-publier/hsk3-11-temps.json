@@ -1,0 +1,591 @@
+{
+ "branch": "hsk",
+ "level": 3,
+ "title": "HSK 3 · 11 — Avant, après, toujours, enfin",
+ "desc": "Les quarts d’heure, le week-end, les fêtes, et dire « avant de… », « après… », « souvent », « enfin ». 14 mots HSK 3 et 15 phrases.",
+ "grammar": {
+  "title": "…以前 / …以后 : « avant de… / après… »",
+  "explain": "En chinois, 以前 (avant) et 以后 (après) se mettent APRÈS l’action ou l’heure : 下班以后 = après le travail, 睡觉以前 = avant de dormir, 八点以前 = avant 8 h. Seuls au début de la phrase, ils veulent dire « autrefois » et « plus tard ».",
+  "examples": [
+   {
+    "h": "下班以后我去超市。",
+    "p": "Xià bān yǐhòu wǒ qù chāoshì.",
+    "fr": "Après le travail, je vais au supermarché."
+   },
+   {
+    "h": "睡觉以前我刷牙。",
+    "p": "Shuìjiào yǐqián wǒ shuā yá.",
+    "fr": "Avant de dormir, je me brosse les dents."
+   },
+   {
+    "h": "八点以前要到。",
+    "p": "Bā diǎn yǐqián yào dào.",
+    "fr": "Il faut arriver avant 8 h."
+   },
+   {
+    "h": "我以前不会说汉语。",
+    "p": "Wǒ yǐqián bú huì shuō Hànyǔ.",
+    "fr": "Avant, je ne savais pas parler chinois."
+   }
+  ],
+  "tip": "一刻 = un quart d’heure : 八点一刻 = 8 h 15 ; 差一刻五点 = 5 h moins le quart. 半 = et demie : 三点半 = 3 h 30."
+ },
+ "items": [
+  {
+   "id": "h311_ban",
+   "h": "半",
+   "p": "ban",
+   "t": [
+    4
+   ],
+   "fr": "Demi, moitié",
+   "st": 0
+  },
+  {
+   "id": "h311_ke",
+   "h": "刻",
+   "p": "ke",
+   "t": [
+    4
+   ],
+   "fr": "Quart d’heure",
+   "st": 0
+  },
+  {
+   "id": "h311_zhoumo",
+   "h": "周末",
+   "p": "zhou-mo",
+   "t": [
+    1,
+    4
+   ],
+   "fr": "Week-end",
+   "st": 0
+  },
+  {
+   "id": "h311_jieri",
+   "h": "节日",
+   "p": "jie-ri",
+   "t": [
+    2,
+    4
+   ],
+   "fr": "Fête, jour férié",
+   "st": 0
+  },
+  {
+   "id": "h311_guoqu",
+   "h": "过去",
+   "p": "guo-qu",
+   "t": [
+    4,
+    4
+   ],
+   "fr": "Le passé, autrefois",
+   "st": 0
+  },
+  {
+   "id": "h311_yiqian",
+   "h": "以前",
+   "p": "yi-qian",
+   "t": [
+    3,
+    2
+   ],
+   "fr": "Avant, autrefois",
+   "st": 0
+  },
+  {
+   "id": "h311_yihou",
+   "h": "以后",
+   "p": "yi-hou",
+   "t": [
+    3,
+    4
+   ],
+   "fr": "Après, plus tard",
+   "st": 0
+  },
+  {
+   "id": "h311_yihuir",
+   "h": "一会儿",
+   "p": "yi-hui-r",
+   "t": [
+    2,
+    4,
+    0
+   ],
+   "fr": "Un moment, un petit instant",
+   "st": 0
+  },
+  {
+   "id": "h311_jiu",
+   "h": "久",
+   "p": "jiu",
+   "t": [
+    3
+   ],
+   "fr": "Longtemps",
+   "st": 0
+  },
+  {
+   "id": "h311_zuijin",
+   "h": "最近",
+   "p": "zui-jin",
+   "t": [
+    4,
+    4
+   ],
+   "fr": "Ces derniers temps",
+   "st": 0
+  },
+  {
+   "id": "h311_zhongyu",
+   "h": "终于",
+   "p": "zhong-yu",
+   "t": [
+    1,
+    2
+   ],
+   "fr": "Enfin (après une longue attente)",
+   "st": 0
+  },
+  {
+   "id": "h311_zongshi",
+   "h": "总是",
+   "p": "zong-shi",
+   "t": [
+    3,
+    4
+   ],
+   "fr": "Toujours (à chaque fois)",
+   "st": 0
+  },
+  {
+   "id": "h311_jingchang",
+   "h": "经常",
+   "p": "jing-chang",
+   "t": [
+    1,
+    2
+   ],
+   "fr": "Souvent",
+   "st": 0
+  },
+  {
+   "id": "h311_duan",
+   "h": "段",
+   "p": "duan",
+   "t": [
+    4
+   ],
+   "fr": "Période, morceau (一段时间)",
+   "st": 0
+  },
+  {
+   "id": "h311_s_sandianban",
+   "h": "三点半",
+   "p": "san dian ban",
+   "t": [
+    1,
+    3,
+    4
+   ],
+   "fr": "Trois heures et demie",
+   "st": 0
+  },
+  {
+   "id": "h311_s_yike",
+   "h": "八点一刻",
+   "p": "ba dian yi ke",
+   "t": [
+    1,
+    3,
+    2,
+    4
+   ],
+   "fr": "Huit heures et quart",
+   "st": 0
+  },
+  {
+   "id": "h311_s_chayike",
+   "h": "差一刻五点",
+   "p": "cha yi ke wu dian",
+   "t": [
+    4,
+    2,
+    4,
+    3,
+    3
+   ],
+   "fr": "Cinq heures moins le quart",
+   "st": 0,
+   "s": [
+    4,
+    2,
+    4,
+    2,
+    3
+   ]
+  },
+  {
+   "id": "h311_s_xiabanyihou",
+   "h": "下班以后我去超市",
+   "p": "xia-ban yi-hou wo qu chao-shi",
+   "t": [
+    4,
+    1,
+    3,
+    4,
+    3,
+    4,
+    1,
+    4
+   ],
+   "fr": "Après le travail, je vais au supermarché",
+   "st": 0
+  },
+  {
+   "id": "h311_s_shuijiaoyiqian",
+   "h": "睡觉以前我刷牙",
+   "p": "shui-jiao yi-qian wo shua-ya",
+   "t": [
+    4,
+    4,
+    3,
+    2,
+    3,
+    1,
+    2
+   ],
+   "fr": "Avant de dormir, je me brosse les dents",
+   "st": 0
+  },
+  {
+   "id": "h311_s_yiqian",
+   "h": "我以前不会说汉语",
+   "p": "wo yi-qian bu hui shuo Han-yu",
+   "t": [
+    3,
+    3,
+    2,
+    2,
+    4,
+    1,
+    4,
+    3
+   ],
+   "fr": "Avant, je ne savais pas parler chinois",
+   "st": 0,
+   "s": [
+    2,
+    3,
+    2,
+    2,
+    4,
+    1,
+    4,
+    3
+   ]
+  },
+  {
+   "id": "h311_s_yihuir",
+   "h": "等一会儿",
+   "p": "deng yi-hui-r",
+   "t": [
+    3,
+    2,
+    4,
+    0
+   ],
+   "fr": "Attends un moment",
+   "st": 0
+  },
+  {
+   "id": "h311_s_haojiu",
+   "h": "好久不见",
+   "p": "hao jiu bu jian",
+   "t": [
+    3,
+    3,
+    2,
+    4
+   ],
+   "fr": "Ça fait longtemps !",
+   "st": 0,
+   "s": [
+    2,
+    3,
+    2,
+    4
+   ],
+   "m": "Quand tu revois un collègue chinois après ses congés, dis-lui : 好久不见！"
+  },
+  {
+   "id": "h311_s_zhoumo",
+   "h": "周末你做什么",
+   "p": "zhou-mo ni zuo shen-me",
+   "t": [
+    1,
+    4,
+    3,
+    4,
+    2,
+    0
+   ],
+   "fr": "Qu’est-ce que tu fais le week-end ?",
+   "st": 0
+  },
+  {
+   "id": "h311_s_zuijin",
+   "h": "最近怎么样",
+   "p": "zui-jin zen-me-yang",
+   "t": [
+    4,
+    4,
+    3,
+    0,
+    4
+   ],
+   "fr": "Comment ça va, ces temps-ci ?",
+   "st": 0
+  },
+  {
+   "id": "h311_s_zhongyu",
+   "h": "终于下班了",
+   "p": "zhong-yu xia-ban le",
+   "t": [
+    1,
+    2,
+    4,
+    1,
+    0
+   ],
+   "fr": "Enfin la fin du travail !",
+   "st": 0
+  },
+  {
+   "id": "h311_s_zongshi",
+   "h": "他总是迟到",
+   "p": "ta zong-shi chi-dao",
+   "t": [
+    1,
+    3,
+    4,
+    2,
+    4
+   ],
+   "fr": "Il est toujours en retard",
+   "st": 0
+  },
+  {
+   "id": "h311_s_jingchang",
+   "h": "我经常加班",
+   "p": "wo jing-chang jia ban",
+   "t": [
+    3,
+    1,
+    2,
+    1,
+    1
+   ],
+   "fr": "Je fais souvent des heures supplémentaires",
+   "st": 0
+  },
+  {
+   "id": "h311_s_jieri",
+   "h": "节日快乐",
+   "p": "jie-ri kuai-le",
+   "t": [
+    2,
+    4,
+    4,
+    4
+   ],
+   "fr": "Bonne fête !",
+   "st": 0
+  },
+  {
+   "id": "h311_s_duan",
+   "h": "这段时间很忙",
+   "p": "zhe duan shi-jian hen mang",
+   "t": [
+    4,
+    4,
+    2,
+    1,
+    3,
+    2
+   ],
+   "fr": "En ce moment, c’est très chargé",
+   "st": 0
+  }
+ ],
+ "pairs": [
+  [
+   {
+    "h": "久",
+    "p": "jiu",
+    "t": 3,
+    "fr": "longtemps"
+   },
+   {
+    "h": "就",
+    "p": "jiu",
+    "t": 4,
+    "fr": "tout de suite"
+   }
+  ],
+  [
+   {
+    "h": "刻",
+    "p": "ke",
+    "t": 4,
+    "fr": "quart d’heure"
+   },
+   {
+    "h": "可",
+    "p": "ke",
+    "t": 3,
+    "fr": "pouvoir (可以)"
+   }
+  ]
+ ],
+ "chars": [
+  {
+   "c": "刻",
+   "p": "kè",
+   "m": "quart d’heure ; graver",
+   "r": "刂",
+   "rm": "couteau"
+  },
+  {
+   "c": "末",
+   "p": "mò",
+   "m": "fin",
+   "r": "木",
+   "rm": "bois"
+  },
+  {
+   "c": "节",
+   "p": "jié",
+   "m": "fête ; nœud",
+   "r": "艹",
+   "rm": "herbe"
+  },
+  {
+   "c": "久",
+   "p": "jiǔ",
+   "m": "longtemps",
+   "r": "丿",
+   "rm": "trait oblique"
+  },
+  {
+   "c": "最",
+   "p": "zuì",
+   "m": "le plus",
+   "r": "日",
+   "rm": "soleil"
+  },
+  {
+   "c": "终",
+   "p": "zhōng",
+   "m": "fin",
+   "r": "纟",
+   "rm": "soie"
+  },
+  {
+   "c": "总",
+   "p": "zǒng",
+   "m": "toujours",
+   "r": "心",
+   "rm": "cœur"
+  },
+  {
+   "c": "常",
+   "p": "cháng",
+   "m": "souvent",
+   "r": "巾",
+   "rm": "tissu"
+  }
+ ],
+ "convs": [
+  {
+   "id": "hsk3-retour",
+   "st": 0,
+   "title": "Le retour du directeur",
+   "who": "陈经理",
+   "whoFr": "Directeur",
+   "intro": "Le directeur rentre de Chine après un mois de vacances.",
+   "start": "a",
+   "nodes": {
+    "a": {
+     "h": "{name}，好久不见！",
+     "p": "{name}, hǎo jiǔ bú jiàn!",
+     "fr": "{name}, ça fait longtemps !",
+     "o": [
+      {
+       "h": "好久不见！您终于回来了！",
+       "p": "Hǎo jiǔ bú jiàn! Nín zhōngyú huílai le!",
+       "fr": "Ça fait longtemps ! Vous voilà enfin de retour !",
+       "ok": 1,
+       "n": "b"
+      },
+      {
+       "h": "好久见！",
+       "p": "Hǎo jiǔ jiàn!",
+       "fr": "(il manque un mot)",
+       "fix": "Il manque 不 : « 好久不见！ » (mot à mot « longtemps pas vu »)."
+      }
+     ]
+    },
+    "b": {
+     "h": "最近工作怎么样？",
+     "p": "Zuìjìn gōngzuò zěnmeyàng?",
+     "fr": "Comment ça se passe au travail, ces temps-ci ?",
+     "o": [
+      {
+       "h": "很忙，我们经常加班。",
+       "p": "Hěn máng, wǒmen jīngcháng jiā bān.",
+       "fr": "Très chargé, on fait souvent des heures sup.",
+       "ok": 1,
+       "n": "c"
+      },
+      {
+       "h": "很忙，我们加班经常。",
+       "p": "Hěn máng, wǒmen jiā bān jīngcháng.",
+       "fr": "(mauvais ordre)",
+       "fix": "经常 se met devant le verbe : « 我们经常加班 »."
+      }
+     ]
+    },
+    "c": {
+     "h": "下午开会以前，你来一下我的办公室。",
+     "p": "Xiàwǔ kāi huì yǐqián, nǐ lái yíxià wǒ de bàngōngshì.",
+     "fr": "Cet après-midi, avant la réunion, passe à mon bureau.",
+     "o": [
+      {
+       "h": "好的，我一会儿就来。",
+       "p": "Hǎo de, wǒ yíhuìr jiù lái.",
+       "fr": "D’accord, je viens dans un instant.",
+       "ok": 1,
+       "n": "end"
+      },
+      {
+       "h": "好的，以前开会我来。",
+       "p": "Hǎo de, yǐqián kāi huì wǒ lái.",
+       "fr": "(mauvais ordre)",
+       "fix": "以前 se met après l’action : « 开会以前我来 ». Ou simplement : « 我一会儿就来 »."
+      }
+     ]
+    },
+    "end": {
+     "h": "好，我等你。",
+     "p": "Hǎo, wǒ děng nǐ.",
+     "fr": "Bien, je t’attends.",
+     "end": 1
+    }
+   }
+  }
+ ]
+}
