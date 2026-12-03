@@ -109,6 +109,15 @@ async def main():
             for (let i = 0; i < 26; i++) { const k = ui.defi.q.opts.findIndex(o => o.ok); ACT.defians({i: k}); }
             defiEnd(); const res = [ui.defi.score, S.defis.mots.best, !!S.seals.d_mots_2]; ui.defi = null; ui.sealShow = []; return res; }""")
         check(r == [26, 26, True], f'défi éclair des mots : {r[0]} bonnes réponses, record {r[1]}, sceau d’or {r[2]}')
+        r = await pg.evaluate("""() => { startDictee(); const D = ui.dic; let bad = null;
+            for (let i = 0; i < D.qs.length; i++) { const q = D.qs[i];
+                if (q.mode === 'py') { q.placed = q.it.han.map((h, k) => 'a' + k); ACT.diccheck(); }
+                else { const ton = i === 1, py = q.it.syl.map((s, k) => s.toLowerCase() + (ton && k === 0 ? (q.it.t[0] % 4) + 1 : q.it.t[k])).join(' ');
+                       document.getElementById('dicin').value = py; document.getElementById('dicform').requestSubmit(); if (ton) bad = q; }
+                if (i < D.qs.length - 1) ACT.dicnext(); else dicEnd(); }
+            const res = [D.score, D.qs.length, (S.dictee.log || []).length, !!S.dictee.pieges[bad.it.id], bad.cmp.syl[0].lettres && !bad.cmp.syl[0].ton];
+            ui.dic = null; ui.sealShow = []; ui.tab = 'progres'; render(); res.push(!!document.querySelector('[aria-label="Atelier dictée"] .dic-chart')); return res; }""")
+        check(r == [9, 10, 1, True, True, True], f'atelier dictée : {r[0]}/{r[1]} (1 ton faux exprès → « ton » signalé, mot dans « Tes pièges »), courbe affichée')
         await pg.evaluate("ui.tab='progres'; render()")
         check(await pg.evaluate('!!document.querySelector(".can")'), 'Progrès : « Ce que je sais dire » affiché')
         check(not errs, f'aucune erreur JavaScript {errs[:3]}')
