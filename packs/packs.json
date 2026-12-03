@@ -53,6 +53,12 @@
    "v": 1,
    "file": "hsk1-06-acheter.json",
    "title": "HSK 1 · 6 — Acheter"
+  },
+  {
+   "id": "hsk1-07",
+   "v": 1,
+   "file": "hsk1-07-lieux.json",
+   "title": "HSK 1 · 7 — Où ? Les lieux"
   }
  ]
 }
