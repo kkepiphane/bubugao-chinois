@@ -19,6 +19,34 @@ REL = 'https://github.com/k2-fsa/sherpa-onnx/releases/download'
 HAN = re.compile(r'[㐀-鿿]')
 SPEED = 0.85  # un peu plus lent que la normale : c'est pour apprendre
 
+# Prononciation : la voix lit chaque mot avec son lexique, et un caractère à plusieurs lectures pris seul
+# (ou dans un mot absent du lexique) reçoit sa lecture par défaut, parfois fausse ici : 得 seul → dé,
+# 数 (compter) → shù, 长 → zhǎng, 很漂亮 → piāo… On donne alors à la voix un texte qui se prononce
+# pareil (homophone) ; l'appli garde le vrai texte. Règles appliquées dans l'ordre (expression, remplacement).
+# Un texte modifié a son propre fichier (clé = texte + « → » + texte lu) : changer une règle régénère le son.
+# Si un même texte doit se lire de deux façons (着 zhe / 着火 zháo, 还 hái / 还钱 huán), on regroupe plutôt
+# le morceau avec son voisin dans le pinyin du chapitre (zhao-huo le). Contrôle : lexicon.txt de la voix.
+PRONONCIATION = [
+    (r'^得$', '的'),                          # particule de (说得很好) et non dé
+    (r'(?<![觉记懂])得(?=[很太真不对有挺])', '的'),
+    (r'^数$', '暑'), (r'数(?=[一错])', '暑'),  # shǔ, compter (数学 reste shù)
+    (r'^长$', '常'), (r'(?<=[太多很真])长', '常'),  # cháng, long (组长, 长大 restent zhǎng)
+    (r'^假$', '价'), (r'(?<=天)假', '价'),      # jià, congé (请一天假)
+    (r'卡住', '跒住'),                        # qiǎ, coincé
+    (r'流血', '流谑'),                        # liú xuè (la voix dit xiě)
+    (r'肚子', '杜子'),                        # dù, ventre (la voix dit dǔ)
+    (r'摩的', '摩滴'),                        # mó dī, moto-taxi
+    (r'电子', '电紫'),                        # diàn zǐ
+    (r'(?<=[很太])漂亮', '票亮'),              # piào (la voix dit piāo)
+]
+
+
+def a_lire(text):
+    """Le texte donné à la voix."""
+    for motif, rempl in PRONONCIATION:
+        text = re.sub(motif, rempl, text)
+    return text
+
 
 def collect():
     """Tous les textes chinois que l'appli peut prononcer."""
@@ -63,6 +91,11 @@ def key(text):
     return hashlib.sha1(text.encode('utf-8')).hexdigest()[:12]
 
 
+def fichier(text):
+    lu = a_lire(text)
+    return key(text if lu == text else text + '→' + lu) + '.mp3'
+
+
 def ensure_models():
     d = os.path.join(MODELS, 'matcha-icefall-zh-baker')
     voc = os.path.join(MODELS, 'vocos-22khz-univ.onnx')
@@ -83,7 +116,7 @@ def main():
     idx_path = os.path.join(AUDIO, 'index.json')
     index = json.load(open(idx_path, encoding='utf-8')) if os.path.exists(idx_path) else {}
     texts = collect()
-    todo = [t for t in texts if t not in index or not os.path.exists(os.path.join(AUDIO, index[t]))]
+    todo = [t for t in texts if index.get(t) != fichier(t) or not os.path.exists(os.path.join(AUDIO, fichier(t)))]
     print(f'{len(texts)} textes, {len(todo)} à générer')
     if todo:
         import sherpa_onnx, soundfile as sf
@@ -98,9 +131,9 @@ def main():
         tts = sherpa_onnx.OfflineTts(cfg)
         with tempfile.TemporaryDirectory() as tmp:
             for i, t in enumerate(todo, 1):
-                a = tts.generate(t, sid=0, speed=SPEED)
+                a = tts.generate(a_lire(t), sid=0, speed=SPEED)
                 wav = os.path.join(tmp, 'x.wav'); sf.write(wav, a.samples, a.sample_rate)
-                f = key(t) + '.mp3'
+                f = fichier(t)
                 # 0,15 s de silence au début : certains téléphones coupent le tout début du son
                 subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-i', wav,
                                 '-af', 'adelay=150,loudnorm=I=-16:TP=-1.5', '-ac', '1', '-ar', '22050',

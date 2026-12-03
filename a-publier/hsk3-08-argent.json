@@ -97,7 +97,7 @@
   {
    "id": "h308_huanqian",
    "h": "还钱",
-   "p": "huan qian",
+   "p": "huan-qian",
    "t": [
     2,
     2
@@ -265,7 +265,7 @@
   {
    "id": "h308_s_huangei",
    "h": "我明天还给你",
-   "p": "wo ming-tian huan gei ni",
+   "p": "wo ming-tian huan-gei ni",
    "t": [
     3,
     2,

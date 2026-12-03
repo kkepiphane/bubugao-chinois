@@ -1704,7 +1704,7 @@ h308_jiao | 角 | jiao | 3 | | Dixième de yuan (毛 à l’oral)
 h308_fen | 分 | fen | 1 | | Centime ; minute
 h308_huaqian | 花钱 | hua qian | 1 2 | | Dépenser de l’argent
 h308_jie | 借 | jie | 4 | | Prêter, emprunter
-h308_huanqian | 还钱 | huan qian | 2 2 | | Rendre l’argent
+h308_huanqian | 还钱 | huan-qian | 2 2 | | Rendre l’argent
 h308_zhiyou | 只有 | zhi-you | 3 3 | 2 3 | Seulement, il n’y a que (只 = seulement)
 h308_cai | 才 | cai | 2 | | Seulement ; pas avant (plus tard que prévu)
 h308_cha | 差 | cha | 4 | | Manquer, il manque
@@ -1717,7 +1717,7 @@ h308_s_yigong | 一共三百块 | yi-gong san bai kuai | 2 4 1 3 4 | | Trois cen
 h308_s_sankuaiwu | 三块五 | san kuai wu | 1 4 3 | | Trois yuans cinquante
 h308_s_zhiyou | 我只有一百块 | wo zhi-you yi bai kuai | 3 3 3 4 3 4 | 2 2 3 4 3 4 | Je n’ai que cent
 h308_s_jieqian | 你能借我一点儿钱吗 | ni neng jie wo yi-dian-r qian ma | 3 2 4 3 4 3 0 2 0 | | Tu peux me prêter un peu d’argent ?
-h308_s_huangei | 我明天还给你 | wo ming-tian huan gei ni | 3 2 1 2 3 3 | 3 2 1 2 2 3 | Je te le rends demain | Si tu empruntes de l’argent à une collègue, rassure-la : 我明天还给你。
+h308_s_huangei | 我明天还给你 | wo ming-tian huan-gei ni | 3 2 1 2 3 3 | 3 2 1 2 2 3 | Je te le rends demain | Si tu empruntes de l’argent à une collègue, rassure-la : 我明天还给你。
 h308_s_cai | 我下个月才有钱 | wo xia ge yue cai you qian | 3 4 0 4 2 3 2 | | Je n’aurai de l’argent que le mois prochain
 h308_s_cha | 还差十块 | hai cha shi kuai | 2 4 2 4 | | Il manque encore dix
 h308_s_chawufen | 差五分八点 | cha wu fen ba dian | 4 3 1 1 3 | | Huit heures moins cinq
@@ -2747,7 +2747,7 @@ q4_nveji | 疟疾 | nve-ji | 4 0 | | Paludisme
 q4_yaodian | 药店 | yao-dian | 4 4 | | Pharmacie
 q4_kanbing | 看病 | kan bing | 4 4 | | Aller voir le médecin
 q4_shoushang | 受伤 | shou-shang | 4 1 | | Se blesser
-q4_liuxue | 流血 | liu xue | 2 3 | | Saigner
+q4_liuxue | 流血 | liu xue | 2 4 | | Saigner
 q4_shufu | 舒服 | shu-fu | 1 0 | | Se sentir bien, à l’aise
 q4_s_bushufu | 我不舒服 | wo bu shu-fu | 3 4 1 0 | | Je ne me sens pas bien | Si tu es malade à l’atelier, dis à ton chef d’équipe : 我不舒服。
 q4_s_touteng | 我头疼 | wo tou teng | 3 2 2 | | J’ai mal à la tête
@@ -2886,7 +2886,7 @@ m1_anquanchukou | 安全出口 | an-quan chu-kou | 1 2 1 3 | | Sortie de secours
 m1_jijiuxiang | 急救箱 | ji-jiu xiang | 2 4 1 | | Trousse de premiers secours | Demande à ton chef d’équipe où est la trousse : 急救箱在哪儿？
 m1_s_youren | 有人受伤了 | you ren shou shang le | 3 2 4 1 0 | | Quelqu’un est blessé !
 m1_s_jiuhuche | 快叫救护车 | kuai jiao jiu-hu-che | 4 4 4 4 1 | | Vite, appelle une ambulance !
-m1_s_zhaohuo | 着火了 | zhao huo le | 2 3 0 | | Au feu !
+m1_s_zhaohuo | 着火了 | zhao-huo le | 2 3 0 | | Au feu !
 m1_s_biepeng | 别碰机器 | bie peng ji-qi | 2 4 1 4 | | Ne touche pas la machine !
 m1_s_tingdian | 停电了 | ting dian le | 2 4 0 | | Il y a une coupure de courant
 m1_s_jiuming | 救命 | jiu ming | 4 4 | | Au secours !
@@ -2964,7 +2964,7 @@ m2_jindu | 进度 | jin-du | 4 4 | | Avancement (du travail)
 m2_s_laidian | 来电了 | lai dian le | 2 4 0 | | Le courant est revenu
 m2_s_xiuhao | 修好了 | xiu hao le | 1 3 0 | | C’est réparé
 m2_s_maoyan | 冒烟了 | mao yan le | 4 1 0 | | Ça fume !
-m2_s_qiazhu | 卡住了 | qia zhu le | 3 4 0 | | C’est coincé
+m2_s_qiazhu | 卡住了 | qia-zhu le | 3 4 0 | | C’est coincé
 m2_s_louyou | 漏油了 | lou you le | 4 2 0 | | Il y a une fuite d’huile
 m2_s_shengyin | 声音不对 | sheng-yin bu dui | 1 1 2 4 | | Le bruit n’est pas normal | Si ta machine fait un bruit bizarre, préviens ton chef d’équipe : 声音不对。
 m2_s_xianguan | 先关机器 | xian guan ji-qi | 1 1 1 4 | | D’abord, éteins la machine
