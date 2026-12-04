@@ -59,6 +59,12 @@
    "v": 1,
    "file": "hsk1-07-lieux.json",
    "title": "HSK 1 · 7 — Où ? Les lieux"
+  },
+  {
+   "id": "metier-pannes",
+   "v": 1,
+   "file": "metier-02-pannes.json",
+   "title": "Métier · Coupures et pannes"
   }
  ]
 }
